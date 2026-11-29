@@ -65,7 +65,7 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.45.0';
 import { SMTPClient } from 'https://deno.land/x/denomailer@1.6.0/mod.ts';
 import { htmlPart, mailSubject, textPart } from '../_shared/mail.ts';
 import { lireBanque } from '../_shared/muling-banque.ts';
-import { estCommandeTest, routageMuling } from '../_shared/muling-mail.ts';
+import { consigneExpeditionHtml, estCommandeTest, routageMuling } from '../_shared/muling-mail.ts';
 import { composerMailClient, urlAncienLien, urlPage } from '../_shared/muling-email-modele.ts';
 import { genererJeton, hacher, langueMail, LIEN_DUREE_JOURS, lirePreuve } from '../_shared/muling-preuve.ts';
 
@@ -113,9 +113,11 @@ ${inner}
 const row = (k: string, v: string) =>
     `<tr><td style="padding:4px 0;color:#6b7280;font-size:13px;width:130px;vertical-align:top;">${k}</td><td style="padding:4px 0;color:#111827;font-size:14px;">${v}</td></tr>`;
 
-function mulingHtml(f: Record<string, string | number | null>): string {
+// `consigne` : encadré d'expédition EN + ZH (29/11/2026), seulement pour une commande à expédier.
+function mulingHtml(f: Record<string, string | number | null>, consigne = ''): string {
     return shell(`
         <tr><td style="padding:26px 28px 6px;"><div style="font-size:20px;font-weight:700;color:#111827;">New order via David Lesage</div></td></tr>
+        ${consigne}
         <tr><td style="padding:8px 28px 20px;"><table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;">
           ${Object.entries(f).map(([k, v]) => (v === null || v === '' ? '' : row(k, esc(String(v))))).join('')}
         </table></td></tr>
@@ -309,7 +311,8 @@ Deno.serve(async (req) => {
                 // Sans preuve : David seul. Muling recevra tout avec la preuve (`_shared/muling-depot.ts`).
                 await send(ADMIN_EMAIL, undefined, email,
                     `${estCommandeTest(email) ? '[TEST] ' : ''}Nouvelle commande Muling sans preuve — ${firstName} ${lastName} (${quantity}x HMP-2)`.trim(),
-                    mulingHtml({ ...detailsCommande, 'Muling notified': 'Not yet — only once the proof of payment is uploaded', 'IBAN settings': banque ? null : 'EMPTY: the customer email has no bank details' }));
+                    mulingHtml({ ...detailsCommande, 'Muling notified': 'Not yet — only once the proof of payment is uploaded', 'IBAN settings': banque ? null : 'EMPTY: the customer email has no bank details' },
+                        isShowroom ? '' : consigneExpeditionHtml(email, `${firstName} ${lastName}`.trim() || null)));
             }
         }
 

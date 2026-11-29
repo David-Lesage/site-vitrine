@@ -14,9 +14,11 @@
 
 import { SMTPClient } from 'https://deno.land/x/denomailer@1.6.0/mod.ts';
 import { htmlPart, mailSubject, textPart } from './mail.ts';
+import { CONTACT_DAVID, CONTACT_FABRICANT } from './muling-email-modele.ts';
 
-export const ADMIN_EMAIL = 'contact@lesagedavid.fr';
-export const MULING_EMAIL = '85846599@qq.com';
+export const ADMIN_EMAIL = CONTACT_DAVID;
+/** Adresse du fabricant : source unique dans `muling-email-modele.ts` (affichée aussi au client). */
+export const MULING_EMAIL = CONTACT_FABRICANT;
 export const DASHBOARD_URL = 'https://play.handpanstudio.app/';
 
 /**
@@ -121,6 +123,39 @@ export async function downloadProof(admin: any, path: string | null): Promise<Pr
 
 export interface MulingMail { subject: string; text: string; attachmentName: string | null }
 
+// 29/11/2026 — Muling n'avait envoyé le numéro de suivi + l'étiquette qu'à David, jamais à
+// l'acheteur, et une étiquette avait été faite au mauvais nom. Consigne explicite, en anglais ET
+// en chinois simplifié, en tête de chaque mail de commande expédiable (jamais en showroom).
+/** Consigne d'expédition à Muling, lignes de texte (EN puis ZH). */
+export function consigneExpedition(emailClient: string | null, nomClient: string | null): { en: string; zh: string } {
+    const email = String(emailClient ?? '').trim() || '(customer email missing — ask David)';
+    const nom = String(nomClient ?? '').trim() || '(name missing — ask David)';
+    return {
+        en: `When you ship, you MUST email the customer directly at ${email} (CC ${ADMIN_EMAIL}) with the shipping label and the tracking number. `
+            + `Please double-check that the name on the shipping label is exactly: ${nom}.`,
+        zh: `发货时，您必须直接发邮件给客户 ${email}（并抄送 ${ADMIN_EMAIL}），附上快递面单和快递单号。`
+            + `请仔细核对：快递面单上的收件人姓名必须完全是：${nom}。`,
+    };
+}
+
+/** La même consigne, en bloc texte bien visible. */
+export function consigneExpeditionTexte(emailClient: string | null, nomClient: string | null): string[] {
+    const c = consigneExpedition(emailClient, nomClient);
+    return ['==================================================', '!!! IMPORTANT — SHIPPING / 重要 — 发货 !!!', '', c.en, '', c.zh,
+        '=================================================='];
+}
+
+/** La même consigne, en encadré HTML (mail « New order » de muling-order). */
+export function consigneExpeditionHtml(emailClient: string | null, nomClient: string | null): string {
+    const c = consigneExpedition(emailClient, nomClient);
+    const e = (s: string) => s.replace(/[&<>"]/g, (x) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[x]!));
+    return `<tr><td style="padding:8px 28px 16px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fef2f2;border:2px solid #b91c1c;border-radius:10px;"><tr><td style="padding:14px 16px;">
+  <div style="font-size:15px;font-weight:800;color:#b91c1c;">IMPORTANT — SHIPPING / 重要 — 发货</div>
+  <p style="margin:8px 0 0;color:#111827;font-size:14px;line-height:1.6;font-weight:600;">${e(c.en)}</p>
+  <p style="margin:8px 0 0;color:#111827;font-size:14px;line-height:1.7;font-weight:600;">${e(c.zh)}</p>
+</td></tr></table></td></tr>`;
+}
+
 /** Compose le texte du mail à Muling (anglais — Muling ne lit pas le français). */
 export function composeMulingMail(
     sale: MulingSale, proof: ProofFile | null, resend: boolean,
@@ -138,6 +173,7 @@ export function composeMulingMail(
             ? `Here are the full details of the order from ${name}${proof ? ', with their proof of payment attached' : ''}.`
             : `${name} has submitted proof of payment for their order.`,
         '',
+        ...(showroom ? [] : [...consigneExpeditionTexte(sale.email, sale.customer_name), '']),
         `Name: ${name}`,
         `Email: ${sale.email ?? '—'}`,
         phone

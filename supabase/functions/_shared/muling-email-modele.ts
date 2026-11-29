@@ -41,6 +41,20 @@ export interface AutreCommande {
 
 export const SITE_URL = 'https://www.lesagedavid.fr';
 
+// 29/11/2026 — les acheteurs écrivaient à David pour le suivi, et Muling n'envoyait le numéro de
+// suivi + l'étiquette qu'à David. Le mail client dit désormais, en encadré, que c'est le fabricant
+// qui expédie et qu'il faut lui écrire directement (David en copie).
+// SOURCE UNIQUE de l'adresse du fabricant : `muling-mail.ts` la réexporte en MULING_EMAIL.
+// Ce module reste pur (aucun import réseau), d'où la constante ici et non l'inverse.
+export const CONTACT_FABRICANT = '85846599@qq.com';
+export const CONTACT_DAVID = 'contact@lesagedavid.fr';
+export const NOM_FABRICANT = 'HuiZhou Muling Musical Instruments Co Ltd';
+
+/** Lien « écrire au fabricant » : David en copie, référence de commande dans l'objet. */
+export function urlEcrireFabricant(reference: string): string {
+    return `mailto:${CONTACT_FABRICANT}?cc=${encodeURIComponent(CONTACT_DAVID)}&subject=${encodeURIComponent(`HMP-2 order ${reference}`)}`;
+}
+
 export function urlPage(jeton: string, langue: LangueMail, annuler = false): string {
     return `${SITE_URL}/commande-muling/?t=${encodeURIComponent(jeton)}&l=${langue}${annuler ? '&action=annuler' : ''}`;
 }
@@ -73,6 +87,9 @@ const TEXTES = {
         expire: 'Ce lien personnel reste valable 30 jours. Ne le transfère pas.',
         autresTitre: 'Tu as aussi cette commande en attente :', autresTitres: 'Tu as aussi ces commandes en attente :',
         signature: 'Merci,', texteDepot: 'Déposer ma preuve de virement :', texteAnnuler: 'Annuler ma commande :',
+        fabricantTitre: 'Expédition et suivi : écris directement au fabricant',
+        fabricant: `Ton micro est expédié directement par le fabricant Muling (${NOM_FABRICANT}). Pour le suivi du colis et toute réclamation, écris directement à ${CONTACT_FABRICANT} (mets ${CONTACT_DAVID} en copie). Le fabricant t’enverra le bon d’envoi avec le numéro de suivi dès l’expédition.`,
+        fabricantLien: 'Écrire au fabricant',
     },
     en: {
         objets: { commande: 'Your Muling order', lien: 'Your link for your Muling order', admin: 'Transfer details for your Muling order', relance: 'Reminder: your Muling order is waiting for your transfer' },
@@ -95,6 +112,9 @@ const TEXTES = {
         expire: 'This personal link stays valid for 30 days. Please don’t forward it.',
         autresTitre: 'You also have this order waiting:', autresTitres: 'You also have these orders waiting:',
         signature: 'Thank you,', texteDepot: 'Upload my proof of transfer:', texteAnnuler: 'Cancel my order:',
+        fabricantTitre: 'Shipping and tracking: write directly to the manufacturer',
+        fabricant: `Your mic is shipped directly by the manufacturer, Muling (${NOM_FABRICANT}). For parcel tracking and any claim, please write directly to ${CONTACT_FABRICANT} (with ${CONTACT_DAVID} in copy). The manufacturer will send you the shipping slip with the tracking number as soon as it ships.`,
+        fabricantLien: 'Write to the manufacturer',
     },
     es: {
         objets: { commande: 'Tu pedido Muling', lien: 'Tu enlace para tu pedido Muling', admin: 'Transferencia de tu pedido Muling', relance: 'Recordatorio: tu pedido Muling espera tu transferencia' },
@@ -117,6 +137,9 @@ const TEXTES = {
         expire: 'Este enlace personal es válido durante 30 días. No lo reenvíes.',
         autresTitre: 'También tienes este pedido pendiente:', autresTitres: 'También tienes estos pedidos pendientes:',
         signature: 'Gracias,', texteDepot: 'Subir mi comprobante de transferencia:', texteAnnuler: 'Cancelar mi pedido:',
+        fabricantTitre: 'Envío y seguimiento: escribe directamente al fabricante',
+        fabricant: `Tu micrófono lo envía directamente el fabricante Muling (${NOM_FABRICANT}). Para el seguimiento del paquete y cualquier reclamación, escribe directamente a ${CONTACT_FABRICANT} (con ${CONTACT_DAVID} en copia). El fabricante te enviará el comprobante de envío con el número de seguimiento en cuanto lo expida.`,
+        fabricantLien: 'Escribir al fabricante',
     },
 } as const;
 
@@ -137,6 +160,24 @@ function bouton(url: string, texte: string, principal: boolean): string {
 }
 
 const montantTexte = (m: number | string) => `${m} EUR`;
+
+/** Encadré « le fabricant expédie, écris-lui directement » (HTML). */
+function encadreFabricant(langue: LangueMail, reference: string): string {
+    const T = TEXTES[langue];
+    const lien = urlEcrireFabricant(reference);
+    return `<tr><td style="padding:18px 28px 4px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff7ed;border:2px solid #b4462a;border-radius:10px;">
+  <tr><td style="padding:14px 16px;">
+    <div style="font-size:15px;font-weight:700;color:#7a3a26;">${esc(T.fabricantTitre)}</div>
+    <p style="margin:8px 0 0;color:#374151;font-size:14px;line-height:1.6;">${esc(T.fabricant)}</p>
+    <p style="margin:10px 0 0;font-size:14px;"><a href="${esc(lien)}" style="color:#b4462a;font-weight:700;">${esc(T.fabricantLien)} : ${esc(CONTACT_FABRICANT)}</a></p>
+  </td></tr></table>
+</td></tr>`;
+}
+
+/** Même encadré, partie texte. */
+const encadreFabricantTexte = (langue: LangueMail): string[] =>
+    ['----------', `>> ${TEXTES[langue].fabricantTitre}`, TEXTES[langue].fabricant, '----------'];
 
 export function composerMailClient(d: DonneesMail): { subject: string; html: string; text: string } {
     const T = TEXTES[d.langue];
@@ -176,6 +217,7 @@ export function composerMailClient(d: DonneesMail): { subject: string; html: str
     ${ligne(T.reference, d.reference, true)}
   </table>
 </td></tr>
+${d.showroom ? '' : encadreFabricant(d.langue, d.reference)}
 <tr><td style="padding:18px 28px 4px;">
   <h2 style="margin:0 0 8px;font-size:16px;color:#111827;">${esc(T.virement)}</h2>
   ${b ? `<table role="presentation" cellpadding="0" cellspacing="0">${lignesBanque.map(([k, v]) => ligne(k, v)).join('')}</table>
@@ -198,6 +240,7 @@ ${blocAutres}
         `${T.quantite} : ${d.quantite} x Muling HMP-2`,
         `${T.montant} : ${montantTexte(d.montant)}`,
         `${T.reference} : ${d.reference}`, '',
+        ...(d.showroom ? [] : [...encadreFabricantTexte(d.langue), '']),
         ...(b ? [...lignesBanque.map(([k, v]) => `${k} : ${v}`), T.sepa] : [T.attente]), '',
         T.texteDepot, d.urlDepot,
         ...(d.urlAnnuler ? ['', T.texteAnnuler, d.urlAnnuler, '', T.expire] : []),
@@ -215,27 +258,33 @@ ${blocAutres}
 /** Confirmation au client après dépôt : sa preuve écrite. */
 export function composerConfirmationDepot(
     langue: LangueMail, nom: string, reference: string, quantite: number, montant: number | string,
+    /** Showroom : rien n'est expédié, pas d'encadré fabricant. ⚠ L'appelant actuel (muling-depot.ts) ne le passe pas encore. */
+    showroom = false,
 ): { subject: string; text: string } {
     const m = montantTexte(montant);
+    const fab = showroom ? [] : [...encadreFabricantTexte(langue), ''];
     if (langue === 'fr') return {
         subject: `Ta preuve de virement est bien reçue — réf. ${reference}`,
         text: [`Bonjour ${nom},`, '', 'C’est confirmé : ta preuve de virement a bien été reçue et transmise à Muling, avec toutes les infos de ta commande.', '',
             `Quantité : ${quantite}x HMP-2`, `Montant : ${m}`, `Référence : ${reference}`, '',
-            'Muling va vérifier la réception du virement et te recontacter directement pour la suite (expédition et suivi de commande).',
+            'Muling va vérifier la réception du virement et te recontacter directement pour la suite (expédition et suivi de commande).', '',
+            ...fab,
             'Garde cet email comme preuve de ta démarche.', '', 'Merci,', 'David Lesage'].join('\n'),
     };
     if (langue === 'es') return {
         subject: `Hemos recibido tu comprobante de transferencia — ref. ${reference}`,
         text: [`Hola ${nom}:`, '', 'Confirmado: tu comprobante de transferencia se ha recibido y enviado a Muling, junto con todos los datos de tu pedido.', '',
             `Cantidad: ${quantite}x HMP-2`, `Importe: ${m}`, `Referencia: ${reference}`, '',
-            'Muling comprobará la recepción de la transferencia y se pondrá en contacto contigo directamente para el envío y el seguimiento.',
+            'Muling comprobará la recepción de la transferencia y se pondrá en contacto contigo directamente para el envío y el seguimiento.', '',
+            ...fab,
             'Guarda este correo como comprobante de tu gestión.', '', 'Gracias,', 'David Lesage'].join('\n'),
     };
     return {
         subject: `Your proof of payment was received — ref. ${reference}`,
         text: [`Hi ${nom},`, '', 'Confirmed: your proof of payment has been received and sent to Muling, along with your full order details.', '',
             `Quantity: ${quantite}x HMP-2`, `Amount: ${m}`, `Reference: ${reference}`, '',
-            'Muling will check the transfer and get in touch with you directly for the next steps (shipping and tracking).',
+            'Muling will check the transfer and get in touch with you directly for the next steps (shipping and tracking).', '',
+            ...fab,
             'Keep this email as proof of your submission.', '', 'Thank you,', 'David Lesage'].join('\n'),
     };
 }
