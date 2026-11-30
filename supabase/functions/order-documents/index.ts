@@ -62,12 +62,14 @@ const row = (k: string, v: string) =>
  * destinataire. Le partenaire garde la main : choisir 'fr' ou 'en' dans le
  * formulaire d'envoi force explicitement cette langue, quoi que dise la commande.
  */
-function block(lang: 'fr' | 'en', firstName: string, ref: string, tracking: string, invoiceUrl: string): string {
+function block(lang: 'fr' | 'en', firstName: string, ref: string, tracking: string, invoiceUrl: string | null): string {
     const t = lang === 'fr'
         ? {
             title: 'Votre commande est expédiée ✨',
             hi: firstName ? `Bonjour ${esc(firstName)},` : 'Bonjour,',
-            p1: 'Bonne nouvelle : votre commande vient de partir. Voici votre numéro de suivi et votre facture.',
+            p1: invoiceUrl
+                ? 'Bonne nouvelle : votre commande vient de partir. Voici votre numéro de suivi et votre facture.'
+                : 'Bonne nouvelle : votre commande vient de partir. Voici votre numéro de suivi pour suivre votre colis.',
             kRef: 'Référence', kTrack: 'Numéro de suivi',
             invoice: 'Télécharger ma facture',
             note: 'Ce lien de téléchargement reste valable 7 jours. Passé ce délai, répondez simplement à cet email et je vous le renvoie.',
@@ -76,7 +78,9 @@ function block(lang: 'fr' | 'en', firstName: string, ref: string, tracking: stri
         : {
             title: 'Your order has shipped ✨',
             hi: firstName ? `Hi ${esc(firstName)},` : 'Hi,',
-            p1: 'Good news — your order is on its way. Here is your tracking number and your invoice.',
+            p1: invoiceUrl
+                ? 'Good news — your order is on its way. Here is your tracking number and your invoice.'
+                : 'Good news — your order is on its way. Here is your tracking number so you can follow your parcel.',
             kRef: 'Reference', kTrack: 'Tracking number',
             invoice: 'Download my invoice',
             note: 'This download link stays valid for 7 days. After that, just reply to this email and I will send it again.',
@@ -94,16 +98,16 @@ function block(lang: 'fr' | 'en', firstName: string, ref: string, tracking: stri
             ${row(t.kTrack, `<strong>${esc(tracking)}</strong>`)}
           </table>
         </td></tr>
-        <tr><td style="padding:18px 28px 4px;">
+        ${invoiceUrl ? `<tr><td style="padding:18px 28px 4px;">
           <a href="${esc(invoiceUrl)}" style="display:inline-block;background:#b4462a;color:#ffffff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 24px;border-radius:999px;">${t.invoice}</a>
           <p style="margin:10px 0 0;color:#6b7280;font-size:12px;">${t.note}</p>
-        </td></tr>
+        </td></tr>` : ''}
         <tr><td style="padding:18px 28px 26px;border-top:1px solid #f0f1f3;">
           <p style="margin:0;color:#9ca3af;font-size:12px;">${t.sign}</p>
         </td></tr>`;
 }
 
-function shipmentHtml(lang: string, firstName: string, ref: string, tracking: string, invoiceUrl: string): string {
+function shipmentHtml(lang: string, firstName: string, ref: string, tracking: string, invoiceUrl: string | null): string {
     if (lang === 'fr') return shell(block('fr', firstName, ref, tracking, invoiceUrl));
     if (lang === 'en') return shell(block('en', firstName, ref, tracking, invoiceUrl));
     return shell(
@@ -246,12 +250,22 @@ Deno.serve(async (req) => {
             const { data: docs, error: docErr } = await q;
             if (docErr) throw docErr;
             const doc = (docs ?? [])[0];
-            if (!doc?.file_path) return jsonResponse(req, { error: 'missing_invoice' }, 400);
+            // 30/11/2026 (incident Rasmus) : la facture n'est PLUS obligatoire.
+            // Le suivi doit partir chez le client même si le fabricant n'a pas
+            // (encore) déposé de facture. `noInvoice: true` = envoi du suivi seul.
+            // Si un docId précis est demandé mais introuvable → erreur (pas
+            // d'envoi silencieux sans la facture choisie).
+            const noInvoice = body.noInvoice === true || (!docId && !doc?.file_path);
+            if (docId && !doc?.file_path) return jsonResponse(req, { error: 'missing_invoice' }, 400);
 
-            const { data: signed, error: signErr } = await admin.storage
-                .from('order-documents')
-                .createSignedUrl(doc.file_path, INVOICE_URL_TTL_S);
-            if (signErr || !signed?.signedUrl) return jsonResponse(req, { error: 'invoice_link_failed' }, 500);
+            let invoiceUrl: string | null = null;
+            if (!noInvoice && doc?.file_path) {
+                const { data: signed, error: signErr } = await admin.storage
+                    .from('order-documents')
+                    .createSignedUrl(doc.file_path, INVOICE_URL_TTL_S);
+                if (signErr || !signed?.signedUrl) return jsonResponse(req, { error: 'invoice_link_failed' }, 500);
+                invoiceUrl = signed.signedUrl;
+            }
 
             // Copie au partenaire de CETTE commande (table partner_contacts —
             // générique, pas d'email codé en dur) + David.
@@ -286,7 +300,7 @@ Deno.serve(async (req) => {
                     cc,
                     replyTo: ADMIN_EMAIL,
                     subject: mailSubject(shipmentSubject(lang, ref)),
-                    mimeContent: [htmlPart(shipmentHtml(lang, firstName, ref, tracking, signed.signedUrl))],
+                    mimeContent: [htmlPart(shipmentHtml(lang, firstName, ref, tracking, invoiceUrl))],
                 });
             } catch (e) {
                 console.error('order-documents notifyShipment mail error:', e);
@@ -295,7 +309,7 @@ Deno.serve(async (req) => {
                 try { await client.close(); } catch { /* ignore */ }
             }
 
-            return jsonResponse(req, { ok: true, sentTo: customerEmail, cc });
+            return jsonResponse(req, { ok: true, sentTo: customerEmail, cc, withInvoice: !!invoiceUrl });
         }
 
         return jsonResponse(req, { error: 'invalid_action' }, 400);
