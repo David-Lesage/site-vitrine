@@ -26,6 +26,8 @@ type Textes = {
   demoTag: string
   demoName: string
   demoFor: string
+  demoAudience: string
+  demoPriceRefs: string
   demoText: string
   demoPrice: string
   demoHow: string
@@ -34,6 +36,7 @@ type Textes = {
   atelierName: string
   atelierFor: string
   atelierText: string
+  atelierBuy: string
   atelierPrice: string
   atelierHow: string
   atelierCta: string
@@ -93,12 +96,14 @@ type Textes = {
 
 const fr: Textes = {
   formatsEyebrow: 'Deux formats, en alternance',
-  formatsTitle: 'Un mois la démo pour acheter, le mois suivant l’atelier pour découvrir',
-  formatsIntro: 'Les deux se passent au Nid, avec les mêmes instruments. Ce qui change, c’est ton intention en venant : choisis le format qui te correspond.',
+  formatsTitle: 'Un mois la démo achat, le mois suivant l’atelier découverte',
+  formatsIntro: 'Je présente des instruments haut de gamme, à des personnes conscientes de la valeur d’un tel instrument. Les deux formats se passent au Nid, avec les mêmes instruments, et l’on peut acheter à l’un comme à l’autre : ce qui les distingue, c’est le public auquel ils s’adressent.',
 
-  demoTag: 'Gratuit · réservé aux projets d’achat',
+  demoTag: 'Gratuit · pour qui a déjà son projet d’achat',
   demoName: 'La démo achat',
-  demoFor: 'Pour toi si tu envisages un achat',
+  demoFor: 'Pour toi si tu sais déjà ce que tu veux',
+  demoAudience: 'Pour celles et ceux qui savent déjà ce qu’ils veulent acheter, qui connaissent le prix et qui ont prévu le budget.',
+  demoPriceRefs: 'Repères de prix : Neotone¹ à partir de {one} € HT, Neotone¹ Mutant à partir de {mutant} € HT.',
   demoText: 'Si tu envisages l’achat d’un Neotone ou d’un Yishama, d’un micro Muling ou HISONG, d’un pied de handpan Atlas (All ou Pro), d’un gonilele (harpe africaine), tu es au bon endroit. Je te fais la démo, tu testes en vrai, et tu prends ta décision d’achat. Tu bénéficies d’un tarif préférentiel.',
   demoPrice: 'Gratuit',
   demoHow: 'Inscription par le formulaire : tu y confirmes ton projet d’achat.',
@@ -106,8 +111,9 @@ const fr: Textes = {
 
   atelierTag: 'Prix libre à partir de 20 €',
   atelierName: 'L’atelier découverte',
-  atelierFor: 'Pour toi si tu veux simplement découvrir',
+  atelierFor: 'Pour toi si tu es curieux·se, pas encore décidé·e',
   atelierText: 'Si ton intention est simplement de découvrir ces instruments, je propose un atelier découverte un mois sur deux. Je t’accompagne dans la découverte de ces instruments pendant 2h. Prix libre à partir de 20 €.',
+  atelierBuy: 'Et si l’envie se confirme, tu peux aussi acheter à l’atelier, aux mêmes conditions qu’à la démo.',
   atelierPrice: 'Prix libre dès 20 €',
   atelierHow: 'Laisse ton email : je te préviens dès que la date du prochain atelier est ouverte.',
   atelierCta: 'Être prévenu·e du prochain atelier',
@@ -139,7 +145,7 @@ const fr: Textes = {
 
   achatEyebrow: 'Acheter après avoir testé',
   achatTitle: 'Tu as essayé, tu te décides : comment ça se passe',
-  achatIntro: 'Le but de la démo, c’est que tu repartes avec une vraie idée de l’instrument qui te correspond. Voici les conditions, écrites noir sur blanc avant que tu viennes.',
+  achatIntro: 'À la démo achat comme à l’atelier découverte, les conditions sont les mêmes. Les voici, écrites noir sur blanc avant que tu viennes.',
 
   neoSurPlaceTag: 'Recommandé',
   neoSurPlaceTitle: 'Neotone : viens le tester, et repars avec',
@@ -171,7 +177,7 @@ const fr: Textes = {
   formRappelNeotone: 'Neotone : tu peux repartir avec l’instrument (selon le stock affiché en temps réel sur la page Neotone), avec 7 % de remise — à condition d’avoir payé en ligne à Neotone au préalable, un jour ouvré. L’achat en ligne livré chez toi reste possible, avec 5 % de réduction.',
   formRappelEssai: 'Essai privé : 50 €/h, déduits de ton achat si tu prends l’instrument.',
   formRappelYishama: 'Yishama : pas de stock ici. Tu essaies, puis tu commandes avec le coupon −5 % « LesageParis5 ».',
-  formRappelAtelier: 'Tu veux simplement découvrir ? C’est l’atelier découverte qu’il te faut (prix libre dès 20 €), le mois suivant.',
+  formRappelAtelier: 'Tu es curieux·se mais pas encore décidé·e ? L’atelier découverte (prix libre dès 20 €) est fait pour toi — et l’on peut aussi y acheter.',
   formCheck: 'J’ai un projet d’achat et j’ai pris connaissance des prix et des conditions.',
   formCheckMessage: '✔ Projet d’achat confirmé (case cochée : prix et conditions lus).',
 
@@ -179,7 +185,7 @@ const fr: Textes = {
   yParisTitle: 'Essaie un Yishama à Paris, puis commande le tien',
   yParisLead: 'Le Nid, mon showroom du 20ᵉ, est le premier partenaire de Yishama en France. Je n’ai pas de stock Yishama : tu viens jouer mes deux Yishama — le D Kurd 18 et le E majeur 18, accordés en 432 Hz —, seuls ou en duo, et tu commandes ensuite le tien chez Yishama.',
   yParisSteps: [
-    { t: 'Tu viens les jouer', d: 'À une démo achat au Nid (gratuite, réservée aux projets d’achat), ou en essai privé (50 €/h, déduits si tu achètes).' },
+    { t: 'Tu viens les jouer', d: 'À une démo achat au Nid (gratuite, si tu sais déjà ce que tu veux), à un atelier découverte (prix libre dès 20 €, si tu es encore curieux·se), ou en essai privé (50 €/h, déduits si tu achètes).' },
     { t: 'Tu choisis ta gamme', d: 'Tu entends ce qu’un Yishama fait dans une pièce, sans amplification puis sonorisé, et on parle de ce que tu cherches.' },
     { t: 'Tu commandes chez Yishama', d: 'Sur yishama.com, avec mon coupon : 5 % de réduction.' },
   ],
@@ -192,12 +198,14 @@ const fr: Textes = {
 
 const en: Textes = {
   formatsEyebrow: 'Two formats, taking turns',
-  formatsTitle: 'One month the demo for buyers, the next month the discovery workshop',
-  formatsIntro: 'Both take place at Le Nid, with the same instruments. What changes is why you come: pick the format that fits you.',
+  formatsTitle: 'One month the buyer’s demo, the next month the discovery workshop',
+  formatsIntro: 'I present high-end instruments to people who are aware of what such an instrument is worth. Both formats take place at Le Nid, with the same instruments, and you can buy at either: what sets them apart is who they are for.',
 
-  demoTag: 'Free · for people planning to buy',
+  demoTag: 'Free · for people who already have a buying plan',
   demoName: 'The buyer’s demo',
-  demoFor: 'For you if you are thinking of buying',
+  demoFor: 'For you if you already know what you want',
+  demoAudience: 'For those who already know what they want to buy, know the price and have set aside the budget.',
+  demoPriceRefs: 'Price guide: Neotone¹ from €{one} excl. VAT, Neotone¹ Mutant from €{mutant} excl. VAT.',
   demoText: 'If you are thinking of buying a Neotone or a Yishama, a Muling or HISONG microphone, an Atlas handpan stand (All or Pro), or a gonilele (African harp), you are in the right place. I give you the demo, you try them for real, and you make your buying decision. You get a preferential price.',
   demoPrice: 'Free',
   demoHow: 'Sign up with the form: you confirm your buying project there.',
@@ -205,8 +213,9 @@ const en: Textes = {
 
   atelierTag: 'Pay what you want, from €20',
   atelierName: 'The discovery workshop',
-  atelierFor: 'For you if you simply want to discover',
+  atelierFor: 'For you if you are curious, not yet decided',
   atelierText: 'If you simply want to discover these instruments, I run a discovery workshop every other month. I guide you through discovering these instruments for 2 hours. Pay what you want, from €20.',
+  atelierBuy: 'And if the wish grows, you can also buy at the workshop, on the same terms as at the demo.',
   atelierPrice: 'Pay what you want, from €20',
   atelierHow: 'Leave your email: I’ll let you know as soon as the next workshop date opens.',
   atelierCta: 'Tell me about the next workshop',
@@ -238,7 +247,7 @@ const en: Textes = {
 
   achatEyebrow: 'Buying after trying',
   achatTitle: 'You’ve tried it, you’ve decided: how it works',
-  achatIntro: 'The point of the demo is for you to leave with a real sense of the instrument that suits you. Here are the conditions, in black and white before you come.',
+  achatIntro: 'At the buyer’s demo and at the discovery workshop alike, the conditions are the same. Here they are, in black and white before you come.',
 
   neoSurPlaceTag: 'Recommended',
   neoSurPlaceTitle: 'Neotone: come and try it, and leave with it',
@@ -270,7 +279,7 @@ const en: Textes = {
   formRappelNeotone: 'Neotone: you can leave with the instrument (depending on the stock shown in real time on the Neotone page), with 7% off — provided you have paid Neotone online beforehand, on a working day. Buying online with home delivery is still possible, with 5% off.',
   formRappelEssai: 'Private trial: €50/h, deducted from your purchase if you take the instrument.',
   formRappelYishama: 'Yishama: no stock here. You try, then you order with the −5% coupon “LesageParis5”.',
-  formRappelAtelier: 'Just want to discover? The discovery workshop is for you (pay what you want from €20), the following month.',
+  formRappelAtelier: 'Curious but not yet decided? The discovery workshop (pay what you want from €20) is for you — and you can buy there too.',
   formCheck: 'I have a buying project and I have read the prices and conditions.',
   formCheckMessage: '✔ Buying project confirmed (box ticked: prices and conditions read).',
 
@@ -278,7 +287,7 @@ const en: Textes = {
   yParisTitle: 'Try a Yishama in Paris, then order your own',
   yParisLead: 'Le Nid, my showroom in the 20th arrondissement, is Yishama’s first partner in France. I don’t keep Yishama stock: you come and play my two Yishamas — the D Kurd 18 and the E major 18, tuned to 432 Hz —, alone or as a duo, and then you order your own from Yishama.',
   yParisSteps: [
-    { t: 'You come and play them', d: 'At a buyer’s demo at Le Nid (free, for people planning to buy), or in a private trial (€50/h, deducted if you buy).' },
+    { t: 'You come and play them', d: 'At a buyer’s demo at Le Nid (free, if you already know what you want), at a discovery workshop (pay what you want from €20, if you are still curious), or in a private trial (€50/h, deducted if you buy).' },
     { t: 'You choose your scale', d: 'You hear what a Yishama does in a room, unamplified then miked, and we talk about what you are looking for.' },
     { t: 'You order from Yishama', d: 'On yishama.com, with my coupon: 5% off.' },
   ],

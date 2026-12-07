@@ -2295,7 +2295,7 @@ const fr = {
     // pouvait croire qu'il s'était trompé d'événement. Le Neotone reste le
     // FER DE LANCE (« un showcase Neotone, il n'y en a pas d'autre, c'est
     // très attractif ») : on ÉLARGIT, on ne remplace pas par une liste plate.
-    heroLead: 'Un mois sur deux, une démo gratuite réservée aux personnes qui ont un vrai projet d’achat ; l’autre mois, un atelier découverte à prix libre (dès 20 €). Une quinzaine de personnes, et tout ce que je joue sorti pour toi : le Neotone en tête d’affiche, mes handpans acoustiques Yishama, la harpe africaine Gonilélé, la calebasse et les micros pour handpan. Tu les entends, tu les joues, le même jour.',
+    heroLead: 'Un mois sur deux, une démo achat gratuite pour qui sait déjà ce qu’il veut acheter ; l’autre mois, un atelier découverte à prix libre (dès 20 €) pour les curieux pas encore décidés. Une quinzaine de personnes, et tout ce que je joue sorti pour toi : le Neotone en tête d’affiche, mes handpans acoustiques Yishama, la harpe africaine Gonilélé, la calebasse et les micros pour handpan. Tu les entends, tu les joues, le même jour.',
 
     // ══════════════════════════════════════════════════════════════════════
     // 🅓 LA PROMESSE — LES QUATRE RENCONTRES (06/09/2026)

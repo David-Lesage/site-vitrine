@@ -1915,7 +1915,7 @@ export const en: Dict = {
     // 🚨 See dict.ts: opened up on 18/08/2026 at David's explicit request. The
     // Neotone stays the headline act — we WIDEN, we do not replace it with a
     // flat list where everything weighs the same.
-    heroLead: 'Every other month, a free demo for people with a real plan to buy; the other month, a pay-what-you-want discovery workshop (from €20). Around fifteen people, and everything I play brought out for you: the Neotone as the headline act, my Yishama acoustic handpans, the Gonilélé African harp, the calabash and the handpan microphones. You hear them, you play them, on the same day.',
+    heroLead: 'Every other month, a free buyer’s demo for people who already know what they want; the other month, a pay-what-you-want discovery workshop (from €20) for the curious who haven’t decided yet. Around fifteen people, and everything I play brought out for you: the Neotone as the headline act, my Yishama acoustic handpans, the Gonilélé African harp, the calabash and the handpan microphones. You hear them, you play them, on the same day.',
 
     // ══════════════════════════════════════════════════════════════════════
     // 🅓 THE PROMISE — THE FOUR ENCOUNTERS (06/09/2026)

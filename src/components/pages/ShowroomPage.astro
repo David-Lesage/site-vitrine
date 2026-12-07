@@ -21,6 +21,7 @@ import type { Lang } from '@/i18n/config'
 import { getDemoAchat, YISHAMA_COUPON, DEMO_PRIVEE_URL } from '@/i18n/demoAchat'
 import { alternancePropositionProvisoire } from '@/data/showroom'
 import { yishamaUrl } from '@/data/yishama'
+import { models as neotoneModels } from '@/data/neotone'
 import { numberLocale } from '@/i18n/utils'
 
 // ════════════════════════════════════════════════════════════════════════════
@@ -283,6 +284,10 @@ const frise = alternancePropositionProvisoire.map((e) => {
   const d = new Date(e.date + 'T12:00:00')
   return { ...e, month: friseFmt.format(d), day: friseDay.format(d).replace('.', '') }
 })
+// Repères de prix Neotone (07/12/2026) : les « à partir de » HT DÉJÀ publiés sur
+// /neotone (src/data/neotone.ts). Aucun prix Yishama : le site n'en publie pas.
+const fromPrice = (id: string) => (neotoneModels.find((m) => m.id === id)?.fromPrice ?? 0).toLocaleString(numberLocale(lang))
+const demoPriceRefs = da.demoPriceRefs.replace('{one}', fromPrice('one')).replace('{mutant}', fromPrice('mutant'))
 const atelierWaitAttrs = { 'data-booking': 'showcase-waitlist', 'data-title': da.atelierWaitTitle, 'data-intro': da.atelierWaitIntro }
 const agendaCount = (agenda.length > 1 ? sh.agendaCountPlural : sh.agendaCount).replace('{n}', String(agenda.length))
 // Attributs du bouton qui ouvre DIRECTEMENT la modale sur la prochaine date.
@@ -543,7 +548,9 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
         </p>
         <h3 class="mt-4 font-display text-2xl font-700">{da.demoName}</h3>
         <p class="mt-1 text-sm font-700 uppercase tracking-wider text-rust">{da.demoFor}</p>
-        <p class="mt-4 leading-relaxed text-ink-soft/90">{da.demoText}</p>
+        <p class="mt-4 font-600 leading-relaxed text-ink">{da.demoAudience}</p>
+        <p class="mt-3 leading-relaxed text-ink-soft/90">{da.demoText}</p>
+        <p class="mt-3 text-sm text-ink-soft/75">{demoPriceRefs} <a href={L('/neotone') + '#calculateur'} class="font-700 text-rust underline underline-offset-2 hover:text-copper">{lang === 'fr' ? 'Détail' : 'Details'} →</a></p>
         <div class="mt-auto pt-6">
           <p class="font-display text-xl font-700 text-rust">{da.demoPrice}</p>
           <p class="mt-1 text-sm text-ink-soft/80">{da.demoHow}</p>
@@ -557,6 +564,7 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
         <h3 class="mt-4 font-display text-2xl font-700">{da.atelierName}</h3>
         <p class="mt-1 text-sm font-700 uppercase tracking-wider text-copper">{da.atelierFor}</p>
         <p class="mt-4 leading-relaxed text-ink-soft/90">{da.atelierText}</p>
+        <p class="mt-3 leading-relaxed text-ink-soft/90">{da.atelierBuy}</p>
         <div class="mt-auto pt-6">
           <p class="font-display text-xl font-700 text-copper">{da.atelierPrice}</p>
           <p class="mt-1 text-sm text-ink-soft/80">{da.atelierHow}</p>
