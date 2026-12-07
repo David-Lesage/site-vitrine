@@ -18,10 +18,15 @@ import { getCoursePrices } from '@/lib/helloassoCatalogue'
 import { sessionTypes, demoInstruments, showcaseInterests } from '@/data/site'
 import { upcomingShowcases } from '@/lib/agenda'
 import type { Lang } from '@/i18n/config'
+import { getDemoAchat } from '@/i18n/demoAchat'
+import { localizePath } from '@/i18n/utils'
 
 interface Props { lang: Lang }
 const { lang } = Astro.props
 const bk = getDict(lang).booking
+// Rappel des conditions de la démo achat (07/12/2026) — src/i18n/demoAchat.ts
+const da = getDemoAchat(lang)
+const neotoneHref = localizePath('/neotone', lang)
 // Tarifs des cours et de la démo (HelloAsso au build, repli : site.ts).
 const prices = await getCoursePrices()
 // ── DEUX MENUS AU LIEU D'UN (18/08/2026, demande de David) ───────────────────
@@ -157,7 +162,7 @@ const saleIntake = saleIntakeClientConfig()
       <p class="mt-1 text-xs text-ink-soft/70" data-bk-vip-note>{bk.vipPriceNote.replace('{lessonGrid}', lessonGrid)}</p>
     </div>
 
-    <form id="booking-form" class="mt-5 grid gap-3" data-lang={lang} novalidate>
+    <form id="booking-form" class="mt-5 grid gap-3" data-lang={lang} data-purchase-line={da.formCheckMessage} novalidate>
       <input type="hidden" name="source" value="showroom-visit" />
       <input type="hidden" name="eventDate" value="" />
       {/* Horaires de la séance de showcase choisie (issus de `agendaEvents`) :
@@ -217,6 +222,30 @@ const saleIntake = saleIntakeClientConfig()
             </label>
           ))}
         </div>
+      </fieldset>
+
+      {/* SHOWCASE UNIQUEMENT — DÉMO ACHAT (07/12/2026, demande de David).
+          Le 05/12, 11 personnes sans projet d'achat : la démo gratuite est
+          désormais réservée aux projets d'achat. On rappelle les conditions
+          (Neotone : stock, paiement préalable un jour ouvré, 7 % ; en ligne
+          5 % ; essai privé 50 €/h déduit ; Yishama : coupon) et une case
+          OBLIGATOIRE les fait reconnaître.
+          🔒 Rien de nouveau n'est envoyé au serveur : la case est jugée par le
+             navigateur (`required`, désactivée quand le bloc est masqué par
+             `toggleBlock`) et une ligne de confirmation est AJOUTÉE AU MESSAGE
+             (champ existant) pour que David la voie dans l'email. */}
+      <fieldset data-bk-showcase-terms class="rounded-xl border-2 border-rust/30 bg-rust/5 p-4">
+        <legend class="px-1 text-sm font-700">{da.formRappelTitle}</legend>
+        <ul class="mt-1 space-y-2 text-xs leading-relaxed text-ink-soft/90">
+          <li>{da.formRappelNeotone} <a href={neotoneHref} target="_blank" rel="noopener" class="font-700 text-rust underline underline-offset-2">lesagedavid.fr/neotone</a></li>
+          <li>{da.formRappelEssai}</li>
+          <li>{da.formRappelYishama}</li>
+          <li class="font-600">{da.formRappelAtelier}</li>
+        </ul>
+        <label class="mt-3 flex min-h-[44px] cursor-pointer items-start gap-3 rounded-lg bg-cream px-3 py-2.5 text-sm font-600">
+          <input type="checkbox" name="purchaseProject" required class="mt-0.5 h-5 w-5 shrink-0 accent-rust" />
+          <span>{da.formCheck}</span>
+        </label>
       </fieldset>
 
       {/* MOTIF du rendez-vous — deux choix, ni plus ni moins (voir l'en-tête).
@@ -724,6 +753,7 @@ const saleIntake = saleIntakeClientConfig()
   const instrumentsEl = modal?.querySelector('[data-bk-instruments]') as HTMLElement
   // Showcase uniquement — « pour quel(s) instrument(s) viens-tu ? » (17/08/2026)
   const showcaseInterestsEl = modal?.querySelector('[data-bk-showcase-interests]') as HTMLElement
+  const showcaseTermsEl = modal?.querySelector('[data-bk-showcase-terms]') as HTMLElement
   const formatEl = modal?.querySelector('[data-bk-format]') as HTMLElement
   // Durée du rendez-vous (18/08/2026) — bloc distinct du motif : c'est la
   // dernière question posée, après les instruments.
@@ -883,6 +913,7 @@ const saleIntake = saleIntakeClientConfig()
     // La question « pour quel(s) instrument(s) ? » n'a de sens que pour une
     // place de showcase : ailleurs, c'est le motif lui-même qui la porte.
     toggleBlock(showcaseInterestsEl, isShowcase)
+    toggleBlock(showcaseTermsEl, isShowcase)
     toggleBlock(sessionEl, isPaid)
     toggleBlock(discountEl, isDiscount)
     // ── Choix déjà fait dans le calculateur ──────────────────────────────────
@@ -1133,9 +1164,14 @@ const saleIntake = saleIntakeClientConfig()
     // c'est le filet si cette page est servie avant que l'Edge Function ne
     // sache lire `billing`. L'Edge Function le RETIRE du message affiché dans
     // les emails : marqueur et libellés à ne pas modifier (elle les relit).
-    const messageForServer = billingLines.length
+    const baseMessage = billingLines.length
       ? `${get('message')}\n\n— Facturation (saisie dans le formulaire) —\n${billingLines.join('\n')}`.trim()
       : get('message')
+    // Démo achat (07/12/2026) : la case cochée part dans le message existant.
+    const purchaseBox = form.elements.namedItem('purchaseProject') as HTMLInputElement | null
+    const messageForServer = source === 'showcase-booking' && purchaseBox?.checked
+      ? `${baseMessage}\n\n${purchaseBox.closest('form')?.dataset.purchaseLine || ''}`.trim()
+      : baseMessage
 
     // ── FACTURATION STRUCTURÉE (21/10/2026, demande de David) ─────────────────
     // « le champ "message" s'affiche d'une façon qui mélange le message perso et

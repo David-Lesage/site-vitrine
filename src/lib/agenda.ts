@@ -9,7 +9,7 @@
 // Une page servie depuis un cache pourrait donc afficher une date dépassée —
 // d'où le filet côté client (`data-event-iso`, voir les <script> des pages).
 // ============================================================
-import { agendaEvents, SHOWCASE_DURATION_MIN } from '@/data/site'
+import { agendaEvents, SHOWCASE_DURATION_MIN, type ShowcaseFormat } from '@/data/site'
 import { numberLocale } from '@/i18n/utils'
 import type { Lang } from '@/i18n/config'
 
@@ -33,6 +33,8 @@ export interface ShowcaseDate {
    * Mode d'emploi complet dans `agendaEvents` (src/data/site.ts).
    */
   note?: string
+  /** Format de la date (07/12/2026) — voir `agendaEvents`. */
+  format?: ShowcaseFormat
 }
 
 /**
@@ -68,6 +70,7 @@ export function upcomingShowcases(lang: Lang): ShowcaseDate[] {
         start: e.start,
         end: officialEnd(e.start),
         note: e.note,
+        format: e.format,
       }
     })
 }

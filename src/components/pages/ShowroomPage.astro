@@ -18,6 +18,10 @@ import Lightbox from '@/components/Lightbox.astro'
 import { showroomGallery, showroomAlsoGallery, showroomHeroGallery, showroomPhotos, FRANCE_EXCLUSIVITY_ACTIVE } from '@/data/showroom'
 import { atlasProPhotos, atlasAllPhotos, atlasProHeightSquare } from '@/data/atlas'
 import type { Lang } from '@/i18n/config'
+import { getDemoAchat, YISHAMA_COUPON } from '@/i18n/demoAchat'
+import { alternancePropositionProvisoire } from '@/data/showroom'
+import { yishamaUrl } from '@/data/yishama'
+import { numberLocale } from '@/i18n/utils'
 
 // ════════════════════════════════════════════════════════════════════════════
 // 🎯 CETTE PAGE A UN SEUL OBJECTIF : L'INSCRIPTION À UNE DATE DE SHOWCASE
@@ -271,6 +275,15 @@ const agenda = upcomingShowcases(lang).map((e) => ({
   time: sh.agendaEventTime.replace('{start}', e.start).replace('{end}', e.end),
 }))
 const next = agenda[0]
+// 🔁 Deux formats en alternance (07/12/2026) — textes : src/i18n/demoAchat.ts
+const da = getDemoAchat(lang)
+const friseFmt = new Intl.DateTimeFormat(numberLocale(lang), { month: 'long' })
+const friseDay = new Intl.DateTimeFormat(numberLocale(lang), { weekday: 'short', day: 'numeric' })
+const frise = alternancePropositionProvisoire.map((e) => {
+  const d = new Date(e.date + 'T12:00:00')
+  return { ...e, month: friseFmt.format(d), day: friseDay.format(d).replace('.', '') }
+})
+const atelierWaitAttrs = { 'data-booking': 'showcase-waitlist', 'data-title': da.atelierWaitTitle, 'data-intro': da.atelierWaitIntro }
 const agendaCount = (agenda.length > 1 ? sh.agendaCountPlural : sh.agendaCount).replace('{n}', String(agenda.length))
 // Attributs du bouton qui ouvre DIRECTEMENT la modale sur la prochaine date.
 // Utilisés par le rappel de milieu de page : au lieu de renvoyer le visiteur
@@ -509,6 +522,80 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
     </div>
   </section>
 
+  {/* ═══ 1 bis. DEUX FORMATS EN ALTERNANCE (07/12/2026) ═══════════════════
+      Le 05/12, 11 personnes sans projet d'achat : une journée perdue. David
+      sépare désormais la DÉMO ACHAT (gratuite, réservée aux projets d'achat)
+      et l'ATELIER DÉCOUVERTE (prix libre dès 20 €), un mois sur deux.
+      Les textes `demoText` / `atelierText` / `coursText` sont SES phrases
+      (src/i18n/demoAchat.ts). Deux cartes de même gabarit, couleurs distinctes
+      (rust = démo, copper = atelier), reprises dans la frise et dans
+      l'étiquette de chaque date de l'agenda : le visiteur associe la couleur
+      au format avant même de lire.
+      ⚠️ La frise montre la PROPOSITION PROVISOIRE du 07/12
+      (`alternancePropositionProvisoire`, src/data/showroom.ts) : à corriger
+      quand David tranche. Elle n'ouvre aucune réservation. */}
+  <Section id="formats">
+    <SectionHeading eyebrow={da.formatsEyebrow} title={da.formatsTitle} intro={da.formatsIntro} />
+    <div class="mx-auto mt-10 grid max-w-5xl gap-5 md:grid-cols-2">
+      <article class="flex flex-col rounded-card border-2 border-rust/50 bg-cream p-6 shadow-md md:p-8">
+        <p class="inline-flex w-fit items-center gap-2 rounded-full bg-rust px-3 py-1 text-[11px] font-700 uppercase tracking-widest text-cream">
+          <Icon name="lucide:shopping-bag" class="h-3.5 w-3.5" />{da.demoTag}
+        </p>
+        <h3 class="mt-4 font-display text-2xl font-700">{da.demoName}</h3>
+        <p class="mt-1 text-sm font-700 uppercase tracking-wider text-rust">{da.demoFor}</p>
+        <p class="mt-4 leading-relaxed text-ink-soft/90">{da.demoText}</p>
+        <div class="mt-auto pt-6">
+          <p class="font-display text-xl font-700 text-rust">{da.demoPrice}</p>
+          <p class="mt-1 text-sm text-ink-soft/80">{da.demoHow}</p>
+          <a href="#agenda" class="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-full bg-rust px-6 py-3 text-sm font-700 text-cream transition-colors hover:bg-copper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rust">{da.demoCta}</a>
+        </div>
+      </article>
+      <article class="flex flex-col rounded-card border-2 border-copper/40 bg-cream-deep/60 p-6 md:p-8">
+        <p class="inline-flex w-fit items-center gap-2 rounded-full bg-copper/15 px-3 py-1 text-[11px] font-700 uppercase tracking-widest text-copper">
+          <Icon name="lucide:compass" class="h-3.5 w-3.5" />{da.atelierTag}
+        </p>
+        <h3 class="mt-4 font-display text-2xl font-700">{da.atelierName}</h3>
+        <p class="mt-1 text-sm font-700 uppercase tracking-wider text-copper">{da.atelierFor}</p>
+        <p class="mt-4 leading-relaxed text-ink-soft/90">{da.atelierText}</p>
+        <div class="mt-auto pt-6">
+          <p class="font-display text-xl font-700 text-copper">{da.atelierPrice}</p>
+          <p class="mt-1 text-sm text-ink-soft/80">{da.atelierHow}</p>
+          <button type="button" {...atelierWaitAttrs} class="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-full border-2 border-copper/60 px-6 py-3 text-sm font-700 text-copper transition-colors hover:bg-copper hover:text-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-copper">{da.atelierCta}</button>
+        </div>
+      </article>
+    </div>
+
+    {/* La frise « un mois sur deux » — proposition provisoire, voir plus haut. */}
+    <div class="mx-auto mt-10 max-w-5xl">
+      <h3 class="text-center font-display text-xl font-700">{da.friseTitle}</h3>
+      <ol class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+        {frise.map((m) => (
+          <li class:list={['rounded-xl border-2 p-3 text-center', m.format === 'demo-achat' ? 'border-rust/50 bg-rust/5' : 'border-copper/40 bg-copper/5']}>
+            <p class="text-xs font-700 uppercase tracking-widest text-ink-soft/70 first-letter:uppercase">{m.month}</p>
+            <p class="mt-1 font-display text-lg font-700 first-letter:uppercase">{m.day}</p>
+            <p class:list={['mt-1 text-xs font-700 leading-snug', m.format === 'demo-achat' ? 'text-rust' : 'text-copper']}>{m.format === 'demo-achat' ? da.friseDemo : da.friseAtelier}</p>
+          </li>
+        ))}
+      </ol>
+      <p class="mt-3 text-center text-xs text-ink-soft/70">{da.friseNote}</p>
+    </div>
+
+    <div class="mx-auto mt-10 grid max-w-5xl gap-5 md:grid-cols-[1.3fr_1fr]">
+      <div class="rounded-card border border-ink/10 bg-cream p-6">
+        <h3 class="flex items-center gap-2 font-display text-lg font-700"><Icon name="lucide:package-open" class="h-5 w-5 text-copper" />{da.materielTitle}</h3>
+        <ul class="mt-3 space-y-1.5 text-sm text-ink-soft/90">
+          {da.materiel.map((m) => (
+            <li class="flex gap-2"><Icon name="lucide:check" class="mt-0.5 h-4 w-4 shrink-0 text-copper" />{m}</li>
+          ))}
+        </ul>
+      </div>
+      <div class="flex flex-col justify-between rounded-card border border-ink/10 bg-cream-deep/50 p-6">
+        <p class="flex gap-2 text-ink-soft/90"><Icon name="lucide:graduation-cap" class="mt-1 h-5 w-5 shrink-0 text-copper" />{da.coursText}</p>
+        <a href={L('/cours')} class="mt-4 inline-flex min-h-[44px] w-fit items-center rounded-full border border-ink/25 px-5 py-2 text-sm font-700 transition-colors hover:border-copper hover:text-copper">{da.coursCta} →</a>
+      </div>
+    </div>
+  </Section>
+
   {/* ═══ 2. LA PROMESSE — « qu'est-ce que ça va me faire, à MOI ? » ═══════
       🅓 SECTION AJOUTÉE LE 06/09/2026, ET C'EST LA CORRECTION DE FOND DE
          CETTE PAGE. Diagnostic établi en relisant ses propres commentaires de
@@ -653,7 +740,7 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
                   🚫 Ne pas revenir à un masquage par classe `display`. */}
               <div
                 data-badges
-                class:list={['flex flex-wrap items-center justify-center gap-2 sm:justify-start', (i === 0 || e.note) && 'mt-2']}
+                class:list={['flex flex-wrap items-center justify-center gap-2 sm:justify-start', (i === 0 || e.note || e.format) && 'mt-2']}
               >
                 {i === 0 && (
                   <span data-next-badge class="inline-flex items-center rounded-full bg-rust/15 px-3 py-1 text-[11px] font-700 uppercase tracking-widest text-rust">{sh.agendaNextLabel}</span>
@@ -661,8 +748,17 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
                 {e.note && (
                   <span class="inline-flex items-center rounded-full bg-gold/25 px-3 py-1 text-[11px] font-700 uppercase tracking-widest text-ink">{e.note}</span>
                 )}
+                {e.format && (
+                  <span class:list={['inline-flex items-center rounded-full px-3 py-1 text-[11px] font-700 uppercase tracking-widest', e.format === 'demo-achat' ? 'bg-rust text-cream' : 'bg-copper/15 text-copper']}>{da.formatBadge[e.format]}</span>
+                )}
               </div>
             </div>
+            {/* Atelier découverte : pas de réservation gratuite — liste
+                d'attente tant que David n'a pas choisi le moyen d'inscription
+                et de paiement (07/12/2026). */}
+            {e.format === 'atelier-decouverte' ? (
+              <button type="button" {...atelierWaitAttrs} class="block w-full shrink-0 rounded-full border-2 border-copper/60 px-5 py-3 text-center font-700 text-copper transition-colors hover:bg-copper hover:text-cream sm:w-auto">{da.atelierCta}</button>
+            ) : (
             <button
               type="button"
               data-booking="showcase-booking"
@@ -673,6 +769,7 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
               data-intro={bk.showcaseIntro}
               class="block w-full shrink-0 rounded-full bg-rust px-5 py-3 text-center font-700 text-cream transition-colors hover:bg-copper sm:w-auto"
             >{sh.agendaBookCta}</button>
+            )}
           </div>
         ))}
       </div>
@@ -740,6 +837,69 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
         </div>
       </div>
     </div>
+  </Section>
+
+  {/* ═══ 3 bis. ACHETER APRÈS AVOIR TESTÉ (07/12/2026) ════════════════════
+      Les conditions d'achat, écrites AVANT la venue (elles sont rappelées dans
+      le formulaire d'inscription). Mots et règles de David :
+      · Neotone, voie MISE EN AVANT : tester → repartir avec, sans délai,
+        selon le stock (temps réel sur /neotone), paiement en ligne à Neotone
+        AU PRÉALABLE, un jour ouvré, 7 % de remise ;
+      · Neotone, voie TOUJOURS VALABLE : en ligne, 5 %, livré chez soi —
+        ⛔ ne jamais l'amoindrir (pas de « seulement », pas de ton dissuasif) ;
+        même mécanisme que /neotone (calculateur → code de remise nominatif) ;
+      · essai privé 50 €/h, déduits si achat ;
+      · Yishama : pas de stock, on essaie puis on commande, coupon −5 %.
+      ⛔ Ne jamais parler de la commission de David ici. */}
+  <Section id="acheter" tone="cream-deep">
+    <SectionHeading eyebrow={da.achatEyebrow} title={da.achatTitle} intro={da.achatIntro} />
+    <div class="mx-auto mt-10 grid max-w-5xl gap-5 lg:grid-cols-[1.4fr_1fr]">
+      <article class="rounded-card border-2 border-rust/50 bg-cream p-6 shadow-md md:p-8">
+        <p class="inline-flex items-center rounded-full bg-rust px-3 py-1 text-[11px] font-700 uppercase tracking-widest text-cream">{da.neoSurPlaceTag}</p>
+        <h3 class="mt-4 font-display text-2xl font-700">{da.neoSurPlaceTitle}</h3>
+        <ul class="mt-4 space-y-2">
+          {da.neoSurPlacePoints.map((p) => (
+            <li class="flex gap-2 font-600 text-ink"><Icon name="lucide:check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-rust" />{p}</li>
+          ))}
+        </ul>
+        <p class="mt-4 text-sm text-ink-soft/85">
+          {da.neoSurPlaceStock}{' '}
+          <a href={L('/neotone')} class="font-700 text-rust underline underline-offset-4 hover:text-copper">lesagedavid.fr/neotone →</a>
+        </p>
+        <p class="mt-4 flex gap-3 rounded-xl bg-gold/15 px-4 py-3 text-sm font-600 text-ink">
+          <Icon name="lucide:calendar-check" class="mt-0.5 h-5 w-5 shrink-0 text-rust" />{da.neoSurPlacePay}
+        </p>
+      </article>
+      <div class="grid gap-5">
+        <article class="rounded-card border border-ink/15 bg-cream p-6">
+          <h3 class="flex items-center gap-2 font-display text-lg font-700"><Icon name="lucide:truck" class="h-5 w-5 text-copper" />{da.neoEnLigneTitle}</h3>
+          <p class="mt-2 text-sm text-ink-soft/90">{da.neoEnLigneText}</p>
+          <a href={L('/neotone') + '#calculateur'} class="mt-4 inline-flex min-h-[44px] items-center rounded-full border border-ink/25 px-5 py-2 text-sm font-700 transition-colors hover:border-copper hover:text-copper">{da.neoEnLigneCta} →</a>
+        </article>
+        <article class="rounded-card border border-ink/15 bg-cream p-6">
+          <h3 class="flex items-center gap-2 font-display text-lg font-700"><Icon name="lucide:user-round" class="h-5 w-5 text-copper" />{da.essaiTitle}</h3>
+          <p class="mt-2 text-sm text-ink-soft/90">{da.essaiText}</p>
+          <button type="button" {...privateAttrs} class="mt-4 inline-flex min-h-[44px] items-center rounded-full border border-ink/25 px-5 py-2 text-sm font-700 transition-colors hover:border-copper hover:text-copper">{da.essaiCta}</button>
+        </article>
+      </div>
+    </div>
+    <article class="mx-auto mt-5 flex max-w-5xl flex-col gap-5 rounded-card border-2 border-copper/40 bg-cream p-6 md:flex-row md:items-center md:p-8">
+      <img src="/images/yishama-paris-partenaire-officiel.webp" width="1080" height="1350" alt={da.yParisImgAlt1} loading="lazy" class="mx-auto w-40 shrink-0 rounded-xl shadow-md md:mx-0" />
+      <div class="flex-1">
+        <h3 class="font-display text-2xl font-700">{da.yishamaTitle}</h3>
+        <p class="mt-2 text-ink-soft/90">{da.yishamaText}</p>
+        <div class="mt-4 flex flex-wrap items-center gap-3">
+          <span class="text-[11px] font-700 uppercase tracking-widest text-ink-soft/70">{da.couponLabel}</span>
+          <code class="rounded-lg border-2 border-dashed border-copper/60 bg-copper/5 px-4 py-2 font-display text-lg font-700 tracking-wide text-copper">{YISHAMA_COUPON}</code>
+          <button type="button" data-copy-code={YISHAMA_COUPON} data-copied={da.couponCopied} class="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-copper/50 px-4 py-2 text-sm font-700 text-copper transition-colors hover:bg-copper hover:text-cream">
+            <Icon name="lucide:copy" class="h-4 w-4" /><span data-copy-label>{da.couponCopy}</span>
+          </button>
+        </div>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <Button href={L('/yishama')} variant="ghost">{da.yishamaCta}</Button>
+        </div>
+      </div>
+    </article>
   </Section>
 
   {/* ═══ 4. LE LIEU ET L'ACCÈS — « je débarque où, et j'y arrive comment ? »
@@ -1450,4 +1610,20 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
     reminder?.remove()
     fallback?.classList.remove('hidden')
   }
+
+  // ── 🏷️ Copier le coupon Yishama (07/12/2026) — même principe que le partage :
+  //    presse-papiers, repli execCommand. Aucune dépendance.
+  document.querySelectorAll<HTMLButtonElement>('[data-copy-code]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const code = btn.dataset.copyCode || ''
+      let ok = false
+      try { await navigator.clipboard.writeText(code); ok = true } catch {
+        const ta = document.createElement('textarea'); ta.value = code; document.body.appendChild(ta); ta.select()
+        try { ok = document.execCommand('copy') } catch {}
+        ta.remove()
+      }
+      const label = btn.querySelector('[data-copy-label]')
+      if (ok && label) { const prev = label.textContent; label.textContent = btn.dataset.copied || '✓'; setTimeout(() => { label.textContent = prev }, 2000) }
+    })
+  })
 </script>

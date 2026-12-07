@@ -1136,8 +1136,8 @@ const fr = {
     formatLabel: 'En présentiel ou en visio ?',
     formatInPerson: 'En présentiel — showroom Paris 20ᵉ',
     formatRemote: 'En visio',
-    showcaseTitle: 'Réserver ma place à la rencontre',
-    showcaseIntro: 'Rencontre publique gratuite au showroom de Paris 20ᵉ. Réservation conseillée, les places sont limitées.',
+    showcaseTitle: 'Réserver ma place à la démo achat',
+    showcaseIntro: 'Démo gratuite au showroom de Paris 20ᵉ, réservée aux personnes qui ont un projet d’achat. Les places sont limitées.',
     // ── SHOWCASE : « pour quel(s) instrument(s) viens-tu ? » (17/08/2026) ─────
     // Posée UNIQUEMENT sur une réservation de showcase. Facultative : elle sert
     // à préparer la séance et à cibler les emails ensuite, pas à filtrer.
@@ -2295,7 +2295,7 @@ const fr = {
     // pouvait croire qu'il s'était trompé d'événement. Le Neotone reste le
     // FER DE LANCE (« un showcase Neotone, il n'y en a pas d'autre, c'est
     // très attractif ») : on ÉLARGIT, on ne remplace pas par une liste plate.
-    heroLead: 'Une rencontre gratuite, une quinzaine de personnes, et tout ce que je joue sorti pour toi : le Neotone en tête d’affiche, mes handpans acoustiques Yishama, la harpe africaine Gonilélé, la calebasse et les micros pour handpan. Tu les entends, tu les joues, le même jour.',
+    heroLead: 'Un mois sur deux, une démo gratuite réservée aux personnes qui ont un vrai projet d’achat ; l’autre mois, un atelier découverte à prix libre (dès 20 €). Une quinzaine de personnes, et tout ce que je joue sorti pour toi : le Neotone en tête d’affiche, mes handpans acoustiques Yishama, la harpe africaine Gonilélé, la calebasse et les micros pour handpan. Tu les entends, tu les joues, le même jour.',
 
     // ══════════════════════════════════════════════════════════════════════
     // 🅓 LA PROMESSE — LES QUATRE RENCONTRES (06/09/2026)
@@ -2351,7 +2351,7 @@ const fr = {
         d: 'Le plus difficile à raconter, et le seul que personne ne peut vivre à ta place : ce que ça te fait, à toi, de poser les mains sur ces instruments et de t’entendre en jouer.',
       },
     ],
-    promiseNote: 'Tu découvriras aussi Handpan Constellation Studio, l’application que j’ai créée pour rendre la musique visible. Et c’est gratuit : la rencontre publique ne coûte rien — il faut juste réserver ta place.',
+    promiseNote: 'Tu découvriras aussi Handpan Constellation Studio, l’application que j’ai créée pour rendre la musique visible. Et si tu as un projet d’achat, la démo est gratuite — il faut juste réserver ta place.',
 
     // 🤝 VENIR À PLUSIEURS (06/09/2026, demande de David : « qu’elle
     //    communique même à des amis pour venir vivre cette expérience
@@ -2777,7 +2777,7 @@ const fr = {
     agendaEyebrow: 'Agenda',
     // 🔎 06/09/2026 — le titre porte ce que les gens tapent (« essayer un
     //    handpan », « handpan Paris ») au lieu du seul mot d'agenda.
-    agendaTitle: 'Essayer un handpan à Paris : les prochaines dates, gratuites',
+    agendaTitle: 'Essayer un handpan à Paris : les prochaines dates',
     // 🚨 RÉSERVATION OBLIGATOIRE (tranché par David le 17/08/2026) : « la
     // réservation est obligatoire, je veux savoir qui vient et récupérer les
     // infos des gens ». La page disait encore « Entrée libre — réservation
@@ -2785,15 +2785,15 @@ const fr = {
     // ⚠️ Le showcase reste GRATUIT : c'est la RÉSERVATION qui devient
     // nécessaire, jamais l'entrée qui devient payante. Ne pas réintroduire
     // « entrée libre », « réservation conseillée » ni « sans inscription ».
-    agendaIntro: 'Présentation des Neotone par David Lesage — et découverte de tout ce qui se joue au Nid : handpans acoustiques Yishama, harpe africaine Gonilélé, calebasse, micros pour handpan. Tout est essayable sur place. Gratuit — une quinzaine de personnes, pas plus, pour que chacun ait le temps de jouer · réservation nécessaire.',
+    agendaIntro: 'Présentation des Neotone par David Lesage — et découverte de tout ce qui se joue au Nid : handpans acoustiques Yishama, harpe africaine Gonilélé, calebasse, micros pour handpan. Tout est essayable sur place. Démo gratuite, réservée aux personnes qui envisagent un achat — une quinzaine de personnes, pas plus, pour que chacun ait le temps de jouer · réservation nécessaire.',
     agendaEmpty: 'Prochaines dates en préparation',
     agendaEmptyText: 'Les prochaines dates sont en cours de calage. Laisse-moi ton email : tu seras prévenu·e en premier, avant l’annonce publique.',
     agendaEmptyCta: 'Me prévenir de la prochaine date',
-    agendaNextLabel: 'Prochaine rencontre gratuite',
+    agendaNextLabel: 'Prochaine date',
     agendaCount: '{n} date à venir',
     agendaCountPlural: '{n} dates à venir',
     // Mots de David (16/08/2026), affichés sous la date dans le hero.
-    agendaSeats: 'Gratuit sur réservation · une quinzaine de personnes, pas plus',
+    agendaSeats: 'Démo gratuite sur réservation, réservée aux projets d’achat · une quinzaine de personnes, pas plus',
     agendaCta: 'Être prévenu·e des prochaines rencontres',
     // 🚨 AFFICHÉ UNE SEULE FOIS DEPUIS LE 21/08/2026, AU-DESSUS DE LA LISTE.
     //    AVANT : ce titre était le <h3> de CHACUNE des cinq lignes de l'agenda.

@@ -2,6 +2,25 @@
 
 Statuts : `⏳ en cours` · `✅ fait (date)` · `🔒 bloqué sur X` · `🅨 → Yannick`
 
+## 07/12/2026 — Showroom : n'accueillir gratuitement que les vrais projets d'achat (+ page Yishama)
+
+Contexte : avant-hier, 11 personnes sans budget ni projet d'achat, une journée perdue (préparation + rangement).
+
+| Date | Demande (mots de David) | Statut |
+|---|---|---|
+| 07/12 | Deux formats en alternance — démo GRATUITE : « Si tu envisages l'achat d'un Neotone ou d'un Yishama, d'un micro Muling ou HISONG, d'un pied de handpan Atlas (All ou Pro), d'un gonilele (harpe africaine), tu es au bon endroit. Je te fais la démo, tu testes en vrai, et tu prends ta décision d'achat. Tu bénéficies d'un tarif préférentiel. » | ⏳ en cours (local, non publié) |
+| 07/12 | « Si ton intention est simplement de découvrir ces instruments, je propose un atelier découverte un mois sur deux. Je t'accompagne dans la découverte de ces instruments pendant 2h. Prix libre à partir de 20 €. » | ⏳ en cours (local, non publié) |
+| 07/12 | Matériel à disposition : 2 Neotone au casque ; 2 handpans Yishama acoustiques (un D Kurd 18 notes et un E majeur 18 notes) ; plusieurs gonileles ; 1 micro HISONG (voix / handpan / tout instrument) ; 1 micro de contact Muling pour handpan ; 2 pieds de handpan Atlas (All et Pro) | ⏳ en cours (local, non publié) |
+| 07/12 | « Si tu souhaites un vrai cours de découverte ou de pratique, prends un cours particulier avec moi (60 €/h ou 75 € 1h30). » | ⏳ en cours (local, non publié) |
+| 07/12 | Ne PAS affecter de dates précises à l'un ou l'autre format (alternance pas encore tranchée) | 🔒 bloqué sur la décision de David (proposition provisoire affichée en frise : démo 30/01, 14/03, 22/05 · atelier 27/02, 24/04, 27/06) |
+| 07/12 | « je pense qu'il faut mettre a jour la page du showroom pour que ce soit bien clair la notion de l'alternance des deux type d'évènement » | ⏳ en cours (local, non publié) |
+| 07/12 | NEOTONE : la personne peut REPARTIR AVEC L'INSTRUMENT (selon le stock, affiché en temps réel sur /neotone/) MAIS doit avoir AU PRÉALABLE payé en ligne à Neotone, paiement possible seulement un JOUR OUVRÉ ; 7 % de remise — à rappeler dans le formulaire | ⏳ en cours (local, non publié) |
+| 07/12 | « concernant l'achat du neotone il reste toujours possible de faire un achat en ligne avec une réduction de 5% ou la personne est livré chez elle et il ne faut pas l'amoindrir meme si l'idée c'est de pousser les gens a venir tester l'instrument pour se faire une vrais idée et de repartir avec sans délais d'attente » | ⏳ en cours (local, non publié) |
+| 07/12 | Essai PRIVÉ toujours possible : 50 €/h ; si la personne achète, ces 50 € sont déduits de l'achat | ⏳ en cours (local, non publié) |
+| 07/12 | YISHAMA : pas de stock ; on vient essayer chez David puis on commande ; coupon de réduction de 5 % « LesageParis5 » — à mettre en valeur sur /showroom/ ET /yishama/ | ⏳ en cours (local, non publié) |
+| 07/12 | Mettre à jour /yishama/ avec les infos du mail « yishama paris » et quelques images | ⏳ en cours (local, non publié) |
+| 07/12 | Case à cocher « j'ai un projet d'achat et j'ai pris connaissance des prix / conditions » dans le formulaire d'inscription | ⏳ en cours (local, non publié) |
+
 | Date | Demande (mots de David) | Statut |
 |---|---|---|
 | 06/09 | « le mot « Hybride » à retirer de 6 endroits hors blog » | ✅ fait 06/09 (commit 5ff8a01, 9 textes FR/EN/ES + 4 commentaires, déployé) |

@@ -959,8 +959,8 @@ export const en: Dict = {
     formatLabel: 'In person or online?',
     formatInPerson: 'In person: Paris showroom (20th arrondissement)',
     formatRemote: 'Online',
-    showcaseTitle: 'Reserve my spot at the gathering',
-    showcaseIntro: 'Free public gathering at the Paris showroom (20th arrondissement). Booking recommended, as places are limited.',
+    showcaseTitle: 'Reserve my spot at the buyer’s demo',
+    showcaseIntro: 'Free demo at the Paris showroom (20th arrondissement), for people planning to buy. Places are limited.',
     // Showcase only — "which instrument(s) are you coming for?" (see dict.ts).
     // Optional on purpose. No "Other" option and no free-text field: the
     // existing message box already covers it (David, 17/08/2026).
@@ -1915,7 +1915,7 @@ export const en: Dict = {
     // 🚨 See dict.ts: opened up on 18/08/2026 at David's explicit request. The
     // Neotone stays the headline act — we WIDEN, we do not replace it with a
     // flat list where everything weighs the same.
-    heroLead: 'A free gathering, around fifteen people, and everything I play brought out for you: the Neotone as the headline act, my Yishama acoustic handpans, the Gonilélé African harp, the calabash and the handpan microphones. You hear them, you play them, on the same day.',
+    heroLead: 'Every other month, a free demo for people with a real plan to buy; the other month, a pay-what-you-want discovery workshop (from €20). Around fifteen people, and everything I play brought out for you: the Neotone as the headline act, my Yishama acoustic handpans, the Gonilélé African harp, the calabash and the handpan microphones. You hear them, you play them, on the same day.',
 
     // ══════════════════════════════════════════════════════════════════════
     // 🅓 THE PROMISE — THE FOUR ENCOUNTERS (06/09/2026)
@@ -1948,7 +1948,7 @@ export const en: Dict = {
         d: 'The hardest one to describe, and the only one nobody can live for you: what it does to you to put your hands on these instruments and hear yourself play them.',
       },
     ],
-    promiseNote: 'You’ll also discover Handpan Constellation Studio, the app I created to make music visible. And it’s free: the public gathering costs nothing, you just need to book your place.',
+    promiseNote: 'You’ll also discover Handpan Constellation Studio, the app I created to make music visible. And if you are planning to buy, the demo is free: you just need to book your place.',
 
     // 🤝 COMING TOGETHER (06/09/2026) — see dict.ts. Deliberately sober: no
     //    share banner, no social icons. Native share, clipboard fallback.
@@ -2253,18 +2253,18 @@ export const en: Dict = {
     bookVisitCta: 'Book my showroom slot (paid)',
     bookPrivateCta: 'Book an individual appointment',
     agendaEyebrow: 'Agenda',
-    agendaTitle: 'Try a handpan in Paris: the next free dates',
+    agendaTitle: 'Try a handpan in Paris: the next dates',
     // 🚨 See dict.ts: booking is MANDATORY (David, 17/08/2026). The showcase
     // stays FREE — it is the booking that becomes required, never the entry
     // that becomes paid. Do not reintroduce "free entry" / "booking recommended".
-    agendaIntro: 'Neotone presentation by David Lesage, and a chance to discover everything else played at Le Nid: Yishama acoustic handpans, the Gonilélé African harp, the calabash, handpan microphones. You can try all of it on the spot. Free: about fifteen people, no more, so that everyone gets time to play · booking required.',
+    agendaIntro: 'Neotone presentation by David Lesage, and a chance to discover everything else played at Le Nid: Yishama acoustic handpans, the Gonilélé African harp, the calabash, handpan microphones. You can try all of it on the spot. Free demo, for people who are thinking of buying: about fifteen people, no more, so that everyone gets time to play · booking required.',
     agendaEmpty: 'Upcoming dates in preparation',
     agendaEmptyText: 'The next dates are being finalised. Leave me your email and you’ll be the first to know, before the public announcement.',
     agendaEmptyCta: 'Notify me of the next date',
-    agendaNextLabel: 'Next free gathering',
+    agendaNextLabel: 'Next date',
     agendaCount: '{n} upcoming date',
     agendaCountPlural: '{n} upcoming dates',
-    agendaSeats: 'Free, booking required · about fifteen people, no more',
+    agendaSeats: 'Free demo, booking required, for buying projects · about fifteen people, no more',
     agendaCta: 'Get notified about upcoming gatherings',
     // 🚨 RENDERED ONCE ONLY SINCE 21/08/2026, ABOVE THE LIST.
     //    It used to be the <h3> of EACH of the five agenda rows: five rows,

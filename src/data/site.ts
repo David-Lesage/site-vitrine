@@ -148,11 +148,25 @@ export const footerNav = [
 //    Même constante côté email : `SHOWCASE_DURATION_MIN` (_shared/showcase-email.ts).
 export const SHOWCASE_DURATION_MIN = 120
 
+// 🔁 DEUX FORMATS EN ALTERNANCE (07/12/2026, décision de David) : chaque date
+//    porte son `format` — 'demo-achat' (gratuit, réservé aux personnes qui ont
+//    un projet d'achat) ou 'atelier-decouverte' (prix libre dès 20 €, 2h).
+//    L'étiquette s'affiche sur la ligne de l'agenda (textes : src/i18n/demoAchat.ts).
+//    Sans `format`, la ligne s'affiche comme avant (aucune étiquette).
+//    ⚠️ L'alternance n'est PAS encore tranchée par David : ne pas attribuer de
+//    format aux dates sans sa décision. La proposition provisoire vit dans
+//    `alternancePropositionProvisoire` (src/data/showroom.ts), frise seulement.
+//    ⚠️ Le bouton d'une date « atelier-decouverte » ouvre pour l'instant la
+//    liste d'attente (pas la réservation gratuite) : le moyen d'inscription et
+//    de paiement de l'atelier reste à décider par David.
+export type ShowcaseFormat = 'demo-achat' | 'atelier-decouverte'
+
 export const agendaEvents: readonly {
   date: string
   start: string
   end: string
   note?: string
+  format?: ShowcaseFormat
 }[] = [
   { date: '2026-08-23', start: '16:00', end: '19:00' },
   { date: '2026-09-19', start: '16:00', end: '19:00' },

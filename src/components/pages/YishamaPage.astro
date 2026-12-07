@@ -30,6 +30,7 @@ import { getDict } from '@/i18n/dict'
 import { localizePath } from '@/i18n/utils'
 import { breadcrumbLdJson, videoLdJson } from '@/lib/ldJson'
 import type { Lang } from '@/i18n/config'
+import { getDemoAchat, YISHAMA_COUPON } from '@/i18n/demoAchat'
 
 interface Props { lang: Lang }
 const { lang } = Astro.props
@@ -37,6 +38,8 @@ const t = getDict(lang)
 const y = t.yishama
 const d = t.data
 const L = (p: string) => localizePath(p, lang)
+// Yishama à Paris (07/12/2026) — textes : src/i18n/demoAchat.ts
+const da = getDemoAchat(lang)
 
 const factLabels = y.pairFactLabels as Record<string, string>
 const makerIcons = ['lucide:stamp', 'lucide:ruler', 'lucide:wrench', 'lucide:sparkles']
@@ -84,6 +87,55 @@ const ld = [
       <div class="overflow-hidden rounded-card shadow-md">
         <img src="/images/yishama-hero-david.webp" width="1800" height="1200" alt={y.heroImgAlt} class="w-full object-cover" loading="eager" />
       </div>
+    </div>
+  </Section>
+
+  {/* ───────────── 0 bis. YISHAMA À PARIS : ESSAIE, PUIS COMMANDE (07/12/2026) ─────────────
+      Source : la lettre d'information de Yishama du 12/11/2026 (« Yishama Has
+      a Home in Paris ») — Le Nid y est annoncé comme leur premier partenaire
+      en France ; les deux visuels viennent de cette lettre (hébergés par
+      Yishama, copiés ici en webp). Règles de David (07/12/2026) : pas de
+      stock Yishama chez lui, on essaie puis on commande, coupon −5 %
+      « LesageParis5 ».
+      ⛔ NON REPRIS de la lettre, volontairement : l'offre « −250 € » (expirée
+      le 30/11/2026), les prix des instruments en stock (datés, en dollars),
+      et « un an d'accès gratuit à l'app avec le code » (à confirmer par
+      David avant toute publication). */}
+  <Section id="paris" tone="cream-deep">
+    <div class="grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
+      <div>
+        <SectionHeading align="left" eyebrow={da.yParisEyebrow} title={da.yParisTitle} />
+        <p class="mt-5 text-lg leading-relaxed text-ink-soft/90">{da.yParisLead}</p>
+        <ol class="mt-6 space-y-4">
+          {da.yParisSteps.map((st, i) => (
+            <li class="flex gap-4">
+              <span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-copper font-display text-lg font-700 text-cream">{i + 1}</span>
+              <div>
+                <p class="font-display text-lg font-700">{st.t}</p>
+                <p class="text-ink-soft/85">{st.d}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <div class="mt-7 flex flex-wrap items-center gap-3 rounded-card border-2 border-dashed border-copper/50 bg-cream p-4">
+          <span class="text-[11px] font-700 uppercase tracking-widest text-ink-soft/70">{da.couponLabel}</span>
+          <code class="font-display text-xl font-700 tracking-wide text-copper">{YISHAMA_COUPON}</code>
+          <button type="button" data-copy-code={YISHAMA_COUPON} data-copied={da.couponCopied} class="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-copper/50 px-4 py-2 text-sm font-700 text-copper transition-colors hover:bg-copper hover:text-cream">
+            <Icon name="lucide:copy" class="h-4 w-4" /><span data-copy-label>{da.couponCopy}</span>
+          </button>
+        </div>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <Button href={L('/showroom') + '#formats'} variant="primary">{da.yParisCtaShowroom}</Button>
+          <Button href={yishamaUrl} variant="ghost" external>{da.yParisCtaShop}</Button>
+        </div>
+      </div>
+      <figure>
+        <div class="grid grid-cols-2 gap-3">
+          <img src="/images/yishama-paris-partenaire-officiel.webp" width="1080" height="1350" alt={da.yParisImgAlt1} data-lb="yishama-paris" class="w-full rounded-card shadow-md" loading="lazy" />
+          <img src="/images/yishama-paris-le-nid-partenaire.webp" width="1080" height="1350" alt={da.yParisImgAlt2} data-lb="yishama-paris" class="w-full rounded-card shadow-md" loading="lazy" />
+        </div>
+        <figcaption class="mt-3 text-sm text-ink-soft/75">{da.yParisImgCaption}</figcaption>
+      </figure>
     </div>
   </Section>
 
@@ -788,3 +840,20 @@ const ld = [
     labels={{ close: y.lightbox.close, prev: y.lightbox.prev, next: y.lightbox.next, zoom: y.lightbox.zoom }}
   />
 </Layout>
+
+<script>
+  // Copier le coupon Yishama (07/12/2026) — presse-papiers, repli execCommand.
+  document.querySelectorAll<HTMLButtonElement>('[data-copy-code]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const code = btn.dataset.copyCode || ''
+      let ok = false
+      try { await navigator.clipboard.writeText(code); ok = true } catch {
+        const ta = document.createElement('textarea'); ta.value = code; document.body.appendChild(ta); ta.select()
+        try { ok = document.execCommand('copy') } catch {}
+        ta.remove()
+      }
+      const label = btn.querySelector('[data-copy-label]')
+      if (ok && label) { const prev = label.textContent; label.textContent = btn.dataset.copied || '✓'; setTimeout(() => { label.textContent = prev }, 2000) }
+    })
+  })
+</script>

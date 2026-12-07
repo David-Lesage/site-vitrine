@@ -255,3 +255,23 @@ export const showroomAlsoGallery: ShowroomPhoto[] = [
   { id: 'hisong', src: '/images/prod-hisong-7.jpg', w: 731, h: 1300 },
   { id: 'muling', src: '/images/prod-muling-2.jpg', w: 1200, h: 675 },
 ]
+
+// ============================================================
+// 🔁 ALTERNANCE DES DEUX FORMATS — PROPOSITION PROVISOIRE (07/12/2026)
+// ============================================================
+// ⚠️ PAS UNE DÉCISION DE DAVID. C'est l'exemple transmis pendant la session du
+//    07/12 pour illustrer « un mois sur deux » dans la frise de /showroom.
+//    David n'a pas encore tranché quelles dates portent quel format.
+//    Ces dates ne sont PAS réservables : elles ne vivent QUE dans la frise.
+//    Les dates réservables restent `agendaEvents` (src/data/site.ts), avec
+//    leur champ `format`. Quand David tranche : corriger ici ET poser
+//    `format` dans `agendaEvents` (+ `app_public_config.showcase_agenda`).
+// ============================================================
+export const alternancePropositionProvisoire: { date: string; format: 'demo-achat' | 'atelier-decouverte' }[] = [
+  { date: '2027-01-30', format: 'demo-achat' },
+  { date: '2027-02-27', format: 'atelier-decouverte' },
+  { date: '2027-03-14', format: 'demo-achat' },
+  { date: '2027-04-24', format: 'atelier-decouverte' },
+  { date: '2027-05-22', format: 'demo-achat' },
+  { date: '2027-06-27', format: 'atelier-decouverte' },
+]
