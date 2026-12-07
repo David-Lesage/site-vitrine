@@ -48,8 +48,22 @@ export function officialEnd(start: string): string {
   return `${String(Math.floor(total / 60)).padStart(2, '0')}:${String(total % 60).padStart(2, '0')}`
 }
 
-/** Showcases À VENIR uniquement, du plus proche au plus lointain. */
+/**
+ * Showcases À VENIR réservables par le formulaire (démos gratuites), du plus
+ * proche au plus lointain. Les ateliers découverte (payants, HelloAsso) en
+ * sont EXCLUS depuis le 07/12/2026 — voir `upcomingAgenda()`.
+ */
 export function upcomingShowcases(lang: Lang): ShowcaseDate[] {
+  return upcomingAgenda(lang).filter((e) => e.format !== 'atelier-decouverte')
+}
+
+/** Ateliers découverte à venir (07/12/2026). */
+export function upcomingAteliers(lang: Lang): ShowcaseDate[] {
+  return upcomingAgenda(lang).filter((e) => e.format === 'atelier-decouverte')
+}
+
+/** TOUTES les dates à venir, démos et ateliers mêlés (page /showroom). */
+export function upcomingAgenda(lang: Lang): ShowcaseDate[] {
   const locale = numberLocale(lang)
   const todayIso = new Date().toISOString().slice(0, 10)
   const fmt = (d: Date, opts: Intl.DateTimeFormatOptions) =>

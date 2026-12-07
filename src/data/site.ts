@@ -153,12 +153,15 @@ export const SHOWCASE_DURATION_MIN = 120
 //    un projet d'achat) ou 'atelier-decouverte' (prix libre dès 20 €, 2h).
 //    L'étiquette s'affiche sur la ligne de l'agenda (textes : src/i18n/demoAchat.ts).
 //    Sans `format`, la ligne s'affiche comme avant (aucune étiquette).
-//    ⚠️ L'alternance n'est PAS encore tranchée par David : ne pas attribuer de
-//    format aux dates sans sa décision. La proposition provisoire vit dans
-//    `alternancePropositionProvisoire` (src/data/showroom.ts), frise seulement.
-//    ⚠️ Le bouton d'une date « atelier-decouverte » ouvre pour l'instant la
-//    liste d'attente (pas la réservation gratuite) : le moyen d'inscription et
-//    de paiement de l'atelier reste à décider par David.
+//    ✅ Répartition VALIDÉE par David le 07/12/2026 (dates 2027 ci-dessous,
+//    recopiées de l'agenda Google public du Nid, 15h–17h).
+//    · 'demo-achat' → réservable par le formulaire (BookingForm, showcase-booking) ;
+//    · 'atelier-decouverte' → inscription + paiement sur la billetterie HelloAsso
+//      (`ATELIER_DECOUVERTE_URL`, src/i18n/demoAchat.ts). Ces dates sont
+//      EXCLUES de `upcomingShowcases()` (accueil, formulaire, e-mails de liste
+//      d'attente, retrait Neotone) : elles ne sont ni gratuites ni réservables ici.
+//    ⚠️ `app_public_config.showcase_agenda` (base, côté app) n'est pas mis à jour
+//    par ce fichier : les e-mails de report n'y verront pas ces dates.
 export type ShowcaseFormat = 'demo-achat' | 'atelier-decouverte'
 
 export const agendaEvents: readonly {
@@ -173,6 +176,12 @@ export const agendaEvents: readonly {
   { date: '2026-10-18', start: '16:00', end: '19:00' },
   { date: '2026-11-14', start: '16:00', end: '18:00' },
   { date: '2026-12-05', start: '15:00', end: '17:00' },
+  { date: '2027-01-30', start: '15:00', end: '17:00', format: 'demo-achat' },
+  { date: '2027-02-27', start: '15:00', end: '17:00', format: 'atelier-decouverte' },
+  { date: '2027-03-14', start: '15:00', end: '17:00', format: 'demo-achat' },
+  { date: '2027-04-24', start: '15:00', end: '17:00', format: 'atelier-decouverte' },
+  { date: '2027-05-22', start: '15:00', end: '17:00', format: 'demo-achat' },
+  { date: '2027-06-27', start: '15:00', end: '17:00', format: 'atelier-decouverte' },
 ]
 
 // 🥁 GROUPE DE PRATIQUE CALEBASSE (07/12/2026) — affiché sur /cours (#ateliers).

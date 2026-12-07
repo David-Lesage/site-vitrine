@@ -115,8 +115,8 @@ const fr: Textes = {
   atelierText: 'Si ton intention est simplement de découvrir ces instruments, je propose un atelier découverte un mois sur deux. Je t’accompagne dans la découverte de ces instruments pendant 2h. Prix libre à partir de 20 €.',
   atelierBuy: 'Et si l’envie se confirme, tu peux aussi acheter à l’atelier, aux mêmes conditions qu’à la démo.',
   atelierPrice: 'Prix libre dès 20 €',
-  atelierHow: 'Laisse ton email : je te préviens dès que la date du prochain atelier est ouverte.',
-  atelierCta: 'Être prévenu·e du prochain atelier',
+  atelierHow: 'Inscription et paiement en ligne sur HelloAsso, pour la date de ton choix.',
+  atelierCta: 'S’inscrire à l’atelier découverte ↗',
   atelierWaitTitle: 'Être prévenu·e du prochain atelier découverte',
   atelierWaitIntro: 'Atelier découverte de 2h au Nid, un mois sur deux, prix libre à partir de 20 €. Laisse tes coordonnées : je te préviens dès que la prochaine date est ouverte.',
 
@@ -134,7 +134,7 @@ const fr: Textes = {
   ],
 
   friseTitle: 'Le rythme : un mois sur deux',
-  friseNote: 'Dates indicatives : seules celles de l’agenda ouvrent l’inscription.',
+  friseNote: 'Touche une date pour t’inscrire : la démo achat ouvre le formulaire, l’atelier découverte la billetterie HelloAsso.',
   friseDemo: 'Démo achat · gratuit',
   friseAtelier: 'Atelier découverte · dès 20 €',
 
@@ -217,8 +217,8 @@ const en: Textes = {
   atelierText: 'If you simply want to discover these instruments, I run a discovery workshop every other month. I guide you through discovering these instruments for 2 hours. Pay what you want, from €20.',
   atelierBuy: 'And if the wish grows, you can also buy at the workshop, on the same terms as at the demo.',
   atelierPrice: 'Pay what you want, from €20',
-  atelierHow: 'Leave your email: I’ll let you know as soon as the next workshop date opens.',
-  atelierCta: 'Tell me about the next workshop',
+  atelierHow: 'Sign up and pay online on HelloAsso, for the date of your choice.',
+  atelierCta: 'Sign up for the discovery workshop ↗',
   atelierWaitTitle: 'Tell me about the next discovery workshop',
   atelierWaitIntro: '2-hour discovery workshop at Le Nid, every other month, pay what you want from €20. Leave your details: I’ll let you know as soon as the next date opens.',
 
@@ -236,7 +236,7 @@ const en: Textes = {
   ],
 
   friseTitle: 'The rhythm: every other month',
-  friseNote: 'Indicative dates: only the dates in the calendar open booking.',
+  friseNote: 'Tap a date to sign up: the buyer’s demo opens the form, the discovery workshop opens the HelloAsso ticket page.',
   friseDemo: 'Buyer’s demo · free',
   friseAtelier: 'Discovery workshop · from €20',
 
@@ -297,6 +297,9 @@ const en: Textes = {
   yParisCtaShowroom: 'See the showroom dates',
   yParisCtaShop: 'Order on yishama.com',
 }
+
+/** Billetterie HelloAsso de l'atelier découverte (publiée le 07/12/2026). */
+export const ATELIER_DECOUVERTE_URL = 'https://www.helloasso.com/associations/resonances-productions/evenements/atelier-decouverte-des-instruments-au-nid'
 
 /** Paiement de l'essai privé (David, 07/12/2026) — HelloAsso « Démonstration privée » : 50 € (1h), 70 € (1h30). */
 export const DEMO_PRIVEE_URL = 'https://www.helloasso.com/associations/resonances-productions/boutiques/demonstration-prive-avec-david-lesage'

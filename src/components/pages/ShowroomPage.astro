@@ -9,7 +9,7 @@ import { getDict } from '@/i18n/dict'
 import { localizePath } from '@/i18n/utils'
 import { localBusinessLdJson, breadcrumbLdJson, videoLdJson } from '@/lib/ldJson'
 import YouTube from '@/components/YouTube.astro'
-import { upcomingShowcases } from '@/lib/agenda'
+import { upcomingAgenda } from '@/lib/agenda'
 import { priceForKind, priceGrid } from '@/lib/sessions'
 import { getCoursePrices } from '@/lib/helloassoCatalogue'
 import BookingForm from '@/components/BookingForm.astro'
@@ -18,8 +18,7 @@ import Lightbox from '@/components/Lightbox.astro'
 import { showroomGallery, showroomAlsoGallery, showroomHeroGallery, showroomPhotos, FRANCE_EXCLUSIVITY_ACTIVE } from '@/data/showroom'
 import { atlasProPhotos, atlasAllPhotos, atlasProHeightSquare } from '@/data/atlas'
 import type { Lang } from '@/i18n/config'
-import { getDemoAchat, YISHAMA_COUPON, DEMO_PRIVEE_URL } from '@/i18n/demoAchat'
-import { alternancePropositionProvisoire } from '@/data/showroom'
+import { getDemoAchat, YISHAMA_COUPON, DEMO_PRIVEE_URL, ATELIER_DECOUVERTE_URL } from '@/i18n/demoAchat'
 import { yishamaUrl } from '@/data/yishama'
 import { models as neotoneModels } from '@/data/neotone'
 import { numberLocale } from '@/i18n/utils'
@@ -270,25 +269,27 @@ const eventHighlight = 0
 // donnait l'impression d'un agenda mort. Le tri se fait au build (voir
 // `upcomingShowcases`), et un filet côté client (<script> plus bas) protège
 // d'une page mise en cache.
-const agenda = upcomingShowcases(lang).map((e) => ({
+// Démos ET ateliers (07/12/2026) : chaque ligne porte son `format`.
+const agenda = upcomingAgenda(lang).map((e) => ({
   ...e,
   dateLong: e.long,
   time: sh.agendaEventTime.replace('{start}', e.start).replace('{end}', e.end),
 }))
-const next = agenda[0]
+// La carte du hero ne met en avant qu'une date RÉSERVABLE par le formulaire.
+const next = agenda.find((e) => e.format !== 'atelier-decouverte')
 // 🔁 Deux formats en alternance (07/12/2026) — textes : src/i18n/demoAchat.ts
 const da = getDemoAchat(lang)
 const friseFmt = new Intl.DateTimeFormat(numberLocale(lang), { month: 'long' })
 const friseDay = new Intl.DateTimeFormat(numberLocale(lang), { weekday: 'short', day: 'numeric' })
-const frise = alternancePropositionProvisoire.map((e) => {
-  const d = new Date(e.date + 'T12:00:00')
-  return { ...e, month: friseFmt.format(d), day: friseDay.format(d).replace('.', '') }
-})
 // Repères de prix Neotone (07/12/2026) : les « à partir de » HT DÉJÀ publiés sur
 // /neotone (src/data/neotone.ts). Aucun prix Yishama : le site n'en publie pas.
 const fromPrice = (id: string) => (neotoneModels.find((m) => m.id === id)?.fromPrice ?? 0).toLocaleString(numberLocale(lang))
 const demoPriceRefs = da.demoPriceRefs.replace('{one}', fromPrice('one')).replace('{mutant}', fromPrice('mutant'))
-const atelierWaitAttrs = { 'data-booking': 'showcase-waitlist', 'data-title': da.atelierWaitTitle, 'data-intro': da.atelierWaitIntro }
+// Frise = les dates FORMATÉES de l'agenda (répartition validée le 07/12/2026).
+const frise = agenda.filter((e) => e.format).map((e) => {
+  const d = new Date(e.iso + 'T12:00:00')
+  return { ...e, month: friseFmt.format(d), dayLabel: friseDay.format(d).replace('.', '') }
+})
 const agendaCount = (agenda.length > 1 ? sh.agendaCountPlural : sh.agendaCount).replace('{n}', String(agenda.length))
 // Attributs du bouton qui ouvre DIRECTEMENT la modale sur la prochaine date.
 // Utilisés par le rappel de milieu de page : au lieu de renvoyer le visiteur
@@ -536,9 +537,8 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
       (rust = démo, copper = atelier), reprises dans la frise et dans
       l'étiquette de chaque date de l'agenda : le visiteur associe la couleur
       au format avant même de lire.
-      ⚠️ La frise montre la PROPOSITION PROVISOIRE du 07/12
-      (`alternancePropositionProvisoire`, src/data/showroom.ts) : à corriger
-      quand David tranche. Elle n'ouvre aucune réservation. */}
+      ✅ Répartition validée par David le 07/12 : la frise lit `agendaEvents`
+      (dates avec `format`). Démo → formulaire ; atelier → HelloAsso. */}
   <Section id="formats">
     <SectionHeading eyebrow={da.formatsEyebrow} title={da.formatsTitle} intro={da.formatsIntro} />
     <div class="mx-auto mt-10 grid max-w-5xl gap-5 md:grid-cols-2">
@@ -568,22 +568,34 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
         <div class="mt-auto pt-6">
           <p class="font-display text-xl font-700 text-copper">{da.atelierPrice}</p>
           <p class="mt-1 text-sm text-ink-soft/80">{da.atelierHow}</p>
-          <button type="button" {...atelierWaitAttrs} class="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-full border-2 border-copper/60 px-6 py-3 text-sm font-700 text-copper transition-colors hover:bg-copper hover:text-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-copper">{da.atelierCta}</button>
+          <a href={ATELIER_DECOUVERTE_URL} target="_blank" rel="noopener" class="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-full bg-copper px-6 py-3 text-sm font-700 text-cream transition-colors hover:bg-rust focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-copper">{da.atelierCta}</a>
         </div>
       </article>
     </div>
 
-    {/* La frise « un mois sur deux » — proposition provisoire, voir plus haut. */}
+    {/* La frise « un mois sur deux » — dates validées, cliquables. */}
     <div class="mx-auto mt-10 max-w-5xl">
       <h3 class="text-center font-display text-xl font-700">{da.friseTitle}</h3>
       <ol class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-        {frise.map((m) => (
-          <li class:list={['rounded-xl border-2 p-3 text-center', m.format === 'demo-achat' ? 'border-rust/50 bg-rust/5' : 'border-copper/40 bg-copper/5']}>
-            <p class="text-xs font-700 uppercase tracking-widest text-ink-soft/70 first-letter:uppercase">{m.month}</p>
-            <p class="mt-1 font-display text-lg font-700 first-letter:uppercase">{m.day}</p>
-            <p class:list={['mt-1 text-xs font-700 leading-snug', m.format === 'demo-achat' ? 'text-rust' : 'text-copper']}>{m.format === 'demo-achat' ? da.friseDemo : da.friseAtelier}</p>
-          </li>
-        ))}
+        {frise.map((m) => {
+          const cls = ['block w-full rounded-xl border-2 p-3 text-center transition-shadow hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2', m.format === 'demo-achat' ? 'border-rust/50 bg-rust/5 focus-visible:outline-rust' : 'border-copper/40 bg-copper/5 focus-visible:outline-copper']
+          const inner = (
+            <>
+              <span class="block text-xs font-700 uppercase tracking-widest text-ink-soft/70 first-letter:uppercase">{m.month}</span>
+              <span class="mt-1 block font-display text-lg font-700 first-letter:uppercase">{m.dayLabel}</span>
+              <span class:list={['mt-1 block text-xs font-700 leading-snug', m.format === 'demo-achat' ? 'text-rust' : 'text-copper']}>{m.format === 'demo-achat' ? da.friseDemo : da.friseAtelier}</span>
+            </>
+          )
+          return (
+            <li data-event-iso={m.iso}>
+              {m.format === 'demo-achat' ? (
+                <button type="button" data-booking="showcase-booking" data-event-date={m.iso} data-event-start={m.start} data-event-end={m.end} data-title={bk.showcaseTitle} data-intro={bk.showcaseIntro} class:list={cls}>{inner}</button>
+              ) : (
+                <a href={ATELIER_DECOUVERTE_URL} target="_blank" rel="noopener" class:list={cls}>{inner}</a>
+              )}
+            </li>
+          )
+        })}
       </ol>
       <p class="mt-3 text-center text-xs text-ink-soft/70">{da.friseNote}</p>
     </div>
@@ -761,11 +773,10 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
                 )}
               </div>
             </div>
-            {/* Atelier découverte : pas de réservation gratuite — liste
-                d'attente tant que David n'a pas choisi le moyen d'inscription
-                et de paiement (07/12/2026). */}
+            {/* Atelier découverte : inscription et paiement sur la
+                billetterie HelloAsso (07/12/2026), pas par le formulaire. */}
             {e.format === 'atelier-decouverte' ? (
-              <button type="button" {...atelierWaitAttrs} class="block w-full shrink-0 rounded-full border-2 border-copper/60 px-5 py-3 text-center font-700 text-copper transition-colors hover:bg-copper hover:text-cream sm:w-auto">{da.atelierCta}</button>
+              <a href={ATELIER_DECOUVERTE_URL} target="_blank" rel="noopener" class="block w-full shrink-0 rounded-full bg-copper px-5 py-3 text-center font-700 text-cream transition-colors hover:bg-rust sm:w-auto">{da.atelierCta}</a>
             ) : (
             <button
               type="button"
