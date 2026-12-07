@@ -18,7 +18,7 @@ import Lightbox from '@/components/Lightbox.astro'
 import { showroomGallery, showroomAlsoGallery, showroomHeroGallery, showroomPhotos, FRANCE_EXCLUSIVITY_ACTIVE } from '@/data/showroom'
 import { atlasProPhotos, atlasAllPhotos, atlasProHeightSquare } from '@/data/atlas'
 import type { Lang } from '@/i18n/config'
-import { getDemoAchat, YISHAMA_COUPON } from '@/i18n/demoAchat'
+import { getDemoAchat, YISHAMA_COUPON, DEMO_PRIVEE_URL } from '@/i18n/demoAchat'
 import { alternancePropositionProvisoire } from '@/data/showroom'
 import { yishamaUrl } from '@/data/yishama'
 import { numberLocale } from '@/i18n/utils'
@@ -879,7 +879,14 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
         <article class="rounded-card border border-ink/15 bg-cream p-6">
           <h3 class="flex items-center gap-2 font-display text-lg font-700"><Icon name="lucide:user-round" class="h-5 w-5 text-copper" />{da.essaiTitle}</h3>
           <p class="mt-2 text-sm text-ink-soft/90">{da.essaiText}</p>
-          <button type="button" {...privateAttrs} class="mt-4 inline-flex min-h-[44px] items-center rounded-full border border-ink/25 px-5 py-2 text-sm font-700 transition-colors hover:border-copper hover:text-copper">{da.essaiCta}</button>
+          {/* Paiement de l'essai privé (07/12/2026, lien donné par David) :
+              boutique HelloAsso « Démonstration privée » — 50 € (1h) / 70 € (1h30),
+              vérifié sur le catalogue public le 07/12. Le formulaire reste en
+              second choix pour proposer un créneau. */}
+          <div class="mt-4 flex flex-wrap items-center gap-3">
+            <a href={DEMO_PRIVEE_URL} target="_blank" rel="noopener" class="inline-flex min-h-[44px] items-center rounded-full bg-copper px-5 py-2 text-sm font-700 text-cream transition-colors hover:bg-rust">{da.essaiPayCta} →</a>
+            <button type="button" {...privateAttrs} class="inline-flex min-h-[44px] items-center text-sm font-700 text-ink-soft underline underline-offset-4 hover:text-copper">{da.essaiCta}</button>
+          </div>
         </article>
       </div>
     </div>

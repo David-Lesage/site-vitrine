@@ -175,6 +175,26 @@ export const agendaEvents: readonly {
   { date: '2026-12-05', start: '15:00', end: '17:00' },
 ]
 
+// 🥁 GROUPE DE PRATIQUE CALEBASSE (07/12/2026) — affiché sur /cours (#ateliers).
+// Dates recopiées à la main depuis l'agenda Google public « Le Nid »
+// (événements « Atelier calebasse », lus le 07/12/2026). Le site n'a AUCUN
+// mécanisme de lecture de cet agenda : comme `agendaEvents`, mettre à jour ici.
+// Horaires : 15h–17h heure de Paris. Le filtrage « à venir » se fait au build.
+// Prix et lien : boutique HelloAsso « Cours privé avec David Lesage », tarif
+// « Groupe Rythme Calebasse engagé 6 mois » = 330 € (catalogue lu le 07/12/2026).
+export const calebasseGroup = {
+  price: 330,
+  url: 'https://www.helloasso.com/associations/resonances-productions/boutiques/cours-prive-et-stages-avec-david-lesage',
+  resonancesUrl: 'https://www.resonancesproductions.org/rythme-calebasse',
+  dates: [
+    { date: '2026-12-12', start: '15:00', end: '17:00' },
+    { date: '2027-01-23', start: '15:00', end: '17:00' },
+    { date: '2027-02-06', start: '15:00', end: '17:00' },
+    { date: '2027-03-20', start: '15:00', end: '17:00' },
+    { date: '2027-04-03', start: '15:00', end: '17:00' },
+  ],
+} as const
+
 // Rendez-vous individuels au showroom — SOURCE DE VÉRITÉ DES TARIFS.
 // Alimente à la fois les cartes « Testez, rencontrez, repartez avec » et le
 // formulaire de réservation : changer un prix ICI le change partout.

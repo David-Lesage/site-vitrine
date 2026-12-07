@@ -20,6 +20,9 @@ Contexte : avant-hier, 11 personnes sans budget ni projet d'achat, une journée 
 | 07/12 | YISHAMA : pas de stock ; on vient essayer chez David puis on commande ; coupon de réduction de 5 % « LesageParis5 » — à mettre en valeur sur /showroom/ ET /yishama/ | ⏳ en cours (local, non publié) |
 | 07/12 | Mettre à jour /yishama/ avec les infos du mail « yishama paris » et quelques images | ⏳ en cours (local, non publié) |
 | 07/12 | Case à cocher « j'ai un projet d'achat et j'ai pris connaissance des prix / conditions » dans le formulaire d'inscription | ⏳ en cours (local, non publié) |
+| 07/12 | « la page de paiement pour les essai payant d'instrument est ici https://www.helloasso.com/associations/resonances-productions/boutiques/demonstration-prive-avec-david-lesage » | ⏳ en cours (local, non publié ; HelloAsso affiche bien 50 € / 1h, 70 € / 1h30) |
+| 07/12 | « je propose un groupe de pratique de calebasse avec un engagement sur 6 cours reconductible avec 1 cours d'essais possible payant pour se décider . pour rejoindre les cours il faut me contacter pour valider la possiblité par telephone » (330 € pour 6 cours de 2H, paiement HelloAsso) | ⏳ en cours (local, non publié, /cours#ateliers) |
+| 07/12 | « je veux que tu affiche les dates des cours sur le site de resonances mais aussi sur mon site lesagedavid » | ⏳ lesagedavid.fr fait en local (/cours) ; Résonances = autre agent |
 
 | Date | Demande (mots de David) | Statut |
 |---|---|---|

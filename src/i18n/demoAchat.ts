@@ -64,6 +64,7 @@ type Textes = {
   essaiTitle: string
   essaiText: string
   essaiCta: string
+  essaiPayCta: string
   yishamaTitle: string
   yishamaText: string
   couponLabel: string
@@ -156,7 +157,8 @@ const fr: Textes = {
 
   essaiTitle: 'Un essai privé, quand tu veux',
   essaiText: 'Un essai privé est toujours possible : 50 €/h. Si tu achètes, ces 50 € sont déduits de ton achat — tu ne les dépenses que si tu ne prends pas l’instrument.',
-  essaiCta: 'Réserver un essai privé',
+  essaiCta: 'ou proposer un créneau',
+  essaiPayCta: 'Réserver et payer mon essai privé',
 
   yishamaTitle: 'Yishama : essaie ici, commande ensuite',
   yishamaText: 'Je n’ai pas de stock Yishama : tu viens essayer mes Yishama chez moi, puis tu commandes le tien chez Yishama. Avec mon coupon, tu as 5 % de réduction.',
@@ -254,7 +256,8 @@ const en: Textes = {
 
   essaiTitle: 'A private trial, whenever you like',
   essaiText: 'A private trial is always possible: €50/h. If you buy, these €50 are deducted from your purchase — you only spend them if you don’t take the instrument.',
-  essaiCta: 'Book a private trial',
+  essaiCta: 'or suggest a time slot',
+  essaiPayCta: 'Book and pay for my private trial',
 
   yishamaTitle: 'Yishama: try here, order afterwards',
   yishamaText: 'I don’t keep Yishama stock: you come and try my Yishamas at my place, then you order yours from Yishama. With my coupon, you get 5% off.',
@@ -285,6 +288,9 @@ const en: Textes = {
   yParisCtaShowroom: 'See the showroom dates',
   yParisCtaShop: 'Order on yishama.com',
 }
+
+/** Paiement de l'essai privé (David, 07/12/2026) — HelloAsso « Démonstration privée » : 50 € (1h), 70 € (1h30). */
+export const DEMO_PRIVEE_URL = 'https://www.helloasso.com/associations/resonances-productions/boutiques/demonstration-prive-avec-david-lesage'
 
 /** Code promo Yishama de David (07/12/2026 : 5 %). Source unique. */
 export const YISHAMA_COUPON = 'LesageParis5'
