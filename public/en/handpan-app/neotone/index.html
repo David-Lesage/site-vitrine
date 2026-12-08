@@ -759,6 +759,20 @@ html,body{overflow-x:clip}
 #neo-formules .st-groupe{margin:22px 0 0;color:var(--or);font:600 19px var(--serif)}
 #neo-formules .st-groupe + .neo-liste{margin-top:6px}
 @media (max-width:860px){#neo-formules .cols{grid-template-columns:1fr}}
+/* visionneuse des vidéos (08/12/2026) : toute vidéo data-auto s'ouvre en grand ; cibles de 44 px au doigt */
+.media.zoomable video{cursor:zoom-in}
+.media .agrandir{position:absolute;right:10px;bottom:10px;z-index:2;width:44px;height:44px;display:flex;align-items:center;justify-content:center;padding:0;border-radius:12px;border:1px solid rgba(244,235,217,.35);background:rgba(10,12,24,.62);color:var(--creme);cursor:zoom-in;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);transition:background .2s,transform .2s}
+.media .agrandir svg,.visionneuse .v-fermer svg{width:20px;height:20px;display:block}
+.media .agrandir:hover,.media .agrandir:focus-visible{background:rgba(10,12,24,.88);transform:scale(1.06)}
+.media .agrandir:focus-visible,.visionneuse .v-fermer:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.visionneuse{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:68px 16px 20px;border:0;background:transparent;display:none;align-items:center;justify-content:center;color:var(--creme);overflow:hidden}
+.visionneuse[open]{display:flex}
+.visionneuse::backdrop{background:rgba(5,6,14,.92)}
+.visionneuse video{display:block;aspect-ratio:var(--ar,16/9);width:min(100%,calc((100vh - 88px) * var(--rv,1.7778)));width:min(100%,calc((100dvh - 88px) * var(--rv,1.7778)));height:auto;max-height:100%;border-radius:14px;background:#000;box-shadow:0 30px 100px rgba(0,0,0,.6)}
+.visionneuse .v-fermer{position:absolute;top:10px;right:10px;width:48px;height:48px;display:flex;align-items:center;justify-content:center;padding:0;border-radius:50%;border:1px solid rgba(244,235,217,.35);background:rgba(10,12,24,.7);color:var(--creme);cursor:pointer;transition:background .2s}
+.visionneuse .v-fermer:hover{background:rgba(244,235,217,.16)}
+@media (prefers-reduced-motion:no-preference){.visionneuse[open]{animation:v-entre .22s ease-out}.visionneuse[open]::backdrop{animation:v-fond .22s ease-out}}
+@keyframes v-entre{from{opacity:0;transform:scale(.97)}}@keyframes v-fond{from{opacity:0}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which Neotones?","acceptedAnswer":{"@type":"Answer","text":"The Neotone¹ and the Neotone Mutant. And any MIDI instrument."}},{"@type":"Question","name":"Do I need Studio to connect my Neotone?","acceptedAnswer":{"@type":"Answer","text":"No. Connecting it by USB or MIDI is free, with your playing shown in real time and the exercises for learning your scales. Studio opens up Neotone Connection, Logic mode and the duos."}},{"@type":"Question","name":"Which devices?","acceptedAnswer":{"@type":"Answer","text":"On a computer or tablet, in your browser. On a phone, the screen is too small to see your handpan and its chords properly. On iPhone and iPad, Apple stops browsers from receiving an instrument plugged in by USB: to connect a digital handpan, open the app in Web MIDI Browser, free on the App Store."}},{"@type":"Question","name":"I also have an acoustic handpan.","acceptedAnswer":{"@type":"Answer","text":"The app sees them together: that’s the hybrid duo, in Studio. And your acoustic gets everything that’s free in the app."}},{"@type":"Question","name":"What if I cancel?","acceptedAnswer":{"@type":"Answer","text":"We take your card details when you sign up, but you’re not charged before the free month ends. After that, you can cancel whenever you like, with effect from the following month."}},{"@type":"Question","name":"I’ve never studied music theory.","acceptedAnswer":{"@type":"Answer","text":"You start with the colours and the emotions. The theory comes when you ask for it."}}]}</script>
 <script src="/rv.js" defer></script>
@@ -909,7 +923,7 @@ html,body{overflow-x:clip}
         <h2 class="rv">All your Neotones in one account.</h2>
         <p class="lead rv">Each with its own scales. And two instruments together play chords neither can play alone.</p>
       </div>
-      <div class="media rv" data-a="d"><video src="/handpan-app/img/v/quatre-duos.mp4" poster="/handpan-app/img/v/quatre-duos.webp" muted loop playsinline preload="none" data-auto aria-label="Handpan duos in the app"></video></div>
+      <div class="media rv" data-a="d"><video src="/handpan-app/img/v/duo-acoustique-neotone.mp4" poster="/handpan-app/img/v/duo-acoustique-neotone.webp" muted loop playsinline preload="none" data-auto aria-label="A Neotone next to an acoustic handpan in the app"></video></div>
     </div>
     <div class="neo-cartes trois">
       <article class="rv" data-a="g"><b>Two Neotones</b><p>In the same positions, a semitone or a third apart. Your duo memories, saved.</p></article>
@@ -1014,6 +1028,8 @@ html,body{overflow-x:clip}
 
 <div class="barre-appel" aria-hidden="true"><span>Studio · €9.99/month, 1st month free</span><a class="btn" href="#inscription" data-modale="inscr" data-palier="s" tabindex="-1">See all your Neotone can do</a></div>
 
+<dialog id="visionneuse" class="visionneuse" aria-label="Enlarged video" data-agrandir="Enlarge video"><button class="v-fermer" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button><video muted loop playsinline controls preload="none"></video></dialog>
+
 <div id="modale" class="modale" hidden role="dialog" aria-modal="true" aria-labelledby="modale-titre">
   <div class="modale-fond" data-ferme></div>
   <div class="modale-boite">
@@ -1079,6 +1095,23 @@ function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.set
 /* vidéos : lecture quand elles sont à l'écran ; poster seul si mouvement réduit */
 (()=>{const o=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.3});
  if(!reduit)document.querySelectorAll('video[data-auto]').forEach(v=>o.observe(v))})();
+
+/* visionneuse : clic, tap ou bouton ⤢ sur une vidéo data-auto → la vidéo en grand, en boucle ; Échap, ✕ ou clic sur le fond → fermeture */
+(()=>{const d=document.getElementById('visionneuse');if(!d||!d.showModal)return;const g=d.querySelector('video'),x=d.querySelector('.v-fermer');let src=null;
+ const ICONE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+ const ouvre=v=>{src=v;const t=v.currentTime||0,r=v.videoWidth&&v.videoHeight?v.videoWidth/v.videoHeight:16/9;
+  d.style.setProperty('--rv',r);d.style.setProperty('--ar',String(r));
+  g.poster=v.poster;g.setAttribute('aria-label',v.getAttribute('aria-label')||'');g.preload='auto';g.src=v.currentSrc||v.src;
+  g.addEventListener('loadedmetadata',()=>{try{g.currentTime=t}catch(e){}},{once:true});
+  v.pause();d.showModal();x.focus();if(!reduit)g.play().catch(()=>{})};
+ d.addEventListener('close',()=>{g.pause();g.removeAttribute('src');g.load();const v=src;src=null;if(!v)return;
+  const r=v.getBoundingClientRect();if(!reduit&&r.bottom>0&&r.top<innerHeight)v.play().catch(()=>{});
+  const b=v.parentElement.querySelector('.agrandir');if(b)b.focus({preventScroll:true})});
+ d.addEventListener('click',e=>{if(e.target===d)d.close()});
+ x.addEventListener('click',()=>d.close());
+ document.querySelectorAll('video[data-auto]').forEach(v=>{const m=v.parentElement;m.classList.add('zoomable');
+  const b=document.createElement('button');b.type='button';b.className='agrandir';b.setAttribute('aria-label',d.dataset.agrandir);b.innerHTML=ICONE;
+  m.appendChild(b);b.addEventListener('click',()=>ouvre(v));v.addEventListener('click',()=>ouvre(v))})})();
 
 /* fenêtre des formules : mensuel ou annuel */
 document.querySelectorAll('.periode button').forEach(b=>b.onclick=()=>{

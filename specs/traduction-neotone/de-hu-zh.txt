@@ -140,10 +140,20 @@ de: alt="Das Fenster Alle meine Kits: sieben Kits Drum und Ambiences, eine Suche
 hu: alt="Az Összes kitem ablak: hét Drum és Hangulatok kit, keresés, rendezés, és minden kitnél egy Megnyitás gomb."
 zh: alt="“我的全部套鼓”窗口：七个 Drum 和氛围套鼓、搜索、排序，每个套鼓都有“打开”按钮。"
 ----
-fr: aria-label="Les duos de handpans dans l’app"
-de: aria-label="Die Handpan-Duos in der App"
-hu: aria-label="Handpan-duók az appban"
-zh: aria-label="应用中的手碟二重奏"
+fr: aria-label="Un Neotone à côté d’un handpan acoustique dans l’app"
+de: aria-label="Ein Neotone neben einer akustischen Handpan in der App"
+hu: aria-label="Egy Neotone egy akusztikus handpan mellett az appban"
+zh: aria-label="应用中，Neotone 与一台原声手碟并排"
+----
+fr: aria-label="Vidéo agrandie" data-agrandir="Agrandir la vidéo"
+de: aria-label="Vergrößertes Video" data-agrandir="Video vergrößern"
+hu: aria-label="Felnagyított videó" data-agrandir="Videó nagyítása"
+zh: aria-label="放大的视频" data-agrandir="放大视频"
+----
+fr: aria-label="Fermer la vidéo"
+de: aria-label="Video schließen"
+hu: aria-label="Videó bezárása"
+zh: aria-label="关闭视频"
 ----
 fr: alt="Portrait de David Lesage."
 de: alt="Porträt von David Lesage."
