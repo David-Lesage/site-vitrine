@@ -1,0 +1,1203 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handpan Constellation Studio für den Neotone: ein Anker in jeder Tonleiter</title>
+<meta name="description" content="Dein Neotone kann jede Tonleiter spielen, und jeder Tonleiterwechsel erzeugt kognitives Chaos. Handpan Constellation Studio gibt jeder Tonleiter ein visuelles Gedächtnis: der Logik-Modus, die Neotone-Verbindung und der Klangatlas.">
+<link rel="canonical" href="https://www.lesagedavid.fr/de/handpan-app/neotone/">
+<link rel="alternate" hreflang="fr" href="https://www.lesagedavid.fr/handpan-app/neotone/">
+<link rel="alternate" hreflang="en" href="https://www.lesagedavid.fr/en/handpan-app/neotone/">
+<link rel="alternate" hreflang="es" href="https://www.lesagedavid.fr/es/handpan-app/neotone/">
+<link rel="alternate" hreflang="de" href="https://www.lesagedavid.fr/de/handpan-app/neotone/">
+<link rel="alternate" hreflang="hu" href="https://www.lesagedavid.fr/hu/handpan-app/neotone/">
+<link rel="alternate" hreflang="zh" href="https://www.lesagedavid.fr/zh/handpan-app/neotone/">
+<link rel="alternate" hreflang="x-default" href="https://www.lesagedavid.fr/handpan-app/neotone/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Handpan Constellation Studio für den Neotone: ein Anker in jeder Tonleiter">
+<meta property="og:description" content="Dein Neotone kann jede Tonleiter spielen, und jeder Tonleiterwechsel erzeugt kognitives Chaos. Handpan Constellation Studio gibt jeder Tonleiter ein visuelles Gedächtnis: der Logik-Modus, die Neotone-Verbindung und der Klangatlas.">
+<meta property="og:image" content="https://www.lesagedavid.fr/images/og-le-neotone.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Die Akkord-Konstellation von Handpan Constellation Studio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.lesagedavid.fr/images/og-le-neotone.jpg">
+<meta property="og:url" content="https://www.lesagedavid.fr/de/handpan-app/neotone/">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<noscript><style>.rv,.scene.anim .rv{opacity:1!important;transform:none!important}
+/* V4.1 (02/11/2026) */
+.appel-v4{margin-top:26px}.appel-v4 .rassure{margin-top:12px}
+.barre-appel{max-width:calc(100vw - 32px)}.barre-appel .btn{white-space:nowrap}
+</style></noscript>
+<style>
+:root{
+  --nuit:#0b0d17; --nuit2:#12152a; --nuit3:#1a1e38;
+  --creme:#f4ebd9; --creme2:#cfc6b4; --or:#c8a866; --cuivre:#b8722f;
+  --d1:#EF4444; --d2:#F97316; --d3:#EAB308; --d4:#22C55E; --d5:#38BDF8; --d6:#5050FF; --d7:#EB00FF;
+  --g:#c8a866; --e:#39a0dd; --s:#b07ad6;
+  --serif:'Fraunces',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--nuit);color:var(--creme);font:17px/1.6 var(--sans);overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+#ciel{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative;z-index:1}
+section{position:relative;padding:120px 24px}
+.w{max-width:1120px;margin:0 auto}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(34px,5vw,60px)}
+h3{font-size:24px}
+.sur{font:700 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--or);margin-bottom:18px}
+.lead{font-size:clamp(18px,2vw,22px);color:var(--creme2);max-width:640px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--or);color:var(--nuit);font:800 15px var(--sans);padding:16px 28px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 40px rgba(200,168,102,.35)}
+.btn.ghost{background:transparent;color:var(--creme);border:1px solid rgba(244,235,217,.35)}
+/* apparitions */
+.rv{opacity:0;will-change:transform,opacity}
+@keyframes entreG{from{opacity:0;transform:translateX(-90px)}to{opacity:1;transform:none}}
+@keyframes entreD{from{opacity:0;transform:translateX(90px) scale(.92)}to{opacity:1;transform:none}}
+#pan{will-change:transform}
+/* ce qui manque */
+.manque{border:1.5px dashed rgba(200,168,102,.7);border-radius:18px;background:repeating-linear-gradient(135deg,rgba(200,168,102,.06) 0 12px,transparent 12px 24px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:28px;color:var(--creme2);min-height:220px}
+.manque b{font:800 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:10px}
+.manque span{font-size:15px;max-width:420px}
+.manque.mini{min-height:0;padding:14px 18px;flex-direction:row;gap:12px;text-align:left;justify-content:flex-start}
+.manque.mini b{margin:0;white-space:nowrap}
+.bandeau-maquette{position:fixed;left:16px;bottom:16px;z-index:200;font:600 11px var(--sans);letter-spacing:.08em;background:rgba(11,13,23,.9);color:var(--or);border:1px solid var(--or);border-radius:30px;padding:8px 14px;backdrop-filter:blur(6px)}
+
+/* 0. héros */
+#hero{min-height:100vh;display:flex;align-items:center;padding-top:80px}
+#hero .w{display:block;text-align:center;max-width:960px}
+#hero .lead{margin-left:auto;margin-right:auto}
+#hero .portes{justify-content:center}
+#ouverture{position:relative;height:100vh;padding:0;overflow:hidden;background:#04060b}
+#ouverture iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+#ouverture .defile{z-index:2;bottom:8px}
+@media (max-width:860px){#ouverture{height:100svh}}
+#hero h1{font-size:clamp(46px,7vw,96px)}
+#hero h1 em{font-style:italic;background:linear-gradient(90deg,var(--d1),var(--d2),var(--d3),var(--d4),var(--d5),var(--d6),var(--d7));-webkit-background-clip:text;background-clip:text;color:transparent}
+#hero .lead{margin:26px auto 34px}
+.portes{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.portes a{font:600 14px var(--sans);text-decoration:none;padding:9px 16px;border-radius:999px;border:1px solid rgba(244,235,217,.25);color:var(--creme2)}
+.portes a:hover{border-color:var(--or);color:var(--creme)}
+#pan{width:100%;max-width:520px;margin-left:auto;filter:drop-shadow(0 30px 80px rgba(0,0,0,.6))}
+#pan .note{transition:fill .6s,stroke .6s}
+#degre{font:600 15px var(--sans);text-align:center;margin-top:8px;min-height:24px;color:var(--creme2);max-width:520px;margin-left:auto}
+#hero .manque.mini{margin-top:28px;max-width:560px}
+.defile{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font:600 11px var(--sans);letter-spacing:.2em;color:var(--creme2);text-transform:uppercase;animation:flotte 2.4s ease-in-out infinite}
+@keyframes flotte{50%{transform:translate(-50%,8px)}}
+
+/* 1. manifeste */
+#manifeste{text-align:center;padding:160px 24px}
+#manifeste p{font:500 clamp(28px,4.4vw,56px)/1.25 var(--serif);color:var(--creme2)}
+#manifeste p.fort{color:var(--creme);font-weight:700;margin-top:40px}
+#manifeste p.fort em{color:var(--or)}
+
+/* 2. trois gestes */
+#gestes .grille{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;margin-top:60px}
+.ecran{position:sticky;top:12vh;height:76vh;display:flex;align-items:center}
+.ecran .cadre{width:100%;aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid rgba(200,168,102,.35);background:var(--nuit2);position:relative;box-shadow:0 40px 120px rgba(0,0,0,.5)}
+.ecran .vue{position:absolute;inset:0;opacity:0;transition:opacity .8s}
+.ecran .vue.on{opacity:1}
+.ecran .vue video{width:100%;height:100%;object-fit:cover}
+.ecran .vue .manque{position:absolute;inset:14px;min-height:0;border-radius:12px}
+.etape{min-height:76vh;display:flex;flex-direction:column;justify-content:center;opacity:.25;transition:opacity .6s}
+.etape.on{opacity:1}
+.etape .num{font:700 90px/1 var(--serif);color:transparent;-webkit-text-stroke:1px var(--or)}
+.etape h3{font-size:clamp(28px,3vw,40px);margin:10px 0 14px}
+.etape p{color:var(--creme2)}
+.gratuit{text-align:center;padding:60px 0 0}
+.gratuit h2{font-size:clamp(44px,8vw,110px)}
+.gratuit h2 span{color:var(--or)}
+
+/* 3. portes : piste horizontale épinglée */
+.pin{height:340vh;padding:0}
+.pin-in{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.tete{width:100%;max-width:1120px;margin:0 auto 30px;padding:0 24px}
+.piste{display:flex;align-items:center;gap:30px;padding:0 max(24px,calc((100vw - 1120px)/2));will-change:transform}
+.volet{flex:0 0 min(1240px,88vw);height:auto;align-items:center;border-radius:30px;overflow:hidden;background:var(--nuit2);border:1px solid rgba(200,168,102,.28);display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);transition:opacity .4s,transform .4s;box-shadow:0 40px 120px rgba(0,0,0,.45)}
+.volet.loin{opacity:.45;transform:scale(.94)}
+.volet .photo{overflow:hidden;position:relative;aspect-ratio:16/9;min-width:0}
+@media (min-width:861px){.volet{padding:26px;column-gap:8px}.volet .citation{margin:14px 0}.volet .photo{border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.45)}.volet .txt{padding:10px 18px 10px 30px}}
+@media (min-width:861px) and (max-height:800px){#portes .tete h2{font-size:clamp(28px,3.4vw,42px)}#portes .tete{margin-bottom:14px}#portes .tete .sur{margin-bottom:8px}.volet .txt h3{font-size:22px}.volet .txt p,.volet li{font-size:15px}.volet li{padding:4px 0 4px 26px}.volet .citation{font-size:19px}}
+.volet .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s ease}
+.volet:not(.loin) .photo img{transform:scale(1)}
+.volet .txt{padding:30px 34px;display:flex;flex-direction:column;justify-content:center}
+.volet .palier-tag{align-self:flex-start}
+.volet .txt h3{font-size:clamp(22px,2vw,30px);margin:12px 0 10px}
+.volet .txt p{color:var(--creme2);margin-bottom:12px}
+.volet ul{list-style:none;padding:0;margin:14px 0 0}
+.volet li{padding:6px 0 6px 28px;position:relative;border-bottom:1px solid rgba(244,235,217,.08)}
+.volet li:before{content:"✦";position:absolute;left:0;color:var(--or)}
+.volet .manque{margin:18px;min-height:0}
+.points{display:flex;justify-content:center;gap:10px;margin-top:26px}
+.points span{width:34px;height:4px;border-radius:4px;background:rgba(244,235,217,.2);transition:background .4s}
+.points span.on{background:var(--or)}
+.onglets{display:flex;flex-wrap:wrap;gap:12px;margin:40px 0 30px}
+.onglets button{font:700 15px var(--sans);padding:14px 22px;border-radius:14px;background:var(--nuit2);color:var(--creme2);border:1px solid rgba(244,235,217,.15);cursor:pointer;transition:.3s}
+.onglets button[aria-selected="true"]{background:var(--creme);color:var(--nuit);border-color:var(--creme)}
+.panneau{display:none;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.panneau.on{display:grid;animation:monte .7s ease}
+@keyframes monte{from{opacity:0;transform:translateY(20px)}}
+.panneau .photo{border-radius:20px;overflow:hidden;max-height:560px}
+.panneau .photo img{width:100%;height:100%;object-fit:cover;transition:transform 6s ease}
+.panneau.on .photo img{transform:scale(1.06)}
+.panneau h3{font-size:clamp(28px,3vw,42px);margin-bottom:18px}
+.panneau p{color:var(--creme2);margin-bottom:14px}
+.panneau ul{list-style:none;padding:0;margin:20px 0}
+.panneau li{padding:9px 0 9px 28px;position:relative;border-bottom:1px solid rgba(244,235,217,.08)}
+.panneau li:before{content:"✦";position:absolute;left:0;color:var(--or)}
+.citation{font:italic 500 22px/1.4 var(--serif);color:var(--creme);border-left:3px solid var(--or);padding-left:18px;margin:22px 0}
+.palier-tag{display:inline-block;font:800 11px var(--sans);letter-spacing:.15em;text-transform:uppercase;padding:6px 12px;border-radius:999px;border:1px solid currentColor}
+
+/* 4. duo */
+#duo{background:radial-gradient(ellipse at 50% 40%,rgba(200,168,102,.12),transparent 65%)}
+#duo .w{text-align:center}
+#duo svg{width:100%;max-width:980px;margin:50px auto 20px}
+.duo-phases{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:980px;margin:0 auto;text-align:left}
+.duo-phases div{padding:20px;border-radius:16px;background:var(--nuit2);border:1px solid rgba(244,235,217,.1);transition:.5s}
+.duo-phases div.on{border-color:var(--or);background:var(--nuit3)}
+.duo-phases b{font:700 13px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--or)}
+.duo-phases p{color:var(--creme2);font-size:15px;margin-top:6px}
+#duo .manque{max-width:980px;margin:40px auto 0;min-height:160px}
+.trait{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 1.2s ease}
+.trait.on{stroke-dashoffset:0}
+
+/* 5. ciel des fonctions : trois amas de pastilles reliées */
+#fonctions .tc{text-align:center}
+#fonctions .filtres{display:flex;width:max-content;max-width:100%;margin:34px auto 0;gap:8px;background:var(--nuit2);padding:6px;border-radius:999px;border:1px solid rgba(244,235,217,.12)}
+.filtres button{font:700 14px var(--sans);padding:10px 18px;border-radius:999px;border:0;background:transparent;color:var(--creme2);cursor:pointer}
+.filtres button.on{background:var(--creme);color:var(--nuit)}
+#cielf{position:relative;display:grid;grid-template-columns:2fr 1fr 1fr;gap:34px;margin-top:46px}
+#cielf svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:0}
+#cielf line{stroke-width:1.8;opacity:.8;transition:stroke-dashoffset 1.1s ease,opacity .6s}
+#cielf line.eteint{opacity:.07}
+.amas{position:relative;z-index:1}
+.amas>*{transition:opacity .6s,filter .6s}
+.amas.eteint>*{opacity:.2;filter:saturate(.2)}
+.amas header{border-top:2px solid var(--c);padding-top:14px;margin-bottom:24px}
+.amas header b{display:block;font:700 28px var(--serif);color:var(--c)}
+.amas header span{color:var(--creme2);font-size:15px}
+.etoiles{display:grid;gap:16px 18px;align-items:start}
+.amas[data-t="0"] .etoiles{grid-template-columns:1fr 1fr}
+.amas[data-t="0"] .astre:nth-child(4n+3),.amas[data-t="0"] .astre:nth-child(4n+4){margin-left:26px}
+.amas:not([data-t="0"]) .astre:nth-child(even){margin-left:34px}
+.astre{display:inline-flex;align-items:center;gap:10px;justify-self:start;max-width:100%;font:600 15px/1.25 var(--sans);color:var(--creme);text-align:left;background:rgba(14,17,34,.92);border:1px solid var(--c);border-radius:999px;padding:9px 16px 9px 12px;cursor:pointer;white-space:nowrap;transition:transform .3s,background .3s,color .3s,box-shadow .3s}
+.astre i{flex:none;width:11px;height:11px;border-radius:50%;background:var(--c);box-shadow:0 0 14px var(--c)}
+.astre:hover,.astre:focus-visible,.astre.on{background:var(--c);color:var(--nuit);transform:translateY(-2px);box-shadow:0 12px 34px rgba(0,0,0,.45);outline:0}
+.astre:hover i,.astre.on i{background:var(--nuit);box-shadow:none}
+#bulle{margin:30px auto 0;text-align:center;color:var(--creme2);font-size:15px}
+.info{position:absolute;z-index:5;width:max-content;max-width:290px;background:var(--creme);color:var(--nuit);border-radius:16px;padding:12px 16px;font:500 15px/1.4 var(--sans);box-shadow:0 18px 50px rgba(0,0,0,.55);pointer-events:none;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s}
+.info.on{opacity:1;transform:none}
+.info b{display:block;font:700 17px var(--serif);margin-bottom:2px}
+.info small{display:block;margin-top:6px;font:800 11px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.info:after{content:"";position:absolute;left:var(--fl,24px);bottom:-7px;width:14px;height:14px;background:var(--creme);transform:rotate(45deg);border-radius:2px}
+.voir-tout{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:10px}
+
+/* 6. chanter */
+#chanter{position:relative;z-index:1;padding:130px 24px;background:linear-gradient(180deg,rgba(40,26,70,.42),rgba(24,16,44,.32));border-top:1px solid rgba(176,122,214,.35);border-bottom:1px solid rgba(176,122,214,.35)}
+.ch-tete{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.ch-titre{font-size:clamp(46px,6.5vw,92px);line-height:1.02}
+.ch-tete .lead{margin-top:24px}
+.ch-photo{border-radius:24px;overflow:hidden;aspect-ratio:4/5}
+.ch-photo:not(.manque){border:1px solid rgba(176,122,214,.4);box-shadow:0 40px 120px rgba(0,0,0,.5)}
+.ch-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.ch-parcours{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:70px}
+.ch-parcours article{background:rgba(11,13,23,.55);border:1px solid rgba(244,235,217,.12);border-radius:20px;padding:24px 22px}
+.ch-parcours .num{display:block;font:700 52px/1 var(--serif);color:transparent;-webkit-text-stroke:1px var(--or);margin-bottom:12px}
+.ch-parcours h3{font-size:23px;margin:12px 0 10px}
+.ch-parcours ul{list-style:none;padding:0;margin:0}
+.ch-parcours li{padding:6px 0 6px 22px;position:relative;font-size:15px;color:var(--creme2)}
+.ch-parcours li:before{content:"✦";position:absolute;left:0;color:var(--or)}
+@media (max-width:1000px){.ch-parcours{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){#chanter{padding:90px 16px}.ch-tete{grid-template-columns:1fr;gap:30px}.ch-photo{aspect-ratio:4/3}.ch-photo.manque{aspect-ratio:auto;min-height:240px}.ch-parcours{grid-template-columns:1fr}}
+#chanter .manque{min-height:420px}
+.puces{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.puces span{font:600 14px var(--sans);padding:8px 14px;border-radius:999px;background:var(--nuit2);border:1px solid rgba(244,235,217,.12)}
+
+/* 7. paliers */
+#paliers .w{text-align:center}
+.choix{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:30px 0 14px}
+.choix button,.periode button{font:700 14px var(--sans);padding:11px 18px;border-radius:999px;border:1px solid rgba(244,235,217,.2);background:transparent;color:var(--creme2);cursor:pointer}
+.choix button.on,.periode button.on{background:var(--or);color:var(--nuit);border-color:var(--or)}
+.periode{display:inline-flex;gap:6px;margin-bottom:40px}
+.cartes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;text-align:left}
+.carte{background:var(--nuit2);border:1px solid rgba(244,235,217,.12);border-radius:22px;padding:30px 26px;position:relative;transition:top .5s,border-color .5s,box-shadow .5s}
+#paliers .carte{display:flex;flex-direction:column;cursor:pointer}#paliers .carte ul{flex:1}
+.carte-btn{width:100%;justify-content:center;margin-top:22px}
+.carte:not(.reco) .carte-btn{background:transparent;color:var(--creme);border:1px solid var(--c)}
+#paliers .carte:hover{border-color:var(--c)}
+.carte.reco{top:-10px;border-color:var(--c);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.carte .reco-tag{position:absolute;top:-13px;left:26px;font:800 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;background:var(--c);color:var(--nuit);padding:5px 12px;border-radius:999px;opacity:0;transition:.4s}
+.carte.reco .reco-tag{opacity:1}
+.carte h3{color:var(--c);font-size:30px}
+.carte .prix{font:700 34px var(--serif);margin:14px 0 2px}
+.carte .prix small{font:500 15px var(--sans);color:var(--creme2)}
+.carte .sous{font-size:14px;color:var(--creme2);min-height:22px}
+.carte .promesse{font:italic 500 19px/1.35 var(--serif);margin:18px 0;padding-bottom:18px;border-bottom:1px solid rgba(244,235,217,.1)}
+.carte ul{list-style:none;padding:0}
+.carte li{padding:6px 0 6px 24px;position:relative;font-size:15px}
+.carte li:before{content:"✓";position:absolute;left:0;color:var(--c);font-weight:800}
+.carte li.her{color:var(--creme2);font-style:italic}
+.carte li.her:before{content:"+"}
+.aval{font-size:12px;color:var(--or);margin-top:6px}
+
+/* 8. mouvement */
+.chiffres{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:50px 0}
+.chiffre{border-top:1px solid rgba(200,168,102,.5);padding-top:20px}
+.chiffre strong{display:block;font:700 clamp(54px,7vw,86px)/1 var(--serif);color:var(--or)}
+.chiffre span{color:var(--creme2)}
+
+/* 9. David */
+#david .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+#david .manque{min-height:460px}
+/* médias de David (22/10) */
+.media{position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(200,168,102,.25);background:var(--nuit2)}
+.media img{display:block;width:100%;height:100%;object-fit:cover}
+.prov{position:absolute;top:12px;left:12px;z-index:2;font:800 10px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--nuit);background:var(--or);padding:5px 10px;border-radius:999px}
+.ecran .vue img{width:100%;height:100%;object-fit:cover}
+
+
+/* tourner en rond (22/10) */
+#rond{padding:120px 24px}
+#rond h2{max-width:900px}
+#rond .lead{margin-top:22px;max-width:640px}
+.socles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.socle{border-top:1px solid rgba(200,168,102,.5);padding-top:22px}
+.socle b{display:block;font:800 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-bottom:12px}
+.socle p{font:500 22px/1.35 var(--serif);color:var(--creme)}
+.signe{margin-top:30px;font:600 13px var(--sans);color:var(--creme2)}
+.a-valider{display:inline-block;font:800 10px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--nuit);background:var(--or);padding:5px 10px;border-radius:999px;margin-bottom:14px}
+.histoire{margin-top:22px;color:var(--creme2);font-size:18px;line-height:1.6}
+.temoin{background:var(--nuit2);border:1px solid rgba(244,235,217,.12);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:18px}
+.temoin blockquote{margin:0;font:italic 500 20px/1.4 var(--serif);color:var(--creme)}
+.temoin .qui{font:600 14px var(--sans);color:var(--creme2);margin-top:auto}
+.temoin .qui b{color:var(--creme)}
+.temoin .src{font-size:12px;color:var(--creme2);opacity:.7}
+#david .temoins{grid-template-columns:repeat(3,1fr);align-items:stretch}
+#david .media{height:560px}
+#david .media img{object-position:72% 30%}
+#mouvement .media{max-width:1100px;margin:50px auto 0}
+.duo-captures{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1100px;margin:40px auto 0}
+.temoins{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:70px}
+.temoins .manque{min-height:170px}
+
+/* 10. portes latérales */
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.deux article{background:var(--nuit2);border:1px solid rgba(244,235,217,.12);border-radius:22px;padding:34px}
+.deux p{color:var(--creme2);margin:12px 0 20px}
+.deux a{font-weight:700;color:var(--or);text-decoration:none}
+
+/* 11. FAQ et fin */
+details{border-bottom:1px solid rgba(244,235,217,.12);padding:22px 0}
+summary{font:600 20px var(--serif);cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+summary:after{content:"+";color:var(--or);font-size:26px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{color:var(--creme2);margin-top:12px}
+#fin{text-align:center;padding:180px 24px 200px}
+#fin h2{font-size:clamp(40px,6vw,80px);margin-bottom:26px}
+
+/* fenêtre en superposition : tableau + inscription */
+.modale{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;padding:3vh 3vw}
+.modale[hidden]{display:none}
+.modale-fond{position:absolute;inset:0;background:rgba(5,6,12,.78);backdrop-filter:blur(8px);animation:fondu .4s ease}
+.modale-boite{position:relative;width:100%;max-width:1320px;height:94vh;background:var(--nuit2);border:1px solid rgba(200,168,102,.35);border-radius:26px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 50px 160px rgba(0,0,0,.7);animation:surgit .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes fondu{from{opacity:0}}
+@keyframes surgit{from{opacity:0;transform:translateY(40px) scale(.96)}}
+.modale header{display:flex;align-items:center;justify-content:space-between;padding:18px 26px;border-bottom:1px solid rgba(244,235,217,.1)}
+.modale header h2{font-size:clamp(20px,2.2vw,28px)}
+.fermer{width:42px;height:42px;border-radius:50%;border:1px solid rgba(244,235,217,.25);background:transparent;color:var(--creme);font-size:24px;line-height:1;cursor:pointer}
+.fermer:hover{border-color:var(--or);color:var(--or)}
+.modale-corps{flex:1;min-height:0;overflow:auto;padding:30px clamp(16px,3vw,40px) 40px}
+.m-choix{text-align:center}
+.m-choix .periode{margin-bottom:26px}
+.m-paliers{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:left}
+.m-paliers .carte{display:flex;flex-direction:column;padding:26px 22px}
+.m-paliers .carte h3{font-size:26px}
+.m-paliers .carte .promesse{flex:1;border-bottom:0;padding-bottom:0}
+.m-paliers .btn{width:100%;justify-content:center}
+.m-bientot{border-style:dashed}
+.btn.ghost{background:transparent;color:var(--creme);border:1px solid rgba(244,235,217,.35)}
+.m-note{color:var(--creme2);font-size:14px;margin-top:20px}
+.site-menu{position:relative;z-index:20;display:flex;align-items:center;gap:24px;padding:12px 24px;background:#0b0d17;border-bottom:1px solid rgba(244,235,217,.12);font:600 14px var(--sans)}
+.site-menu a{color:var(--creme2);text-decoration:none;white-space:nowrap}
+.site-menu a:hover,.site-menu a[aria-current]{color:var(--or)}
+.site-menu .site-nom{font:700 18px var(--serif);color:var(--creme)}
+.site-menu nav{display:flex;gap:18px;overflow-x:auto;min-width:0;scrollbar-width:none}
+.site-menu nav::-webkit-scrollbar{display:none}
+@media(max-width:860px){.site-menu{flex-direction:column;align-items:flex-start;gap:6px;padding:10px 16px}.site-menu nav{width:100%}}
+.m-choix .carte{display:flex;flex-direction:column;text-align:left}
+.m-choix .carte .promesse{flex:none;min-height:0;margin-bottom:14px}
+.m-choix .m-fonctions{flex:1 0 auto;margin:0 0 18px}
+.m-choix .m-fonctions li{font-size:14px;line-height:1.35}
+.m-pastille{font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;background:#3fb27f;color:#07130d;margin-left:4px;white-space:nowrap}
+.m-alt{font-size:13px;line-height:1.35;color:var(--creme2);margin-top:12px;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.m-choix[data-p="a"] .m-si-m,.m-choix[data-p="m"] .m-si-a{display:none}
+.m-choix[data-p="a"] .carte .sous[data-ann]{color:#7fe0b1;font-weight:700}
+.m-compte{max-width:440px;margin:0 auto}
+.m-compte label[hidden]{display:none}
+.m-compte label{display:block;font:600 13px var(--sans);color:var(--creme2);margin-bottom:14px}
+.m-compte input{display:block;width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;border:1px solid rgba(244,235,217,.2);background:var(--nuit);color:var(--creme);font:16px var(--sans)}
+.m-compte input:focus{outline:0;border-color:var(--or)}
+.m-compte label.m-cgu{display:flex;gap:10px;align-items:flex-start;font-weight:500;line-height:1.4}
+.m-compte label.m-cgu[hidden]{display:none}
+.m-compte .m-cgu input{width:18px;height:18px;flex:none;margin:1px 0 0;padding:0;accent-color:var(--or)}
+.m-compte .m-cgu a,.m-compte .m-erreur a,.m-connexion a,.pied-legal a{color:var(--or)}
+.m-compte .m-erreur{color:#ff9d8a;font-size:14px;margin:0 0 12px}
+.m-compte .m-erreur:empty{display:none}
+.m-connexion{text-align:center;font-size:13px;margin-top:14px;color:var(--creme2)}
+.pied-legal{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;padding:28px 16px 96px;font:13px var(--sans);color:var(--creme2)}
+.m-compte .btn{width:100%;justify-content:center;margin-top:6px}
+.m-compte .aval{font-size:12px;margin-top:12px;color:var(--creme2)}
+.m-retour{background:none;border:0;color:var(--creme2);font:600 14px var(--sans);cursor:pointer;padding:0;margin-bottom:16px}
+.m-retour:hover{color:var(--or)}
+.m-recap{font:600 24px/1.25 var(--serif);color:var(--creme);margin-bottom:22px}
+.m-recap small{display:block;font:500 15px var(--sans);color:var(--creme2);margin-top:6px}
+.m-tout{margin-top:56px;padding-top:30px;border-top:1px solid rgba(244,235,217,.1)}
+.m-tout h3{font-size:clamp(22px,2.4vw,30px);text-align:center;margin-bottom:18px}
+@media (max-width:1000px){.m-paliers{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.m-paliers{grid-template-columns:1fr}}
+.modale iframe{width:100%;height:80vh;border:0;border-radius:16px;background:var(--nuit)}
+.inscription{border-left:1px solid rgba(244,235,217,.1);padding:28px 26px;overflow:auto;background:linear-gradient(180deg,rgba(200,168,102,.08),transparent 40%)}
+.inscription h3{font-size:26px;margin-bottom:8px}
+.inscription>p{color:var(--creme2);font-size:15px;margin-bottom:20px}
+.inscription label{display:block;font:600 13px var(--sans);color:var(--creme2);margin-bottom:14px}
+.inscription input[type=text],.inscription input[type=email],.inscription input[type=password]{display:block;width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;border:1px solid rgba(244,235,217,.2);background:var(--nuit);color:var(--creme);font:500 15px var(--sans)}
+.inscription input:focus{outline:0;border-color:var(--or)}
+.inscription fieldset{border:0;padding:0;margin:6px 0 16px}
+.inscription legend{font:600 13px var(--sans);color:var(--creme2);margin-bottom:8px}
+.choix-r{display:flex;flex-wrap:wrap;gap:8px}
+.choix-r label{margin:0}
+.choix-r input{position:absolute;opacity:0}
+.choix-r span{display:inline-block;padding:8px 13px;border-radius:999px;border:1px solid rgba(244,235,217,.2);font:600 13px var(--sans);color:var(--creme);cursor:pointer}
+.choix-r input:checked+span{background:var(--or);border-color:var(--or);color:var(--nuit)}
+.choix-r input:focus-visible+span{outline:2px solid var(--or);outline-offset:2px}
+.inscription .btn{width:100%;justify-content:center;margin-top:6px}
+.inscription .aval{font-size:12px;margin-top:12px}
+.merci{text-align:center;padding:40px 10px}
+.merci strong{display:block;font:700 30px var(--serif);color:var(--or);margin-bottom:10px}
+body.ouverte{overflow:hidden}
+@media (max-width:860px){
+  .modale{padding:0}
+  .modale-boite{height:100%;border-radius:0}
+  .modale iframe{height:70vh}
+}
+@media (max-width:860px){
+  section{padding:90px 16px}
+  #hero .w,#gestes .grille,.panneau,#david .w,.deux{grid-template-columns:1fr}
+  #pan{margin:0 auto}#degre{margin:8px auto 0}
+  #david .media{height:380px}#david .temoins{grid-template-columns:1fr}.socles{grid-template-columns:1fr}.duo-captures{grid-template-columns:1fr}
+  .ecran{position:sticky;top:64px;height:auto;z-index:2;background:var(--nuit)}
+  .etape{min-height:60vh}
+  .cartes,.duo-phases,.chiffres,.temoins{grid-template-columns:1fr}
+  .carte.reco{top:0}
+  .pin{height:auto;padding:90px 16px}.pin-in{position:static;height:auto;overflow:visible}.tete{padding:0}
+  .piste{flex-direction:column;transform:none!important;padding:0}.volet{flex:auto;height:auto;grid-template-columns:1fr}.volet .photo img{position:static}
+  .volet.loin{opacity:1;transform:none}.volet .photo{height:auto;min-height:0;aspect-ratio:16/9}.volet .txt{padding:28px 22px}.points{display:none}
+  #cielf{grid-template-columns:1fr;gap:40px}
+  .amas[data-t="0"] .etoiles{grid-template-columns:1fr}.astre{white-space:normal}
+  .astre{font-size:14px}
+  .amas[data-t="0"] .astre:nth-child(4n+3),.amas[data-t="0"] .astre:nth-child(4n+4){margin-left:0}
+  .amas .astre:nth-child(even){margin-left:24px!important}
+}
+/* médias du 23/10 : vidéos de l'app, palettes, nouvelles sections */
+.media video{display:block;width:100%;height:100%;object-fit:cover}
+.volet .photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#hero .media{aspect-ratio:16/9;max-width:620px;margin-left:auto;box-shadow:0 40px 120px rgba(0,0,0,.55)}
+.palettes{display:grid;gap:14px;max-width:900px;margin:44px auto 0}
+.palettes .rang{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.palettes .rang span{font:700 13px var(--sans);padding:7px 12px;border-radius:999px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.palettes small{display:block;text-align:center;font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--creme2)}
+#manifeste p.note-c{font:500 clamp(20px,2.4vw,28px)/1.4 var(--serif);color:var(--creme);margin-top:30px}
+.niveaux{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.niveau{background:var(--nuit2);border:1px solid rgba(244,235,217,.12);border-radius:18px;padding:24px}
+.niveau b{display:block;font:700 22px var(--serif);margin-bottom:6px}
+.niveau p{color:var(--creme2);font-size:15px}
+.grand{max-width:1100px;margin:46px auto 0;aspect-ratio:16/9}
+.bloc-video{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center;margin-top:90px;text-align:left}
+.bloc-video .media{aspect-ratio:16/9}
+.bloc-video.inverse .media{order:2}
+.bloc-video h3{font-size:clamp(26px,3vw,38px);margin-bottom:14px}
+.bloc-video p{color:var(--creme2);margin-bottom:12px}
+.bloc-video ul{list-style:none;padding:0;margin:16px 0 0}
+.bloc-video li{padding:7px 0 7px 28px;position:relative;border-bottom:1px solid rgba(244,235,217,.08)}
+.bloc-video li:before{content:"✦";position:absolute;left:0;color:var(--or)}
+.duos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px;text-align:left}
+.duos article{background:var(--nuit2);border:1px solid rgba(244,235,217,.12);border-radius:18px;padding:22px}
+.duos b{display:block;font:700 19px/1.2 var(--serif);margin-bottom:8px}
+.duos p{color:var(--creme2);font-size:15px}
+.duo-ligne{margin-top:22px;color:var(--creme2);text-align:center}
+.mention{font:800 10px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--or);border:1px solid var(--or);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle;white-space:nowrap}
+.a-confirmer{color:var(--or);font-style:italic}
+#compatible{position:relative;z-index:1;padding:130px 24px;background:linear-gradient(180deg,rgba(30,42,78,.42),rgba(18,26,50,.32));border-top:1px solid rgba(200,168,102,.3);border-bottom:1px solid rgba(200,168,102,.3)}
+#duo{padding-top:140px}
+.neo-tete{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;text-align:left;margin-bottom:20px}
+.neo-photo{border-radius:24px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 120px rgba(0,0,0,.5);border:1px solid rgba(200,168,102,.3)}
+.neo-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.neo-q{font-size:clamp(52px,7.5vw,104px);color:var(--or);line-height:1}
+.neo-titre{font:600 clamp(26px,3vw,40px)/1.15 var(--serif);color:var(--creme);margin:22px 0 20px}
+@media (max-width:860px){.neo-tete{grid-template-columns:1fr;gap:30px}.neo-photo{aspect-ratio:4/3}#compatible{padding:90px 16px}}
+/* trois gestes : la vidéo prend l’écran */
+#gestes{padding-left:0;padding-right:0}
+.g-tete{text-align:center;padding:0 24px}
+.g-legendes .etape>div{max-width:760px}
+.g-sous{font:500 clamp(18px,2vw,22px)/1.4 var(--sans);color:var(--creme2);margin-top:14px}
+.fourche{display:flex;flex-wrap:wrap;gap:16px 28px;justify-content:center;align-items:center;margin-top:34px}
+.fourche .suite{color:var(--creme);font:600 16px var(--sans);text-decoration:none;border-bottom:1px solid rgba(244,235,217,.35);padding-bottom:3px}
+.fourche .suite:hover{color:var(--or);border-color:var(--or)}
+@media (min-width:861px){
+  #gestes{padding-top:0}
+  .g-pin{height:400vh;position:relative}
+  .g-scene{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding-top:84px}
+  .g-tete{position:absolute;left:0;right:0;top:20px;transform-origin:50% 0;z-index:3;pointer-events:none;will-change:transform}
+  .g-tete .sur{margin-bottom:10px}
+  .g-tete h2{font-size:clamp(40px,6vw,84px)}
+  .g-legendes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;width:min(92vw,calc((100vh - 290px)*16/9));margin-bottom:14px}
+  .g-legendes .etape{min-height:0;flex-direction:row;align-items:center;gap:12px;opacity:.35;transition:opacity .4s;border-top:2px solid rgba(200,168,102,.25);padding-top:10px}
+  .g-legendes .etape.on{opacity:1;border-top-color:var(--or)}
+  .g-legendes .etape{cursor:pointer}
+  .g-legendes .etape:hover{opacity:.8}
+  .g-legendes .etape:focus-visible{outline:2px solid var(--or);outline-offset:4px}
+  .g-legendes .etape .num{font-size:40px}
+  .g-legendes .etape h3{margin:0;font-size:clamp(17px,1.5vw,21px)}
+  .g-legendes .etape p{display:none}
+  .g-scene .ecran{position:relative;top:auto;height:auto;display:block;width:min(92vw,calc((100vh - 290px)*16/9));will-change:transform}
+  .g-texte{width:min(92vw,calc((100vh - 290px)*16/9));color:var(--creme2);font-size:16px;margin-top:16px;text-align:center}
+}
+@media (max-width:860px){
+  .g-tete{margin-bottom:30px}
+  .g-legendes{padding:0 16px;order:2}
+  .g-scene{display:flex;flex-direction:column}
+  .g-scene .ecran{order:1}
+  .g-texte{display:none}
+  .g-scene .ecran{padding:0 16px}
+  #gestes .w{padding:0 16px}
+  .g-legendes .etape{opacity:.3}
+  .g-legendes .etape.on{opacity:1}
+}
+/* les quatre scènes d’ouverture : plein écran, on y entre, on s’y arrête */
+.scene{min-height:100vh;overflow-x:clip;display:flex;align-items:center;justify-content:center}
+.scene>.w{width:100%}
+#manifeste.scene,#rond.scene{padding:90px 24px}
+#couleurs{text-align:center;padding:90px 24px}
+#couleurs h2{font-size:clamp(32px,4vw,52px)}
+.coul-haut{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;text-align:left}
+.coul-haut .lead{margin-top:18px;font-size:clamp(16px,1.5vw,19px)}
+.coul-capture{border-radius:16px;overflow:hidden;border:1px solid rgba(200,168,102,.3);box-shadow:0 30px 90px rgba(0,0,0,.5)}
+.coul-capture img{display:block;width:100%}
+#couleurs .dit{display:flex;align-items:center;justify-content:center;gap:12px 16px;flex-wrap:wrap;font:600 15px var(--sans);color:var(--creme2)}
+.bascule{display:inline-flex;padding:4px;border-radius:999px;border:1px solid rgba(200,168,102,.45);background:rgba(10,12,22,.6)}
+.bascule button{font:700 15px/1.15 var(--sans);color:var(--creme);background:none;border:0;border-radius:999px;padding:8px 18px;cursor:pointer;display:flex;flex-direction:column;align-items:center}
+.bascule button small{font:500 12px var(--sans);text-transform:none;letter-spacing:0;color:var(--creme2);opacity:.85}
+.bascule button[aria-pressed="true"]{background:var(--or);color:var(--nuit)}
+.bascule button[aria-pressed="true"] small{color:var(--nuit)}
+#couleurs .vue{display:none;margin-top:6px}
+#couleurs .accord-vue{position:relative;margin:16px auto 0;max-width:420px}
+#couleurs .accord-vue img{width:100%;border-radius:18px;display:none}
+#couleurs .accord-vue figcaption{font-size:13px;color:var(--creme2);text-align:center;margin-top:6px}
+#couleurs [data-mode="degre"] .vue-degre,#couleurs [data-mode="note"] .vue-note{display:block;animation:fondu .45s ease both}
+@keyframes fondu{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#couleurs .legende{color:var(--creme2);font-size:15px;margin:12px auto 0;max-width:680px;text-align:center}
+#couleurs .legende b{color:var(--or);font-weight:700}
+#rang-degres{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;max-width:900px;margin:0 auto}
+#couleurs #rang-degres span.deg{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;border-radius:14px;font:700 12px var(--sans)}
+#rang-degres span.deg b{font:700 24px/1 var(--serif)}
+.coul-fin{font:600 clamp(20px,2.2vw,26px) var(--serif);color:var(--or);margin-top:22px}
+@media (max-width:860px){.coul-haut{grid-template-columns:1fr;gap:26px}#rang-degres{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:861px) and (max-height:920px){#couleurs{padding-top:50px;padding-bottom:50px}#couleurs .accord-vue{max-width:360px;margin-top:10px}#couleurs .palettes{margin-top:22px}}
+@media (min-width:861px) and (max-height:800px){#couleurs{padding-top:40px;padding-bottom:40px}#couleurs h2{font-size:clamp(28px,3.2vw,40px)}.coul-haut{gap:32px}.coul-haut .lead{font-size:16px;margin-top:12px}.coul-capture{max-width:440px;justify-self:end}#couleurs .accord-vue{max-width:330px;margin-top:10px}#couleurs .palettes{margin-top:18px;gap:8px}#couleurs #rang-degres span.deg{padding:6px 4px}#rang-degres span.deg b{font-size:19px}.coul-fin{margin-top:12px;font-size:20px}.histoire-deg{display:none}}
+#couleurs .palettes{margin-top:30px;gap:12px}
+#couleurs #rang-degres span{font-size:15px;padding:10px 16px}
+.histoire-deg{font:italic 500 clamp(17px,1.7vw,21px)/1.45 var(--serif);color:var(--creme2);max-width:760px;margin:10px auto 0}
+.scene.anim .rv{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform 1.1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*.16s)}
+.scene.anim .rv[data-a="g"]{transform:translateX(-140px)}
+.scene.anim .rv[data-a="d"]{transform:translateX(140px)}
+.scene.anim .rv[data-a="z"]{transform:scale(.85)}
+.scene.anim.actif .rv{opacity:1;transform:none}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.8)}to{opacity:1;transform:none}}
+.scene.actif .rang span{animation:pop .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.5s + var(--j,0)*.07s)}
+.reperes{position:fixed;right:22px;top:50%;transform:translateY(-50%);display:grid;gap:12px;z-index:150;opacity:0;pointer-events:none;transition:opacity .4s}
+.reperes.on{opacity:1;pointer-events:auto}
+.reperes button{width:10px;height:10px;border-radius:50%;border:1px solid var(--or);background:transparent;padding:0;cursor:pointer;transition:background .3s,transform .3s}
+.reperes button.on{background:var(--or);transform:scale(1.3)}
+@media (max-width:860px){.reperes{display:none}.scene{min-height:100svh}.scene.anim:not(.actif) .rv[data-a="g"],.scene.anim:not(.actif) .rv[data-a="d"]{transform:translateY(40px)}}
+#compatible .w{text-align:center}
+#compatible .bloc-video{text-align:left}
+.duos.trois{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1000px){.duos.trois{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){.duos.trois{grid-template-columns:1fr}}
+#langage .w{text-align:center}
+#langage .bloc-video{text-align:left}
+.traces{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;text-align:left}
+.traces figure{margin:0;background:var(--nuit2);border:1px solid rgba(244,235,217,.12);border-radius:20px;overflow:hidden}
+.traces img{display:block;width:100%;aspect-ratio:1;object-fit:cover;object-position:left center}
+.traces figcaption{padding:18px 20px 22px;color:var(--creme2);font-size:15px}
+.traces figcaption b{display:block;font:700 21px var(--serif);color:var(--creme);margin-bottom:6px}
+.traces-note{color:var(--creme2);font-size:14px;margin-top:14px}
+@media (max-width:860px){.traces{grid-template-columns:1fr}}
+@media (max-width:1000px){.duos{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){
+  .niveaux,.duos,.bloc-video{grid-template-columns:1fr}
+  .bloc-video{gap:26px;margin-top:60px}
+  .bloc-video.inverse .media{order:0}
+  #hero .media{margin:0 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .rv{opacity:1!important;transform:none!important}
+}
+
+/* ===== V2 (26/10/2026) ===== */
+.rassure{margin-top:22px;font:600 14px var(--sans);color:var(--creme2)}
+.rassure b{color:var(--or)}
+.frontiere{max-width:760px;margin:26px auto 0;padding:16px 22px;border:1px solid rgba(200,168,102,.35);border-radius:16px;background:rgba(11,13,23,.55);color:var(--creme2);font-size:16px;text-align:left}
+.frontiere b{color:var(--creme)}
+#chanson .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+#chanson .tab{border-radius:18px;overflow:hidden;border:1px solid rgba(200,168,102,.3);box-shadow:0 40px 120px rgba(0,0,0,.5);max-height:640px}
+#chanson .tab img{width:100%;height:100%;object-fit:cover;object-position:top}
+#chanson p{color:var(--creme2);margin-top:16px}
+#chanson h2{font-size:clamp(34px,4.6vw,58px)}
+.ch-photo{position:relative}
+.ch-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;font:600 13px var(--sans);color:var(--creme);background:linear-gradient(transparent,rgba(11,13,23,.85))}
+.outils-voix{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:70px}
+.outils-voix figure{margin:0;background:rgba(11,13,23,.6);border:1px solid rgba(244,235,217,.12);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.outils-voix .cap{aspect-ratio:4/3;overflow:hidden;background:var(--nuit2)}
+.outils-voix .cap img{width:100%;height:100%;object-fit:cover;object-position:top}
+.outils-voix .cap.texte{display:flex;align-items:center;justify-content:center;font:700 96px/1 var(--serif);color:transparent;-webkit-text-stroke:1px var(--or)}
+.outils-voix figcaption{padding:18px 20px 22px;color:var(--creme2);font-size:15px}
+.outils-voix figcaption b{display:block;font:700 21px var(--serif);color:var(--creme);margin-bottom:6px}
+.voix-promesses{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.voix-promesses span{font:600 14px var(--sans);padding:8px 14px;border-radius:999px;background:rgba(176,122,214,.14);border:1px solid rgba(176,122,214,.4)}
+.langages{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:24px;align-items:start;margin-top:80px;text-align:left}
+.langages figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid rgba(200,168,102,.3)}
+.langages figure img{width:100%;max-height:520px;object-fit:cover;object-position:top}
+.langages figcaption{font:700 13px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--or);padding:12px 14px;background:var(--nuit2)}
+.langages h3{font-size:clamp(26px,3vw,38px);margin-bottom:14px}
+.langages p{color:var(--creme2);margin-bottom:12px}
+.notation{margin-top:14px}
+#chanter .media.passeport{aspect-ratio:auto;max-width:400px;justify-self:center;width:100%}
+#chanter .media.passeport img{height:auto;object-fit:contain}
+#langage .choix-inst{display:flex;align-items:center;justify-content:center;gap:12px 16px;flex-wrap:wrap;margin-top:40px;font:600 15px var(--sans);color:var(--creme2)}
+#langage .traces{margin-top:22px}
+#langage .traces img{aspect-ratio:4/3;object-position:center}
+#langage .i-nu,#langage[data-inst="nu"] .i-ac{display:none}
+#langage[data-inst="nu"] .i-nu{display:block;animation:fondu .45s ease both}
+#compatible .neo-ouvrir{margin-top:26px}
+#compatible.replie .neo-plus{display:none}
+#compatible:not(.replie) .neo-ouvrir{display:none}
+#marina .w{max-width:980px}
+#marina .grande{font:italic 600 clamp(26px,3.4vw,42px)/1.25 var(--serif);color:var(--creme);margin:0}
+#marina .grande:before{content:"„"}#marina .grande:after{content:"“"}
+#marina .entier{margin-top:34px;color:var(--creme2);font-size:17px;columns:2;column-gap:44px}
+#marina .entier p{margin-bottom:14px;break-inside:avoid}
+#marina .qui{margin-top:24px;font:600 15px var(--sans);color:var(--creme2)}
+#marina .qui b{color:var(--creme)}
+.barre-appel{position:fixed;left:50%;bottom:16px;z-index:190;transform:translate(-50%,160%);transition:transform .45s cubic-bezier(.2,.7,.2,1);display:flex;align-items:center;gap:16px;background:rgba(11,13,23,.92);border:1px solid rgba(200,168,102,.5);border-radius:999px;padding:8px 8px 8px 22px;backdrop-filter:blur(8px);box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.barre-appel.on{transform:translate(-50%,0)}
+.barre-appel span{font:600 14px var(--sans);color:var(--creme2);white-space:nowrap}
+.barre-appel .btn{padding:11px 20px;font-size:14px}
+@media (max-width:860px){#chanson .w,.langages,.outils-voix{grid-template-columns:1fr}#marina .entier{columns:1}.barre-appel span{display:none}.barre-appel{padding:6px;left:auto;right:16px;transform:translateY(160%)}.barre-appel.on{transform:none}.langages figure img{max-height:420px}}
+
+/* ===== V2.1 (26/10/2026) ===== */
+/* mode revue : les annotations de travail ne s'affichent qu'avec ?revue dans l'adresse */
+body:not(.revue) .a-valider,body:not(.revue) .revue-seul{display:none!important}
+.onglets{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:5px;border-radius:999px;border:1px solid rgba(200,168,102,.45);background:rgba(10,12,22,.6);margin:34px auto 10px}
+.onglets button{font:700 15px var(--sans);color:var(--creme);background:none;border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
+.onglets button[aria-selected="true"]{background:var(--or);color:var(--nuit)}
+.panneau-l{display:none;margin-top:30px}
+.panneau-l.on{display:block;animation:fondu .45s ease both}
+.panneau-l .langages,.panneau-l .bloc-video{margin-top:30px}
+.panneau-l h3{font-size:clamp(24px,2.6vw,34px)}
+#couleurs .lang-tete .lead{margin:18px auto 0}
+.diff{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;text-align:left}
+.diff article{background:var(--nuit2);border:1px solid rgba(244,235,217,.12);border-radius:18px;padding:22px}
+.diff b{display:block;font:700 19px/1.2 var(--serif);margin-bottom:8px}
+.diff p{color:var(--creme2);font-size:15px}
+.diff p em{color:var(--or);font-style:normal;font-weight:700}
+#difference .w,#plus-loin .w{text-align:center}
+#plus-loin{padding-bottom:40px}
+.relance{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:30px}
+.relance .suite{color:var(--or);font-weight:700;text-decoration:none}
+.pour-qui{font-size:14px;color:var(--creme2);margin:-6px 0 14px}
+.pour-qui b{color:var(--creme)}
+.essai{font-size:13px;color:var(--creme2);margin-top:10px;text-align:center}
+@media (max-width:1000px){.diff{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){.diff{grid-template-columns:1fr}.onglets{border-radius:20px}}
+
+/* ===== V3 (26/10/2026) : la page du gratuit ===== */
+main>section[hidden]{display:none!important}
+#gratuit .w{max-width:900px;text-align:center}
+#gratuit ul{list-style:none;padding:0;margin:34px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:10px 30px;text-align:left;max-width:760px}
+#gratuit li{padding:10px 0 10px 30px;position:relative;border-bottom:1px solid rgba(244,235,217,.08);font-size:17px}
+#gratuit li:before{content:"✦";position:absolute;left:0;color:var(--or)}
+#gratuit .btn{margin-top:36px}
+#gratuit .ensuite{margin:30px auto 0;max-width:640px;color:var(--creme2);font-size:15px}
+#gratuit .ensuite b{color:var(--creme)}
+@media (max-width:860px){#gratuit ul{grid-template-columns:1fr}}
+
+/* ===== V3.1 (28/10/2026) : les trois promesses ===== */
+#hero h1{font-size:clamp(38px,5.4vw,74px);max-width:15ch;margin-left:auto;margin-right:auto}
+#hero .rassure.sans-carte{margin-top:14px;font-weight:700;color:var(--creme)}
+#hero .rassure.sans-carte+.rassure{margin-top:6px}
+#ouverture .passer{position:absolute;z-index:3;bottom:52px;left:50%;transform:translateX(-50%);white-space:nowrap;font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--creme2);border:1px solid rgba(244,235,217,.3);border-radius:999px;padding:8px 14px;text-decoration:none}
+#ouverture .passer:hover{color:var(--nuit);background:var(--or);border-color:var(--or)}
+#entrainer .w{max-width:1100px}
+#entrainer .lead{max-width:680px;margin-top:18px}
+#entrainer .cartes{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+#entrainer article{border:1px solid rgba(200,168,102,.28);border-radius:18px;padding:24px 22px;background:rgba(244,235,217,.03)}
+#entrainer article b{display:block;font:600 21px/1.2 var(--serif);color:var(--creme);margin-bottom:10px}
+#entrainer article p{margin:0;color:var(--creme2);font-size:16px}
+#entrainer .micro-note{margin-top:26px;color:var(--creme2);font-size:15px}
+#marina .extrait{max-width:760px;margin:26px auto 0;font-size:18px;color:var(--creme)}
+#marina details.tout{max-width:900px;margin:18px auto 0}
+#marina details.tout summary{cursor:pointer;color:var(--or);font:600 14px var(--sans);letter-spacing:.06em;text-align:center;list-style:none}
+#marina details.tout summary::-webkit-details-marker{display:none}
+#marina details.tout .entier{margin-top:20px}
+@media (max-width:1000px){#entrainer .cartes{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){#entrainer .cartes{grid-template-columns:1fr}}
+
+/* ===== V3.1 : captures de David (28/10) ===== */
+#hero .hero-app{max-width:820px;margin:44px auto 0}
+#hero .hero-app img,#entrainer .capture img,#chanter .capture img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(200,168,102,.28);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+#hero .hero-app figcaption,#entrainer .capture figcaption,#chanter .capture figcaption{font-size:14px;color:var(--creme2);margin-top:10px;text-align:center}
+#entrainer .capture{max-width:900px;margin:40px auto 0}
+#chanter .capture{margin:22px 0 0}
+#couleurs .w[data-nom="fr"] .accord-vue .nom-en,#couleurs .w[data-nom="en"] .accord-vue .nom-fr{display:none!important}
+
+/* Page Neotone (02/11/2026) */
+html,body{overflow-x:clip}
+/* ===== Neotone V1 (28/10/2026) + V2 (01/11/2026) ===== */
+.neo-capture.moyen{max-width:600px;margin:48px auto 0}
+.neo-grand{font:600 clamp(52px,9vw,112px)/.95 var(--serif);color:var(--or);margin:4px 0 0;letter-spacing:-.01em}
+.neo-grand+h2{margin-top:22px}
+.neo-centre{text-align:center}.neo-centre h2,.neo-centre .lead{margin-left:auto;margin-right:auto}
+.neo-capo{margin-top:30px;padding:22px 26px;border-left:3px solid var(--or);background:rgba(200,168,102,.06);border-radius:0 14px 14px 0;font:italic 500 clamp(19px,1.9vw,23px)/1.4 var(--serif);color:var(--creme);max-width:760px}
+.neo-roue-bloc{margin-top:36px;grid-template-columns:1.1fr .9fr}
+.neo-roue{margin:0 auto;max-width:230px}.neo-deux .neo-roue img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:50%;box-shadow:0 0 0 1px rgba(200,168,102,.35),0 20px 60px rgba(0,0,0,.5)}
+.neo-roue figcaption{margin-top:10px;text-align:center;color:var(--creme2);font-size:14px}
+.neo-carrousel{margin:44px auto 0;max-width:1000px}
+.nc-onglets{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:18px}
+.nc-onglets button{position:relative;overflow:hidden;font:600 14px var(--sans);color:var(--creme2);background:rgba(244,235,217,.05);border:1px solid rgba(244,235,217,.14);border-radius:999px;padding:9px 16px;cursor:pointer}
+.nc-onglets button[aria-selected=true]{color:var(--nuit);background:var(--or);border-color:var(--or)}
+.nc-onglets button i{position:absolute;left:0;bottom:0;height:3px;width:0;background:rgba(0,0,0,.35)}
+.nc-onglets button[aria-selected=true] i{animation:nc-barre var(--nc-duree,6s) linear forwards}
+.neo-carrousel.pause .nc-onglets button i{animation-play-state:paused}
+@keyframes nc-barre{to{width:100%}}
+.nc-cadre{position:relative;aspect-ratio:16/10;border-radius:16px;overflow:hidden;border:1px solid rgba(200,168,102,.28);box-shadow:0 30px 80px rgba(0,0,0,.5);background:#0d1220}
+.nc-cadre img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}
+.nc-cadre img.on{opacity:1}
+.nc-textes{position:relative;min-height:3.2em;margin-top:16px;text-align:center}
+.nc-textes p{margin:0 auto;max-width:720px;color:var(--creme);font-size:17px;display:none}.nc-textes p.on{display:block}
+@media (prefers-reduced-motion:reduce){.nc-cadre img{transition:none}.nc-onglets button i{display:none}}
+.neo-ecrans{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+.neo-ecrans figure{margin:0}.neo-ecrans img{width:100%;display:block;border-radius:14px;border:1px solid rgba(200,168,102,.22)}
+.neo-ecrans figcaption{margin-top:10px;color:var(--creme2);font-size:15px}.neo-ecrans figcaption b{display:block;color:var(--creme);font:600 20px/1.25 var(--serif);margin-bottom:4px}
+.neo-mot{display:inline-block;font:800 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--nuit);background:var(--or);padding:5px 10px;border-radius:999px;margin-bottom:8px}
+.neo-atlas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:40px auto 0;max-width:720px}
+.neo-atlas figure{margin:0}.neo-atlas img{width:100%;height:auto;aspect-ratio:4/5;display:block;border-radius:14px;border:1px solid rgba(200,168,102,.28);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.neo-atlas figcaption{margin-top:8px;color:var(--creme2);font-size:14px;text-align:center}
+.neo-capture{margin:0}
+.neo-capture img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(200,168,102,.28);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.neo-capture figcaption{font-size:14px;color:var(--creme2);margin-top:10px;text-align:center}
+.neo-capture.large{max-width:960px;margin:56px auto 40px}
+#hero .neo-gratuit{display:inline-block;margin-top:12px;color:var(--or);font:600 14px var(--sans);text-decoration:underline;text-underline-offset:3px}
+#hero .neo-hero-img{display:block;max-width:560px;width:100%;margin:34px auto 0;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+#hero img.neo-hero-img{height:auto!important;aspect-ratio:1193/1280;object-fit:cover}
+.neo .w{max-width:1100px}
+.neo h2{max-width:22ch}
+.neo .lead{max-width:700px;margin-top:18px}
+.neo-deux{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:10px}
+.neo-deux video,.neo-deux img{width:100%;border-radius:18px;display:block}
+.neo blockquote{margin:26px 0 0;font:italic 600 clamp(22px,2.4vw,30px)/1.25 var(--serif);color:var(--creme)}
+.neo-jauge{margin-top:44px;display:grid;gap:18px;max-width:760px}
+.neo-jauge>div{display:grid;grid-template-columns:130px 1fr;gap:8px 18px;align-items:center}
+.neo-jauge span{font:700 13px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--creme2)}
+.neo-jauge i{display:block;height:16px;border-radius:999px;background:rgba(244,235,217,.08);position:relative;overflow:hidden}
+.neo-jauge i:after{content:"";position:absolute;inset:0;transform-origin:left;transform:scaleX(var(--p));background:linear-gradient(90deg,var(--d1),var(--d2),var(--d3),var(--d4),var(--d5),var(--d6),var(--d7))}
+.neo-jauge small{grid-column:2;color:var(--creme2);font-size:14px}
+.neo ul.neo-liste{list-style:none;padding:0;margin:26px 0 0}
+.neo ul.neo-liste li{padding:9px 0 9px 28px;position:relative;border-bottom:1px solid rgba(244,235,217,.08)}
+.neo ul.neo-liste li:before{content:"✦";position:absolute;left:0;color:var(--or)}
+.neo-cartes{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.neo-cartes.trois{grid-template-columns:repeat(3,1fr)}
+.neo-cartes article{border:1px solid rgba(200,168,102,.28);border-radius:18px;padding:24px 22px;background:rgba(244,235,217,.03)}
+.neo-cartes article b{display:block;font:600 21px/1.2 var(--serif);color:var(--creme);margin-bottom:10px}
+.neo-cartes article p{margin:0;color:var(--creme2);font-size:16px}
+.neo .note-studio{margin-top:22px;color:var(--creme2);font-size:14px}
+.neo-traces{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.neo-traces figure{margin:0}.neo-traces img{width:100%;border-radius:14px;display:block}
+.neo-traces figcaption{margin-top:8px;color:var(--creme2);font-size:14px}.neo-traces figcaption b{color:var(--creme);display:block}
+#neo-sampler .neo-traces img{height:auto;border:1px solid rgba(200,168,102,.28)}#neo-sampler figure a{display:block;cursor:zoom-in}
+#neo-chanter .cadre-yt{position:relative;aspect-ratio:9/16;max-width:340px;margin:0 auto;border-radius:18px;overflow:hidden;background:#000}
+#neo-chanter .cadre-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#neo-chanter figure{margin:0}#neo-chanter figcaption{text-align:center;margin-top:10px;color:var(--creme2);font-size:14px}
+#neo-temoin .w{max-width:820px;text-align:center}
+#neo-temoin .qui{margin-top:16px;color:var(--creme2);font-size:14px}
+#neo-temoin blockquote{font-size:clamp(19px,1.9vw,24px);line-height:1.4}
+#neo-formules .w{max-width:1000px}
+#neo-formules .cols{display:grid;grid-template-columns:1fr 1.2fr;gap:22px;margin-top:40px}
+#neo-formules .col{border:1px solid rgba(244,235,217,.14);border-radius:22px;padding:30px 28px}
+#neo-formules .col.studio{border-color:var(--or);background:rgba(200,168,102,.06)}
+#neo-formules .prix{font:600 34px var(--serif);color:var(--creme);margin:6px 0 0}
+#neo-formules .prix small{font:500 15px var(--sans);color:var(--creme2)}
+#neo-formules .btn{margin-top:24px}
+#neo-formules .essai{margin-top:12px;color:var(--creme2);font-size:14px}
+@media (max-width:1000px){.neo-cartes{grid-template-columns:1fr 1fr}.neo-cartes.trois{grid-template-columns:1fr}}
+@media (max-width:860px){.nc-onglets{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:4px}.nc-onglets button{flex:none}.nc-textes p{font-size:15px}.nc-cadre{aspect-ratio:1/1}.neo-atlas{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;max-width:none;padding-bottom:6px}.neo-atlas figure{flex:0 0 62%;scroll-snap-align:center}.neo-roue{max-width:200px}#hero{padding-top:90px}#hero .neo-hero-img{max-width:300px;margin-top:26px}.neo-deux,#neo-formules .cols{grid-template-columns:1fr;gap:28px}.neo-traces{grid-template-columns:1fr}.neo-jauge>div{grid-template-columns:1fr}.neo-jauge small{grid-column:1}}
+@media (max-width:600px){.neo-cartes{grid-template-columns:1fr}}
+
+/* ===== Neotone V3 (02/11/2026) ===== */
+#hero .neo-appareils{margin-top:14px;color:var(--creme2);font:500 14px var(--sans)}
+.neo-appel{margin-top:44px;text-align:center}.neo-appel .rassure{margin-top:12px}
+.barre-appel{max-width:calc(100vw - 32px)}.barre-appel .btn{white-space:nowrap}
+#neo-formules .cols{grid-template-columns:1fr 1.5fr;align-items:start}
+#neo-formules .st-tout{margin:22px 0 0;color:var(--creme);font-weight:600}
+#neo-formules .st-groupe{margin:22px 0 0;color:var(--or);font:600 19px var(--serif)}
+#neo-formules .st-groupe + .neo-liste{margin-top:6px}
+@media (max-width:860px){#neo-formules .cols{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Welche Neotone?","acceptedAnswer":{"@type":"Answer","text":"Der Neotone¹ und der Neotone Mutant. Und jedes MIDI-Instrument."}},{"@type":"Question","name":"Brauche ich Studio, um meinen Neotone zu verbinden?","acceptedAnswer":{"@type":"Answer","text":"Nein. Ihn per USB oder MIDI zu verbinden ist kostenlos, mit deinem Spiel in Echtzeit und den Übungen, um deine Tonleitern zu lernen. Studio schaltet die Neotone-Verbindung, den Logik-Modus und die Duos frei."}},{"@type":"Question","name":"Auf welchem Gerät?","acceptedAnswer":{"@type":"Answer","text":"Am Computer oder Tablet, in deinem Browser. Auf einem Handy ist der Bildschirm zu klein, um deine Handpan und ihre Akkorde gut zu sehen. Auf iPhone und iPad verhindert Apple, dass Browser ein per USB angeschlossenes Instrument empfangen: Um eine digitale Handpan zu verbinden, öffne die App in Web MIDI Browser, kostenlos im App Store."}},{"@type":"Question","name":"Ich habe auch eine akustische Handpan.","acceptedAnswer":{"@type":"Answer","text":"Die App sieht beide zusammen: Das ist das Hybrid-Duo, in Studio. Und deine akustische Handpan bekommt alles Kostenlose der App."}},{"@type":"Question","name":"Und wenn ich aufhöre?","acceptedAnswer":{"@type":"Answer","text":"Deine Karte wird bei der Anmeldung abgefragt, aber vor Ende des Gratismonats wird nichts abgebucht. Danach kündigst du, wann du willst, zum Folgemonat."}},{"@type":"Question","name":"Ich hatte nie Musiktheorie.","acceptedAnswer":{"@type":"Answer","text":"Du fängst mit den Farben und den Emotionen an. Die Theorie kommt, wenn du danach fragst."}}]}</script>
+<script src="/rv.js" defer></script>
+<style>/* drapeaux de langue (repris de /handpan-app/ le 08/12/2026 ; cible de 44 px au doigt) */.drapeaux{display:flex;align-items:center;margin:-12px -7px -12px auto;flex:none}.drapeaux a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:8px;opacity:.7;transition:opacity .2s,transform .2s}.drapeaux a:hover,.drapeaux a:focus-visible{opacity:1;transform:translateY(-1px)}.drapeaux a:focus-visible{outline:2px solid var(--creme);outline-offset:-2px}.drapeaux svg{display:block;width:30px;height:20px;border-radius:4px;overflow:hidden;outline:1px solid rgba(244,235,217,.25)}.drapeaux a[aria-current]{opacity:1}.drapeaux a[aria-current] svg{outline:2px solid var(--or);outline-offset:2px}@media(max-width:860px){.site-menu .drapeaux{margin:-6px 0 -8px -7px}}@media(max-width:420px){.drapeaux svg{width:24px;height:16px}}</style>
+</head>
+<body>
+<canvas id="ciel"></canvas>
+<header class="site-menu"><a class="site-nom" href="/de/">David Lesage</a><nav aria-label="Website-Menü"><a href="/de/">Start</a><a href="/de/neotone/">Der Neotone</a><a href="/de/yishama/">Yishama</a><a href="/de/boutique/">Shop</a><a href="/de/cours/">Unterricht</a><a href="/en/handpan-app/" aria-current="page">Handpan Constellation Studio</a><a href="/de/blog/">Blog</a><a href="/de/showroom/">Showroom</a><a href="/de/a-propos/">Über mich</a><a href="/de/contact/">Kontakt</a></nav><div class="drapeaux" role="navigation" aria-label="Sprache"><a href="/handpan-app/neotone/" hreflang="fr" lang="fr" data-lang-pick="fr" title="Français" aria-label="Français"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg></a><a href="/en/handpan-app/neotone/" hreflang="en" lang="en" data-lang-pick="en" title="English" aria-label="English"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg></a><a href="/es/handpan-app/neotone/" hreflang="es" lang="es" data-lang-pick="es" title="Español" aria-label="Español"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#aa151b"/><rect y=".5" width="3" height="1" fill="#f1bf00"/></svg></a><a href="/de/handpan-app/neotone/" hreflang="de" lang="de" data-lang-pick="de" title="Deutsch" aria-label="Deutsch" aria-current="true"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#000"/><rect y=".667" width="3" height=".667" fill="#dd0000"/><rect y="1.333" width="3" height=".667" fill="#ffce00"/></svg></a><a href="/hu/handpan-app/neotone/" hreflang="hu" lang="hu" data-lang-pick="hu" title="Magyar" aria-label="Magyar"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#477050"/><rect width="3" height="1.333" fill="#fff"/><rect width="3" height=".667" fill="#ce2939"/></svg></a><a href="/zh/handpan-app/neotone/" hreflang="zh" lang="zh" data-lang-pick="zh" title="中文" aria-label="中文"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#de2910"/><polygon points="5,2 5.9,4.8 8.9,4.8 6.5,6.5 7.4,9.3 5,7.6 2.6,9.3 3.5,6.5 1.1,4.8 4.1,4.8" fill="#ffde00"/><polygon points="11,1 11.4,2.2 12.7,2.2 11.7,2.9 12.1,4.1 11,3.4 9.9,4.1 10.3,2.9 9.3,2.2 10.6,2.2" fill="#ffde00"/><polygon points="13,4 13.4,5.2 14.7,5.2 13.7,5.9 14.1,7.1 13,6.4 11.9,7.1 12.3,5.9 11.3,5.2 12.6,5.2" fill="#ffde00"/><polygon points="13,8 13.4,9.2 14.7,9.2 13.7,9.9 14.1,11.1 13,10.4 11.9,11.1 12.3,9.9 11.3,9.2 12.6,9.2" fill="#ffde00"/><polygon points="11,11 11.4,12.2 12.7,12.2 11.7,12.9 12.1,14.1 11,13.4 9.9,14.1 10.3,12.9 9.3,12.2 10.6,12.2" fill="#ffde00"/></svg></a></div></header>
+<main>
+
+<section id="hero" class="scene anim">
+  <div class="w">
+    <div>
+      <p class="sur rv">Handpan Constellation Studio · für den Neotone¹ und den Neotone Mutant</p>
+      <h1 class="rv d1">Dein Neotone kann alles spielen. <em>Jetzt siehst du es.</em></h1>
+      <p class="lead rv d2">Aber alles spielen zu können heißt, keinen Anhaltspunkt zu haben: Mit jeder Tonleiter wandern die Töne an andere Stellen. Die App legt auf deinen Neotone sieben Farben, und die bewegen sich nie.</p>
+      <div class="rv d3">
+        <a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Meinen ganzen Neotone sehen</a>
+        <p class="rassure sans-carte">9,99 € pro Monat, erster Monat gratis. Deine Karte wird bei der Anmeldung abgefragt; es wird nichts abgebucht, wenn du vor Monatsende kündigst.</p>
+        <a class="neo-gratuit" href="#inscription" data-modale="inscr" data-palier="g">Oder verbinde deinen Neotone mit einem kostenlosen Konto</a>
+        <p class="neo-appareils">Am Computer oder Tablet, in deinem Browser. Auch offen für jedes MIDI-Instrument.</p>
+      </div>
+      <img class="neo-hero-img rv d3" src="/handpan-app/img/neotone-v2/heros-neotone-portable.webp" alt="Eine Hand spielt auf einem Neotone aus Holz; auf dem Computer davor zeigt Handpan Constellation Studio das Instrument und den gespielten Ton." width="1193" height="1280">
+    </div>
+  </div>
+</section>
+
+<section id="neo-part" class="neo">
+  <div class="w">
+    <div class="neo-deux">
+      <div>
+        <p class="sur rv">Wie viele Tonleitern spielst du wirklich?</p>
+        <h2 class="rv">Wenn die Töne ihren Platz wechseln, bist du dann nicht verloren?</h2>
+        <p class="lead rv">Ich schon. Auf einem Neotone wechselst du die Tonleiter, und der vertraute Weg ist verschwunden: Die Hand sucht, der Kopf ist überfordert. Das ist kognitives Chaos. Also kehrt man zu den Tonleitern zurück, die man kennt, und das Instrument, das alles spielen konnte, spielt nur noch einen kleinen Teil davon.</p>
+        <blockquote class="rv">„Die Töne unter deinen Fingern sind nie zweimal dieselben.“</blockquote>
+      </div>
+      <figure class="neo-capture rv" data-a="d"><img src="/handpan-app/img/c28/neotone-logique-mains.webp" alt="In der App ein Neotone Mutant im Logik-Modus: Die Hände spielen den Akkord, darunter die sieben Stufen in Farbe." loading="lazy" width="1600" height="990"><figcaption>Der Akkord erklingt: Die Hände zeigen die Bewegung.</figcaption></figure>
+    </div>
+    <div class="neo-jauge rv" aria-label="Was du von deinem Neotone spielst, ohne Anhaltspunkt und mit der App">
+      <div><span>Ohne Anhaltspunkt</span><i style="--p:.14"></i><small>die Tonleitern, die du schon kennst</small></div>
+      <div><span>Mit der App</span><i style="--p:1"></i><small>das ganze Instrument, lesbar</small></div>
+    </div>
+    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Meinen Neotone in Farbe sehen</a><p class="rassure">Erster Monat gratis. Deinen Neotone zu verbinden bleibt kostenlos.</p></div>
+  </div>
+</section>
+
+<section id="neo-repere" class="neo">
+  <div class="w">
+    <p class="sur rv">Was ich dir vorschlage</p>
+    <p class="neo-grand rv">Der Logik-Modus</p>
+    <h2 class="rv">Eine Spiellogik für Dur- und Molltonleitern.</h2>
+    <p class="lead rv">Du musst nichts neu lernen, wenn du die Tonart wechselst.</p>
+    <div class="neo-deux neo-roue-bloc">
+      <div>
+        <p class="neo-capo rv">Wie ein Kapodaster auf der Gitarre: Egal, welche Tonart du wählst, deine Positionen bleiben dieselben.</p>
+        <p class="lead rv">Du wählst deine Tonart auf dem Rad, der Logik-Modus legt sie auf deinen Neotone, in Dur oder in Moll. Deine Akkorde bleiben unter denselben Fingern.</p>
+      </div>
+      <figure class="neo-roue rv" data-a="d"><img src="/handpan-app/img/neotone-v2/roue-tonalites.webp" alt="Das Rad der zwölf Tonarten in der App, D in der Mitte." loading="lazy" width="294" height="294"><figcaption>Das Rad der Tonarten.</figcaption></figure>
+    </div>
+    <div class="neo-deux" style="margin-top:56px">
+      <div class="media rv" data-a="g"><video src="/handpan-app/img/v/mutant-mode-logique.mp4" poster="/handpan-app/img/v/mutant-mode-logique.webp" muted loop playsinline preload="none" data-auto aria-label="Der Logik-Modus auf einem Neotone Mutant"></video></div>
+      <div>
+        <h2 class="rv" data-a="d">Wechsle die Tonart. Die Farben bleiben an ihrem Platz.</h2>
+        <p class="lead rv" data-a="d">Ein Akkord behält seine Form und seine Farbe: Du erkennst ihn auf einen Blick, deine Hand findet ihn wieder.</p>
+        <ul class="neo-liste rv" data-a="d">
+          <li>Ein Ankerton, damit du nie den Heimweg verlierst</li>
+          <li>Die Traurigkeit in Nuancen: tief, orientalisch, jazzig</li>
+          <li>Die Erweiterungen +7, +9, +11 direkt auf dem Instrument</li>
+        </ul>
+      </div>
+    </div>
+    <figure class="neo-capture moyen rv"><img src="/handpan-app/img/c28/neotone-logique-7-degres.webp" alt="Der Logik-Modus auf einem Neotone Mutant: die Reihe der sieben Stufen, jede in ihrer Farbe: Gleichgewicht, Schwung, Abenteuer, Entspannung, Spannung, Nostalgie, Geheimnis." loading="lazy" width="1600" height="990"><figcaption>Gleichgewicht, Schwung, Abenteuer, Entspannung, Spannung, Nostalgie, Geheimnis.</figcaption></figure>
+    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Den Logik-Modus ausprobieren</a><p class="rassure">Erster Monat gratis. Deinen Neotone zu verbinden bleibt kostenlos.</p></div>
+  </div>
+</section>
+
+<section id="neo-constellations" class="neo">
+  <div class="w">
+    <p class="sur rv">Akkorde einprägen</p>
+    <h2 class="rv">Die verschiedenen Arten von Konstellationen.</h2>
+    <p class="lead rv">Jeder Akkord wird als Konstellation gezeichnet: Du siehst die Form, dann den Weg, dann die Hände.</p>
+    <div class="neo-traces">
+      <figure class="rv" data-a="g"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-fermee.webp" alt="Der Akkord V Spannung (a-Moll) als geschlossene Konstellation auf einem Neotone" loading="lazy"><figcaption><b>Geschlossen</b>Die Form des Akkords, auf einen Blick.</figcaption></figure>
+      <figure class="rv"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-ouverte.webp" alt="Derselbe Akkord als offene Konstellation, Neotone" loading="lazy"><figcaption><b>Offen</b>Der Weg der Töne, damit du die Bewegung siehst.</figcaption></figure>
+      <figure class="rv" data-a="d"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-mains.webp" alt="Derselbe Akkord, nach Händen gezeichnet, Neotone" loading="lazy"><figcaption><b>Hände</b>Welche Hand, welcher Ton: Du liest dein Spiel.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="neo-lien" class="neo">
+  <div class="w">
+    <p class="sur rv">Die App und dein Neotone</p>
+    <p class="neo-grand rv">Neotone-Verbindung</p>
+    <h2 class="rv">Dein Neotone und die App, in Echtzeit synchronisiert.</h2>
+    <p class="lead rv">Du bereitest deine Tonleitern in der App vor, und sie gehen auf deinen Neotone. Und du siehst immer, was geladen ist.</p>
+        <div class="neo-carrousel rv" data-carrousel aria-roledescription="Karussell" aria-label="Neotone-Verbindung, Tab für Tab">
+      <div class="nc-onglets" role="tablist"><button type="button" role="tab" aria-selected="true" data-i="0">① Status<i></i></button><button type="button" role="tab" aria-selected="false" data-i="1">② Speicher (Quick Load)<i></i></button><button type="button" role="tab" aria-selected="false" data-i="2">③ Tonleitern<i></i></button><button type="button" role="tab" aria-selected="false" data-i="3">③ Tonleitern · Duplikate<i></i></button><button type="button" role="tab" aria-selected="false" data-i="4">④ Aufnahmen<i></i></button></div>
+      <div class="nc-cadre"><img src="/handpan-app/img/neotone-v2/connexion-etat.webp" alt="Der Tab Status: die angezeigte Handpan, die zuletzt bekannte Tonleiter, WLAN, USB und der Kammerton." width="1280" height="800" style="object-position:0% 0" class=on loading="eager"><img src="/handpan-app/img/neotone-v2/connexion-quickload-glisser.webp" alt="Die Zeichnung der Handpan mit dem Namen des Speichers jeder Zone: Zieh eine Tonleiter darauf, um den Speicher der Zone zu ersetzen." width="1834" height="1290" style="object-fit:contain;background:#151727" loading="lazy"><img src="/handpan-app/img/neotone-v2/connexion-synchro.webp" alt="Der Tab Tonleitern: links die App, rechts das Instrument, die Schaltfläche Synchronisieren in beide Richtungen." width="1280" height="800" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/connexion-doublons.webp" alt="Zwei identische Tonleitern nebeneinander: die Wahl, welche bleibt und wie sie heißt." width="1280" height="800" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/connexion-enregistrements.webp" alt="Der Tab Aufnahmen: die Ordner, die Liste der Takes, anhören, herunterladen, einordnen." width="1280" height="800" style="object-position:0% 0" loading="lazy"></div>
+      <div class="nc-textes" aria-live="polite"><p data-i="0" class=on>Die auf deinem Neotone geladene Tonleiter, ihr Kammerton, die Verbindung: Du weißt, wo du stehst, bevor du spielst.</p><p data-i="1">Visuelles Quick Load: Du greifst eine Tonleiter und legst sie auf eine Zone deiner Handpan. Klicken, ablegen. Bereite ein Quick Load für das Konzert vor, eins für den Unterricht, und wechsle mit einer Geste zwischen beiden.</p><p data-i="2">Deine Tonleitern in der App und in deinem Neotone-Konto, in beide Richtungen synchronisiert. Was auf einer Seite fehlt, kommt von der anderen.</p><p data-i="3">Gleiche Töne, gleiche Oktaven, gleicher Kammerton: Die App findet die Kopien. Du wählst, welche bleibt, die anderen werden mit ihr zusammengeführt.</p><p data-i="4">Was dein Neotone aufgenommen hat: anhören, herunterladen, in Ordnern einordnen. Und eine MIDI-Datei, die dein Neotone abspielt.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="neo-creer" class="neo">
+  <div class="w">
+    <p class="sur rv">Tonleitern entdecken</p>
+    <p class="neo-grand rv">Der Klangatlas</p>
+    <h2 class="rv">Such nicht mehr nach Tonleitern. Geh auf Reisen.</h2>
+    <p class="lead rv">Wähle eine Region der Welt, hör dir die Demo einer Tonleiter an und spiel sie in deiner Tonart.</p>
+    <p class="neo-capo rv">Das Entdecken ist kostenlos. Mit der Neotone-Verbindung in Studio geht jede Tonleiter, der du begegnest, auf deinen Neotone.</p>
+    <div class="neo-atlas">
+      <figure class="rv" data-a="g"><img src="/handpan-app/img/neotone-v2/atlas-afrique.webp" alt="Der Klangatlas, Region Afrika: Wahl der Tonart und der Tonleiter, Pygmy, Low Pygmy, Ashakiran, Saladin, Integral, Equinox, und die Schaltfläche Musik-Demo." loading="lazy" width="600" height="750"><figcaption>Afrika: die Tonart, die Tonleiter, die Demo.</figcaption></figure>
+      <figure class="rv"><img src="/handpan-app/img/neotone-v2/atlas-iles.webp" alt="Der Klangatlas, Region Inseln: Sabye, Jibuk, Lydian, Mixolydian, Paradise, Voyager." loading="lazy" width="600" height="750"><figcaption>Die Inseln: Sabye, Jibuk, Paradise…</figcaption></figure>
+      <figure class="rv" data-a="d"><img src="/handpan-app/img/neotone-v2/atlas-planetarium.webp" alt="Der Klangatlas im Thema Planetarium: die Tonleitern der Welt als Konstellationen gezeichnet: Heitere Quelle, Weites Meer, Flucht aus dem Alltag, Hell-Dunkel, Wüstenstraßen, Land des Nebels." loading="lazy" width="600" height="750"><figcaption>Derselbe Atlas als Planetarium.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="neo-sampler" class="neo">
+  <div class="w">
+    <p class="sur rv">Mit Klängen spielen</p>
+    <p class="neo-grand rv">Neotone Sampler</p>
+    <h2 class="rv">Jede Zone deines Neotone löst den Klang aus, den du wählst.</h2>
+    <p class="lead rv">Schlagzeug, Percussion, Bass, Klangschalen oder deine eigenen Klänge: Du schlägst deinen Neotone an, und die App spielt den Klang, der auf der angeschlagenen Zone liegt. Der Sampler ist in der Beta-Phase.</p>
+    <div class="neo-cartes trois">
+      <article class="rv" data-a="g"><b>Vier kombinierbare Module</b><p>Drum & Percussion, Bass, Ambiences & Sound Healing, Custom. Schalte zwei ein: Jeder Schlag spielt beide zusammen, zum Beispiel ein Schlagzeug, das ein Bass verdoppelt.</p></article>
+      <article class="rv"><b>Ein Bass, der deinem Spiel folgt</b><p>Du wählst die Töne, die der Bass verdoppelt, ihre Oktave und ihr Intervall. Die Zonen des Korpus spielen gedämpfte Schläge: Slap, Pop, Ghost note.</p></article>
+      <article class="rv" data-a="d"><b>Spielfertige Kits</b><p>Weltpercussion, Pop-Schlagzeug, Elektro-Schlagzeug, African Kit, Meditation, Sonorium de Swaram. Du wechselst das Kit beim Spielen, mit den Tasten 1 bis 9.</p></article>
+      <article class="rv" data-a="g"><b>Deine Bibliothek, deine Klänge</b><p>Die Klänge nach Familien geordnet: Du hörst sie an und ziehst sie dann auf eine Zone. Deine Audiodateien (WAV, MP3, AIFF…) lassen sich importieren oder auf die Zeichnung ziehen und bleiben auf deinem Gerät.</p></article>
+      <article class="rv"><b>Das Pad und der Mix</b><p>Für jede Zone: Lautstärke, Hall, Tonhöhe und ein Ton, der der Tonleiter folgt oder fest bleibt. Der Mix regelt das ganze Modul, jede Klangfamilie und den Hall des Kits.</p></article>
+      <article class="rv" data-a="d"><b>Deine Takes und deine MIDI-Sets</b><p>Nimm auf: den Klang als WAV und deine Schläge als .mid, eine Spur pro Modul. Verknüpfe ein Kit mit einem MIDI-Set deines Neotone: Wenn du am Instrument das Set wechselst, folgt die App.</p></article>
+    </div>
+    <figure class="neo-capture large rv"><a href="/handpan-app/img/neotone-v2/sampler-vue-ensemble-drum.webp" target="_blank" rel="noopener"><img src="/handpan-app/img/neotone-v2/sampler-vue-ensemble-drum.webp" alt="Der Neotone Sampler, Modul Drum & Percussion: oben die vier Module, die Reihe der Kits, in der Mitte die Handpan mit einem Klang auf jeder Zone, rechts die Einstellungen des Pads Djembe Bass." loading="lazy" width="1600" height="1000"></a><figcaption>Das Modul Drum: ein Klang auf jeder Zone, rechts die Einstellungen des Pads.</figcaption></figure>
+    <div class="neo-traces">
+      <figure class="rv" data-a="g"><a href="/handpan-app/img/neotone-v2/sampler-grille-pads-mix.webp" target="_blank" rel="noopener"><img src="/handpan-app/img/neotone-v2/sampler-grille-pads-mix.webp" alt="Das Pad-Raster: jede Zone des Neotone als Karte, mit ihrem Klang und ihrem Ton; rechts der Kit-Mix, die Lautstärke des Moduls und die Lautstärke je Klangfamilie." loading="lazy" width="1600" height="1000"></a><figcaption><b>Pad-Raster</b>Jede Zone als Karte, und der Kit-Mix.</figcaption></figure>
+      <figure class="rv"><a href="/handpan-app/img/neotone-v2/sampler-module-basse.webp" target="_blank" rel="noopener"><img src="/handpan-app/img/neotone-v2/sampler-module-basse.webp" alt="Das Modul Bass: oben eine Bass-Tastatur, die Handpan mit den vom Bass verdoppelten Tönen und den Schlägen Slap, Pop und Ghost note auf dem Korpus, rechts die Einstellungen." loading="lazy" width="1600" height="1000"></a><figcaption><b>Bass</b>Die verdoppelten Töne, die Schläge auf dem Korpus.</figcaption></figure>
+      <figure class="rv" data-a="d"><a href="/handpan-app/img/neotone-v2/sampler-tous-mes-kits.webp" target="_blank" rel="noopener"><img src="/handpan-app/img/neotone-v2/sampler-tous-mes-kits.webp" alt="Das Fenster Alle meine Kits: sieben Kits Drum und Ambiences, eine Suche, eine Sortierung und bei jedem Kit eine Schaltfläche Öffnen." loading="lazy" width="1600" height="1000"></a><figcaption><b>Alle meine Kits</b>Suchen, sortieren, duplizieren, umbenennen.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="neo-plusieurs" class="neo">
+  <div class="w">
+    <div class="neo-deux">
+      <div>
+        <p class="sur rv">Mehrere Neotone</p>
+        <h2 class="rv">Alle deine Neotone in einem einzigen Konto.</h2>
+        <p class="lead rv">Jeder mit seinen Tonleitern. Und zwei Instrumente zusammen spielen Akkorde, die keines von beiden allein spielt.</p>
+      </div>
+      <div class="media rv" data-a="d"><video src="/handpan-app/img/v/quatre-duos.mp4" poster="/handpan-app/img/v/quatre-duos.webp" muted loop playsinline preload="none" data-auto aria-label="Die Handpan-Duos in der App"></video></div>
+    </div>
+    <div class="neo-cartes trois">
+      <article class="rv" data-a="g"><b>Zwei Neotone</b><p>An denselben Stellen, im Halbton- oder Terzabstand. Deine Duo-Speicher werden gesichert.</p></article>
+      <article class="rv"><b>Deine akustische Handpan und dein Neotone</b><p>Die App schreibt auf den Neotone die Tonleiter, die der akustischen fehlt. Er wird ihr Joker.</p></article>
+      <article class="rv" data-a="d"><b>Mehrere Handpans um dich herum</b><p>Die App berechnet die Anordnung, den Fingersatz und die Arpeggios.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="david">
+  <div class="w">
+    <div class="media rv" data-a="g"><img src="/handpan-app/img/v/portrait-david-lesage.webp" alt="Porträt von David Lesage." loading="lazy" style="object-position:50% 28%"></div>
+    <div>
+      <p class="sur rv">Warum diese App</p>
+      <h2 class="rv" data-a="d">Erdacht von einem Neotone-Spieler.</h2>
+      <div class="rv" data-a="d" style="margin-top:26px">
+        <p class="histoire">David Lesage war Beta-Tester des Neotone, dann sein Botschafter. Er ist an dieselbe Wand gestoßen wie du: Töne, die mit jeder Tonleiter ihren Platz wechseln. Die App ist aus den Zeichnungen entstanden, die er machte, um sich zurechtzufinden.</p>
+        <p class="histoire">Entwickelt für den Neotone¹ und den Neotone Mutant, und offen für jedes MIDI-Instrument.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="neo-temoin" class="neo">
+  <div class="w">
+    <p class="sur rv">Erfahrungsbericht</p>
+    <blockquote class="rv">„Wenn ich eine Melodie für den Neotone bearbeite, frage ich mich oft, wie ich sie mit den Tönen dieser Tonleiter begleiten kann. Was ich an Handpan Constellation Studio am meisten schätze: Ich sehe auf einen Blick, welche Akkorde ich spielen kann, aus welchen Tönen jeder Akkord besteht und welche mir fehlen, wenn ich eine andere Harmonie ausprobieren will. Manchmal entdecke ich, dass die Tonleiter, die ich schon benutze, mir mehr Möglichkeiten bietet, als ich dachte. Am wichtigsten ist mir, diese Ideen direkt auf dem Instrument ausprobieren zu können, während ich an einem Stück arbeite.“</blockquote>
+    <p class="qui rv">Ismael Barredo García, Neotone-Botschafter, Musiker und audiovisueller Künstler</p>
+  </div>
+</section>
+
+<section id="neo-formules" class="neo">
+  <div class="w">
+    <p class="sur rv">Kostenlos, dann Studio</p>
+    <h2 class="rv">Der Einstieg ist kostenlos. Studio, das ist dein ganzer Neotone.</h2>
+    <div class="cols">
+      <div class="col rv" data-a="g">
+        <p class="sur">Kostenlos</p>
+        <p class="prix">0 € <small>für immer, ohne Karte</small></p>
+        <ul class="neo-liste">
+          <li>Deinen Neotone per USB oder MIDI verbinden und jeden gespielten Ton auf dem Bildschirm sehen</li>
+          <li>Deine Tonleitern lernen, mit Übungen, die direkt beim Spielen ausgewertet werden</li>
+          <li>Das Akkordraster, deine importierten Stücke, der Klang, aufgenommen auf einem echten Neotone</li>
+          <li>Der Klangatlas: die Tonleitern der Welt, ihre Demo, und du spielst sie sofort</li>
+          <li>Alles Kostenlose der App: Akkorde, Songs, Stimme, Übung</li>
+        </ul>
+        <a class="btn" href="#inscription" data-modale="inscr" data-palier="g">Meinen Neotone kostenlos verbinden</a>
+      </div>
+      <div class="col studio rv" data-a="d">
+        <p class="sur">Studio</p>
+        <p class="prix">9,99 € <small>pro Monat, erster Monat gratis</small></p>
+        <p class="st-tout">Alles Kostenlose, und dazu:</p>
+        <p class="st-groupe">Der Logik-Modus</p>
+        <ul class="neo-liste">
+          <li>Du wechselst die Tonart auf dem Rad, deine Akkorde bleiben unter denselben Fingern</li>
+          <li>Jeder Akkord behält seine Form und seine Farbe, in Dur wie in Moll</li>
+        </ul>
+        <p class="st-groupe">Neotone-Verbindung</p>
+        <ul class="neo-liste">
+          <li>Die geladene Tonleiter, ihr Kammerton, die Verbindung: Du weißt, wo du stehst, bevor du spielst</li>
+          <li>Das visuelle Quick Load: Du greifst eine Tonleiter und legst sie auf deine Handpan</li>
+          <li>Deine Tonleitern in beide Richtungen synchronisiert, Duplikate gefunden</li>
+          <li>Was dein Neotone aufgenommen hat: anhören, herunterladen, in Ordnern einordnen</li>
+        </ul>
+        <p class="st-groupe">Dein Spiel, deine Instrumente</p>
+        <ul class="neo-liste">
+          <li>Dein Spiel aufgenommen, als MIDI geschrieben</li>
+          <li>Alle deine Neotone in einem einzigen Konto, und die Duos</li>
+          <li>Deine akustische Handpan und dein Neotone zusammen: Die App schreibt die fehlende Tonleiter</li>
+        </ul>
+        <a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Meinen ganzen Neotone sehen</a>
+        <p class="essai">Deine Karte wird bei der Anmeldung abgefragt; es wird nichts abgebucht, wenn du vor Ende des Gratismonats kündigst.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="w">
+    <p class="sur rv">Fragen</p>
+    <h2 class="rv d1" style="margin-bottom:30px">Was man mich fragt.</h2>
+    <details class="rv"><summary>Welche Neotone?</summary><p>Der Neotone¹ und der Neotone Mutant. Und jedes MIDI-Instrument.</p></details>
+    <details class="rv"><summary>Brauche ich Studio, um meinen Neotone zu verbinden?</summary><p>Nein. Ihn per USB oder MIDI zu verbinden ist kostenlos, mit deinem Spiel in Echtzeit und den Übungen, um deine Tonleitern zu lernen. Studio schaltet die Neotone-Verbindung, den Logik-Modus und die Duos frei.</p></details>
+    <details class="rv"><summary>Auf welchem Gerät?</summary><p>Am Computer oder Tablet, in deinem Browser. Auf einem Handy ist der Bildschirm zu klein, um deine Handpan und ihre Akkorde gut zu sehen. Auf iPhone und iPad verhindert Apple, dass Browser ein per USB angeschlossenes Instrument empfangen: Um eine digitale Handpan zu verbinden, öffne die App in Web MIDI Browser, kostenlos im App Store.</p></details>
+    <details class="rv"><summary>Ich habe auch eine akustische Handpan.</summary><p>Die App sieht beide zusammen: Das ist das Hybrid-Duo, in Studio. Und deine akustische Handpan bekommt alles Kostenlose der App.</p></details>
+    <details class="rv"><summary>Und wenn ich aufhöre?</summary><p>Deine Karte wird bei der Anmeldung abgefragt, aber vor Ende des Gratismonats wird nichts abgebucht. Danach kündigst du, wann du willst, zum Folgemonat.</p></details>
+    <details class="rv"><summary>Ich hatte nie Musiktheorie.</summary><p>Du fängst mit den Farben und den Emotionen an. Die Theorie kommt, wenn du danach fragst.</p></details>
+  </div>
+</section>
+
+<section id="fin">
+  <div class="w">
+    <h2 class="rv">Dein Neotone kann alles spielen.<br>Zeit, es zu sehen.</h2>
+    <a class="btn rv" data-a="z" href="#inscription" data-modale="inscr" data-palier="s">Meinen ganzen Neotone sehen</a>
+    <p class="rv" style="margin-top:18px;color:var(--creme2);font-size:14px">9,99 € pro Monat, erster Monat gratis. Deinen Neotone zu verbinden bleibt kostenlos.</p>
+  </div>
+</section>
+
+</main>
+
+<nav class="pied-legal" aria-label="Links der Website"><a href="/de/">Start</a><a href="/de/neotone/">Der Neotone</a><a href="/de/yishama/">Yishama</a><a href="/de/boutique/">Shop</a><a href="/de/cours/">Unterricht</a><a href="/de/blog/">Blog</a><a href="/de/showroom/">Showroom</a><a href="/de/a-propos/">Über mich</a><a href="/de/contact/">Kontakt</a><a href="https://play.handpanstudio.app/">Anmelden</a><a href="/de/mentions-legales/">Impressum</a><a href="/de/conditions-generales/">AGB</a><a href="/de/politique-de-confidentialite/">Datenschutz</a><a href="/de/contact/">Kontakt</a><span class="pied-langues"><a href="/handpan-app/neotone/" hreflang="fr" lang="fr" data-lang-pick="fr">Français</a> · <a href="/en/handpan-app/neotone/" hreflang="en" lang="en" data-lang-pick="en">English</a> · <a href="/es/handpan-app/neotone/" hreflang="es" lang="es" data-lang-pick="es">Español</a> · <a href="/de/handpan-app/neotone/" hreflang="de" lang="de" data-lang-pick="de" aria-current="true">Deutsch</a> · <a href="/hu/handpan-app/neotone/" hreflang="hu" lang="hu" data-lang-pick="hu">Magyar</a> · <a href="/zh/handpan-app/neotone/" hreflang="zh" lang="zh" data-lang-pick="zh">中文</a></span></nav>
+
+<div class="barre-appel" aria-hidden="true"><span>Studio · 9,99 €/Monat, 1. Monat gratis</span><a class="btn" href="#inscription" data-modale="inscr" data-palier="s" tabindex="-1">Meinen ganzen Neotone sehen</a></div>
+
+<div id="modale" class="modale" hidden role="dialog" aria-modal="true" aria-labelledby="modale-titre">
+  <div class="modale-fond" data-ferme></div>
+  <div class="modale-boite">
+    <header><h2 id="modale-titre">Wähle deinen Tarif</h2><button class="fermer" data-ferme aria-label="Schließen">×</button></header>
+    <div class="modale-corps">
+      <div class="m-choix">
+        <div class="periode"><button data-m="a" class="on">Jährlich <span class="m-pastille">bis zu −28 %</span></button><button data-m="m">Monatlich</button></div>
+        <div class="m-paliers">
+          <article class="carte" style="--c:var(--g)"><h3>Kostenlos</h3><div class="prix">0 €</div><div class="sous">für immer, ohne Karte</div>
+            <p class="promesse">Was deine Handpan kann.</p><ul class="m-fonctions"><li>Deine Tonleiter über das Mikrofon erkennen</li><li>Alle Akkorde deines Instruments, in Farben und Konstellationen</li><li>Die Songs, die deine Handpan heute Abend spielen kann</li><li>Akkorde und Text eines Songs einfügen: Die App zeigt ihn dir auf deiner Handpan</li><li>Deine Stimme finden: dein Stimmumfang, ein Referenzton, ein Bordun</li><li>Üben: Technik, Akkorde, Rhythmus, dein Ritual</li><li>Alles, was du erschaffst, wird gespeichert</li><li>Wissen, welche Handpan du als Nächstes wählst</li><li>Deinen Neotone per USB-MIDI anschließen</li></ul><button class="btn" data-choix="g">Diesen Tarif wählen</button></article>
+          <article class="carte" style="--c:var(--e)"><h3>Essential</h3><div class="prix" data-mens="3,49 €" data-ann="29,99 €">3,49 € <small>/ Monat</small></div><div class="sous" data-mens="erster Monat gratis" data-ann="also 2,50 € pro Monat, 11,89 € gespart">erster Monat gratis</div>
+            <p class="promesse">Was du wirklich spielst.</p><ul class="m-fonctions"><li class="her">Alles aus Kostenlos</li><li>Deine Stücke transponieren</li><li>Offline spielen</li><li>Die Partitur im Tempo mitlaufen lassen</li><li>Eine Passage in Schleife üben</li><li>Deine Partituren als PDF und als Bild exportieren</li><li>Deine Tonleiter in einer anderen Tonart hören</li><li>Deine Tonleiter transponiert sehen und hören</li><li>Deine Melodien schreiben</li><li>Mit einem Schlagzeuger spielen</li><li>Mit dem Notenregen üben</li><li>Dein Akkordkarten-Set drucken</li><li>Akkordkarten spielen</li></ul><button class="btn" data-choix="e">Diesen Tarif wählen</button><p class="m-alt m-si-a">Oder monatlich: 3,49 €, erster Monat gratis</p><p class="m-alt m-si-m">Oder jährlich: 29,99 € (−28 %), in einer Zahlung, ohne Probemonat</p></article>
+          <article class="carte" style="--c:var(--s)"><h3>Studio</h3><div class="prix" data-mens="9,99 €" data-ann="89 €">9,99 € <small>/ Monat</small></div><div class="sous" data-mens="erster Monat gratis" data-ann="also 7,42 € pro Monat, 30,88 € gespart">erster Monat gratis</div>
+            <p class="promesse">Ein Studio rund um deine Instrumente.</p><ul class="m-fonctions"><li class="her">Alles aus Essential</li><li>Deine Intonation mit den Gesangsübungen trainieren</li><li>Dich im Kopfhörer hören</li><li>Mit zwei Handpans spielen</li><li>Auf mehreren Handpans um dich herum spielen</li><li>Die Logik auf deiner elektronischen Handpan spielen</li><li>Neotone-Verbindung: Synchronisierung der Tonleitern, Verwaltung der Aufnahmen und Neotone Drums</li><li>Mit deinen Sets auf die Bühne gehen</li><li>Die Akkorde deines Duos enthüllen</li><li>Als MIDI und MusicXML exportieren</li><li>Deine Kompositionen privat halten</li><li>Die App auf mehreren Geräten gleichzeitig nutzen</li></ul><button class="btn" data-choix="s">Diesen Tarif wählen</button><p class="m-alt m-si-a">Oder monatlich: 9,99 €, erster Monat gratis</p><p class="m-alt m-si-m">Oder jährlich: 89 € (−26 %), in einer Zahlung, ohne Probemonat</p></article>
+          <article class="carte m-bientot" style="--c:var(--creme2)"><h3>Unterrichten</h3><div class="prix">Demnächst</div><div class="sous">für Lehrkräfte</div>
+            <p class="promesse">Deine Schüler, deine Kurse, ihre Hausaufgaben.</p><ul class="m-fonctions"><li>Deine Schüler begleiten</li><li>Einzel- und Gruppenunterricht geben</li><li>Den Kalender deiner Kurse führen</li><li>Deine Kurse aufnehmen</li><li>Deinen Schülern Hausaufgaben geben</li><li>Deine Kurse erstellen und teilen</li><li>Dein Lehrerprofil veröffentlichen</li></ul><button class="btn ghost" data-choix="t">Benachrichtige mich</button></article>
+        </div>
+        <p class="m-note">Erster Monat gratis bei den Monatstarifen. Kostenlos: keine Karte. Die Abonnements, monatlich wie jährlich, verlängern sich automatisch. Du wechselst den Tarif, wann du willst, in der App.</p>
+      </div>
+      <div class="m-compte" id="inscription" hidden>
+        <div class="form-zone">
+          <button class="m-retour" type="button">← Tarif ändern</button>
+          <p class="m-recap"></p>
+          <form id="form-inscr" novalidate>
+            <label>Vorname<input type="text" name="prenom" autocomplete="given-name"></label>
+            <label class="m-nom">Nachname<input type="text" name="nom" autocomplete="family-name"></label>
+            <label>E-Mail<input type="email" name="email" autocomplete="email"></label>
+            <label class="m-mdp">Passwort<input type="password" name="mdp" autocomplete="new-password"></label>
+            <label class="m-cgu"><input type="checkbox" name="cgu"><span>Ich akzeptiere die <a href="/de/conditions-generales/" target="_blank" rel="noopener">Allgemeinen Nutzungsbedingungen</a> und die <a href="/de/politique-de-confidentialite/" target="_blank" rel="noopener">Datenschutzerklärung</a>.</span></label>
+            <p class="aval m-aval"></p>
+            <p class="m-erreur" role="alert"></p>
+            <button class="btn" type="submit"></button>
+            <p class="m-connexion">Schon ein Konto? <a href="https://play.handpanstudio.app/">Anmelden</a></p>
+          </form>
+        </div>
+        <div class="merci" hidden><strong>Willkommen!</strong><p></p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const reduit=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const DEG=[['I','Gleichgewicht','#EF4444'],['II','Schwung','#F97316'],['III','Abenteuer','#EAB308'],['IV','Entspannung','#22C55E'],['V','Spannung','#38BDF8'],['VI','Nostalgie','#5050FF'],['VII','Geheimnis','#EB00FF']];
+const CHROMA=[['Do','#DC2626'],['Do#','#EF4444'],['D','#EA580C'],['D#','#F97316'],['Mi','#EAB308'],['Fa','#16A34A'],['Fa#','#22C55E'],['Sol','#0EA5E9'],['Sol#','#6BCFFA'],['La','#0806FF'],['La#','#5050FF'],['H','#EB00FF']];
+const NS='http://www.w3.org/2000/svg';
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+
+/* ciel étoilé, parallaxe lente */
+(()=>{const c=document.getElementById('ciel'),x=c.getContext('2d');let W,H,S=[];
+ function taille(){W=c.width=innerWidth*devicePixelRatio;H=c.height=innerHeight*devicePixelRatio;
+  S=Array.from({length:Math.round(W*H/9000)},()=>({x:Math.random()*W,y:Math.random()*H*1.6,r:Math.random()*1.3+.2,p:Math.random()*6.28,v:Math.random()*.5+.15}))}
+ taille();addEventListener('resize',taille);
+ function f(t){x.clearRect(0,0,W,H);const sy=scrollY*devicePixelRatio;
+  for(const s of S){const y=((s.y-sy*s.v)%(H*1.6)+H*1.6)%(H*1.6);if(y>H)continue;
+   x.globalAlpha=.35+.45*Math.sin(t/900+s.p)**2;x.fillStyle='#f4ebd9';x.beginPath();x.arc(s.x,y,s.r*devicePixelRatio,0,6.28);x.fill()}
+  if(!reduit)requestAnimationFrame(f)}
+ requestAnimationFrame(f)})();
+
+/* apparitions */
+
+
+/* vidéos : lecture quand elles sont à l'écran ; poster seul si mouvement réduit */
+(()=>{const o=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.3});
+ if(!reduit)document.querySelectorAll('video[data-auto]').forEach(v=>o.observe(v))})();
+
+/* fenêtre des formules : mensuel ou annuel */
+document.querySelectorAll('.periode button').forEach(b=>b.onclick=()=>{
+ document.querySelector('.m-choix').dataset.p=b.dataset.m;
+ document.querySelectorAll('.periode button').forEach(x=>x.classList.toggle('on',x.dataset.m===b.dataset.m));const a=b.dataset.m==='a';
+ document.querySelectorAll('.carte .prix[data-mens]').forEach(p=>p.innerHTML=(a?p.dataset.ann:p.dataset.mens)+` <small>/ ${a?'Jahr':'Monat'}</small>`);
+ document.querySelectorAll('.carte .sous[data-mens]').forEach(p=>p.textContent=a?p.dataset.ann:p.dataset.mens)});
+
+/* compteurs */
+const compteur=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;compteur.unobserve(e.target);
+ const n=+e.target.dataset.compte,t0=performance.now();
+ (function f(t){const k=Math.min(1,(t-t0)/1800);e.target.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
+document.querySelectorAll('[data-compte]').forEach(x=>compteur.observe(x));
+/* fenêtre : tableau des fonctions + inscription */
+(()=>{const m=document.getElementById('modale'),f=document.getElementById('form-inscr'),corps=m.querySelector('.modale-corps'),
+ choix=m.querySelector('.m-choix'),compte=m.querySelector('.m-compte'),recap=m.querySelector('.m-recap'),aval=m.querySelector('.m-aval'),envoi=f.querySelector('[type=submit]'),mdp=m.querySelector('.m-mdp'),nom=m.querySelector('.m-nom'),cgu=m.querySelector('.m-cgu'),erreur=m.querySelector('.m-erreur');let dernier=null;
+ m.querySelectorAll('.m-alt').forEach(x=>x.addEventListener('click',()=>m.querySelector(`.periode button[data-m="${x.classList.contains('m-si-a')?'m':'a'}"]`).click()));
+ const NOM={g:'Kostenlos',e:'Essential',s:'Studio',t:'Unterrichten'},PRIX={e:['3,49 € pro Monat','29,99 € pro Jahr'],s:['9,99 € pro Monat','89 € pro Jahr']};
+ function etape(c){choix.hidden=!!c;compte.hidden=!c;m.querySelector('.form-zone').hidden=false;m.querySelector('.merci').hidden=true;
+  if(!c)return;f.dataset.palier=c;erreur.textContent='';envoi.disabled=false;nom.hidden=cgu.hidden=c==='t';const an=m.querySelector('.periode button.on').dataset.m==='a';
+  if(c==='t'){recap.innerHTML='Unterrichten<small>Der Tarif für Lehrkräfte kommt bald. Wir sagen dir Bescheid, sobald er startet.</small>';mdp.hidden=true;aval.textContent='';envoi.textContent='Benachrichtige mich'}
+  else if(c==='g'){recap.innerHTML='Kostenlos<small>Für immer, ohne Bankkarte.</small>';mdp.hidden=false;aval.textContent='Dein Instrument gibst du danach in der App an.';envoi.textContent='Mein Konto erstellen'}
+  else{recap.innerHTML=`${NOM[c]}<small>${PRIX[c][an?1:0]}${an?'':', erster Monat gratis'}</small>`;mdp.hidden=false;
+   aval.textContent=an?'Deine Karte wird im nächsten Schritt abgefragt.':'Deine Karte wird im nächsten Schritt hinterlegt. Während des Gratismonats wird nichts abgebucht; du kannst jederzeit kündigen.';envoi.textContent='Weiter: meine Karte hinterlegen'}
+  corps.scrollTo({top:0});setTimeout(()=>f.querySelector('input[name=prenom]').focus(),50)}
+ m.querySelectorAll('[data-choix]').forEach(b=>b.addEventListener('click',()=>etape(b.dataset.choix)));
+ m.querySelector('.m-retour').addEventListener('click',()=>etape(null));
+ function ouvre(inscr,palier){dernier=document.activeElement;m.hidden=false;document.body.classList.add('ouverte');etape(null);if(palier){etape(palier);return}
+  setTimeout(()=>{if(inscr){corps.scrollTo({top:0});m.querySelector('[data-choix="g"]').focus()}else{m.querySelector('.fermer').focus()}},60)}
+ function ferme(){m.hidden=true;document.body.classList.remove('ouverte');dernier&&dernier.focus&&dernier.focus()}
+ document.querySelectorAll('[data-modale]').forEach(x=>x.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();ouvre(x.dataset.modale==='inscr',x.dataset.palier)}));
+ m.querySelectorAll('[data-ferme]').forEach(x=>x.addEventListener('click',ferme));
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden)ferme()});
+ /* envoi : même projet Supabase et mêmes règles que l'écran d'inscription de l'app */
+ const SB='https://zqcuhnjjrgmybftppkcl.supabase.co',CLE='sb_publishable_turahpl0xi-qKN6jmG3yBg_tqpVZbtx',APP='https://play.handpanstudio.app/',
+  VERSION_CGU='2026-10-v7',REVISION_CGU='2026-10-31',FORMULE={e:'light',s:'studio'};
+ const lien='<a href="'+APP+'">Anmelden</a>';
+ function dire(t){erreur.innerHTML=t;if(envoi.disabled){envoi.disabled=false;envoi.textContent=envoi.dataset.texte}}
+ function messageServeur(r){const c=((r&&(r.msg||r.message||r.error_description||r.error_code))||'').toLowerCase();
+  if(c.includes('already')||c.includes('user_already_exists'))return 'Mit dieser E-Mail-Adresse gibt es bereits ein Konto. '+lien;
+  if(c.includes('password'))return 'Passwort zu kurz (mindestens 6 Zeichen).';
+  if(c.includes('email'))return 'Diese E-Mail-Adresse ist nicht gültig.';
+  if(c.includes('rate limit')||c.includes('too many'))return 'Zu viele Versuche. Versuch es gleich noch einmal.';
+  if(c.includes('reserv')||c.includes('réserv'))return 'Dieser Name ist reserviert. Wähle einen anderen.';
+  return 'Ein Fehler ist aufgetreten. Versuch es noch einmal.'}
+ async function consentir(t,uid){const h={apikey:CLE,Authorization:'Bearer '+t,'Content-Type':'application/json',Prefer:'return=minimal'},
+  base={user_id:uid,cgu_version:VERSION_CGU,privacy_version:VERSION_CGU,marketing_opt_in:true};
+  /* en cas d'échec ou de version périmée, l'app redemande simplement le consentement à l'entrée */
+  try{const r=await fetch(SB+'/rest/v1/consents',{method:'POST',headers:h,body:JSON.stringify({...base,legal_revision:REVISION_CGU,confirmation_kind:'initial'})});
+   if(!r.ok)await fetch(SB+'/rest/v1/consents',{method:'POST',headers:h,body:JSON.stringify(base)})}catch(e){}}
+ addEventListener('pageshow',e=>{if(e.persisted&&envoi.disabled)dire('')});
+ f.addEventListener('submit',async e=>{e.preventDefault();if(envoi.disabled)return;
+  const c=f.dataset.palier||'g',d=new FormData(f),prenom=(d.get('prenom')||'').trim(),nomV=(d.get('nom')||'').trim(),email=(d.get('email')||'').trim().toLowerCase(),pw=d.get('mdp')||'';
+  erreur.textContent='';
+  if(!prenom||(c!=='t'&&!nomV))return dire(c==='t'?'Gib deinen Vornamen an.':'Gib deinen Vor- und Nachnamen an.');
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))return dire('Diese E-Mail-Adresse ist nicht gültig.');
+  if(c!=='t'&&pw.length<6)return dire('Passwort zu kurz (mindestens 6 Zeichen).');
+  if(c!=='t'&&!f.elements.cgu.checked)return dire('Setz das Häkchen, um die Bedingungen und die Datenschutzerklärung zu akzeptieren.');
+  envoi.dataset.texte=envoi.textContent;envoi.disabled=true;envoi.textContent='Einen Moment…';
+  try{
+   if(c==='t'){const r=await fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,firstName:prenom,source:'transmettre',lang:'de',page:'/de/handpan-app/neotone/'})});
+    if(!r.ok)return dire(messageServeur(await r.json().catch(()=>null)));
+    m.querySelector('.merci p').textContent='Wir sagen dir Bescheid, sobald es losgeht.';m.querySelector('.form-zone').hidden=true;m.querySelector('.merci').hidden=false;envoi.disabled=false;envoi.textContent=envoi.dataset.texte;return}
+   const ref=new URLSearchParams(location.search).get('ref'),data={first_name:prenom,last_name:nomV};
+   if(ref&&/^[A-Za-z0-9_-]{1,32}$/.test(ref)){data.ref_code=ref;data.ref_canal='lien'}
+    /* 13/11/2026 : origine de l'inscription = PREMIÈRE arrivée de la visite (rv.js, sessionStorage), sinon cette page, lue par admin_inscriptions_sources (0342) */
+    try{const u=new URLSearchParams(location.search),moi=location.hostname.replace(/^www\./,'');let o=null;try{o=JSON.parse(sessionStorage.getItem('origine-visite')||'null')}catch(e){}const K=['utm_source','utm_medium','utm_campaign','utm_content'];if(o&&K.some(k=>o[k])){K.forEach(k=>{if(o[k])data[k]=String(o[k]).slice(0,80)})}else{K.forEach(k=>{const v=u.get(k);if(v)data[k]=v.slice(0,80)})}let pv=o&&o.provenance;if(!pv&&document.referrer){const h=new URL(document.referrer).hostname.replace(/^www\./,'');if(h&&h!==moi)pv=h}if(pv)data.inscrit_provenance=String(pv).slice(0,120);if(o&&o.arrivee)data.inscrit_arrivee=(moi+o.arrivee).slice(0,200);data.inscrit_depuis=(moi+location.pathname).slice(0,200)}catch(e){}
+   const r=await fetch(SB+'/auth/v1/signup',{method:'POST',headers:{apikey:CLE,'Content-Type':'application/json'},body:JSON.stringify({email,password:pw,data})}),j=await r.json().catch(()=>null);
+   if(!r.ok)return dire(messageServeur(j));
+   if(!j||!j.access_token)return dire('Mit dieser E-Mail-Adresse gibt es bereits ein Konto. '+lien);
+   await consentir(j.access_token,j.user&&j.user.id);
+   const an=m.querySelector('.periode button.on').dataset.m==='a',q=FORMULE[c]?'?formule='+FORMULE[c]+(an?'&rythme=an':''):'';
+   const h=new URLSearchParams({access_token:j.access_token,refresh_token:j.refresh_token,expires_in:String(j.expires_in),expires_at:String(j.expires_at||''),token_type:'bearer'});
+   location.assign(APP+q+(q?'&':'?')+'lang='+document.documentElement.lang+'#'+h)
+  }catch(x){dire('Ein Fehler ist aufgetreten. Versuch es noch einmal.')}})})();
+
+/* défilement piloté : chaque élément suit le scroll, de gauche, de droite, ou en grandissant */
+const RV=[...document.querySelectorAll('.rv')].filter(e=>!e.closest('#hero')&&!e.closest('.scene.anim'));
+let att=false;
+function scrub(){att=false;const vh=innerHeight,dist=Math.min(200,innerWidth*.16);
+ for(const e of RV){const r=e.getBoundingClientRect();if(r.top>vh*1.15||r.bottom<-vh*.15)continue;
+  let p=(vh-r.top)/(vh*.6);p=Math.max(0,Math.min(1,p));p=1-(1-p)**3;const k=1-p,t=e.dataset.a;
+  e.style.transform=t==='g'?`translateX(${-k*dist}px)`:t==='d'?`translateX(${k*dist}px)`:t==='z'?`scale(${.8+.2*p})`:`translateY(${k*70}px)`;
+  e.style.opacity=p}
+
+}
+function demande(){if(!att){att=true;requestAnimationFrame(scrub)}}
+if(!reduit){addEventListener('scroll',demande,{passive:true});addEventListener('resize',demande);scrub()}
+
+document.querySelectorAll('.scene.anim').forEach(s=>s.classList.add('actif'));
+/* ===== V2 ===== */
+/* barre d'appel : visible après le héros, cachée sur le dernier appel */
+(()=>{const b=document.querySelector('.barre-appel'),h=document.getElementById('hero'),z=[document.getElementById('fin')];
+ function maj(){const apres=h.getBoundingClientRect().bottom<0,dans=z.some(s=>{const r=s.getBoundingClientRect();return r.top<innerHeight*.8&&r.bottom>innerHeight*.2});
+  const on=apres&&!dans&&!document.body.classList.contains('ouverte');b.classList.toggle('on',on);b.setAttribute('aria-hidden',!on);b.querySelector('a').tabIndex=on?0:-1}
+ addEventListener('scroll',maj,{passive:true});maj()})();
+
+/* ===== V2.1 ===== */
+/* l'essai sous les boutons suit mensuel / annuel */
+document.querySelectorAll('.periode button').forEach(b=>b.addEventListener('click',()=>{const a=b.dataset.m==='a';
+ document.querySelectorAll('.essai[data-ann]').forEach(p=>p.textContent=a?p.dataset.ann:p.dataset.mens)}));
+document.querySelector('.periode button[data-m="m"]').click();
+/* un choix de langue explicite est mémorisé, comme dans le reste du site */
+document.querySelectorAll('[data-lang-pick]').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('pref-lang',a.dataset.langPick)}catch(e){}}));
+</script>
+<script>
+/* Neotone V2 : carrousel de Neotone Connexion */
+document.querySelectorAll('[data-carrousel]').forEach(function(c){
+  var b=c.querySelectorAll('.nc-onglets button'),im=c.querySelectorAll('.nc-cadre img'),tx=c.querySelectorAll('.nc-textes p'),i=0,t=null,D=6000;
+  var calme=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function va(n){i=(n+b.length)%b.length;[b,im,tx].forEach(function(L){L.forEach(function(e,k){e.classList.toggle('on',k===i)})});
+    b.forEach(function(e,k){e.setAttribute('aria-selected',k===i?'true':'false');var r=e.querySelector('i');r.style.animation='none';r.offsetWidth;r.style.animation=''});
+    var s=im[(i+1)%im.length];if(s.loading==='lazy')s.loading='eager'}
+  function joue(){clearInterval(t);if(!calme)t=setInterval(function(){if(!c.classList.contains('pause'))va(i+1)},D)}
+  b.forEach(function(e,k){e.addEventListener('click',function(){va(k);joue()})});
+  c.addEventListener('mouseenter',function(){c.classList.add('pause')});c.addEventListener('mouseleave',function(){c.classList.remove('pause')});
+  c.querySelector('.nc-cadre').addEventListener('click',function(){va(i+1);joue()});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(E){E.forEach(function(e){c.classList.toggle('pause',!e.isIntersecting)})}).observe(c)}
+  joue();
+});
+</script>
+</body>
+</html>

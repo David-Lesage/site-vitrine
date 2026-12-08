@@ -3,6 +3,8 @@
    Le corps vient de specs/traduction-neotone/{en,es}-4-final.json (fragments N001...).
    Le menu, le pied et la fenêtre d'inscription viennent de la table de scripts/generer-vente-langues.mjs,
    pour que les deux pages de vente disent la même chose. S'arrête si un fragment français n'existe plus.
+   ⚠️ 08/12/2026 : fragments EN RETARD sur les pages en ligne (ne pas relancer sans les réaligner), et ce script efface les
+   drapeaux des 6 langues : relancer ensuite node scripts/neotone-6-langues.mjs (de, hu, zh et sélecteur).
    Usage : node scripts/generer-neotone-langues.mjs [script contenant la table, défaut scripts/generer-vente-langues.mjs] */
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 

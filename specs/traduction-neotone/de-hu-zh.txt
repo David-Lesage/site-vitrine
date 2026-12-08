@@ -1,0 +1,1293 @@
+# Page de vente Neotone : allemand, hongrois, chinois (08/12/2026).
+# Lu par scripts/neotone-6-langues.mjs. Une entrée = des lignes « fr: », « de: », « hu: », « zh: », séparées par « ---- ».
+# Le texte français est EXACT (balises comprises) : le script s'arrête s'il ne le trouve plus dans la page française.
+# Une langue absente garde le français, sauf le chinois de la coquille (menu, pied, fenêtre d'inscription), repris de la
+# table de scripts/generer-vente-langues.mjs. Traduit depuis la page FR en ligne (pas depuis les fragments N001… en retard).
+# Noms des outils = ceux de l'app (translations.ts, origin/master du 08/12) : Logik-Modus / Logika mód / 逻辑模式,
+# Neotone-Verbindung / Neotone Connexion / Neotone 连接, Klangatlas / Hangatlasz / 声音图集, noms des modules et kits du Sampler.
+# Registre : tutoiement en allemand, tegezés (te) en hongrois, chinois simplifié avec 你.
+
+## ===== Balises (title, description, og)
+fr: Handpan Constellation Studio pour Neotone : un repère sur chaque gamme
+de: Handpan Constellation Studio für den Neotone: ein Anker in jeder Tonleiter
+hu: Handpan Constellation Studio a Neotone-hoz: kapaszkodó minden skálában
+zh: 适用于 Neotone 的 Handpan Constellation Studio：每个音阶都有参照
+----
+fr: Ton Neotone peut jouer toutes les gammes, et chaque changement de gamme crée un chaos cognitif. Handpan Constellation Studio pose une mémoire visuelle sur chaque gamme : le mode Logique, Neotone Connexion et l’Atlas sonore.
+de: Dein Neotone kann jede Tonleiter spielen, und jeder Tonleiterwechsel erzeugt kognitives Chaos. Handpan Constellation Studio gibt jeder Tonleiter ein visuelles Gedächtnis: der Logik-Modus, die Neotone-Verbindung und der Klangatlas.
+hu: A Neotone-od bármelyik skálát le tudja játszani, és minden skálaváltás kognitív káoszt okoz. A Handpan Constellation Studio vizuális emlékezetet ad minden skálához: a Logika mód, a Neotone Connexion és a Hangatlasz.
+zh: 你的 Neotone 能演奏所有音阶，而每次换音阶都会带来认知混乱。Handpan Constellation Studio 为每个音阶建立视觉记忆：逻辑模式、Neotone 连接和声音图集。
+----
+fr: La constellation des accords de Handpan Constellation Studio
+de: Die Akkord-Konstellation von Handpan Constellation Studio
+hu: A Handpan Constellation Studio akkord-csillagképe
+zh: Handpan Constellation Studio 的和弦星座
+
+## ===== Textes alternatifs
+----
+fr: alt="Une main joue sur un Neotone en bois ; sur l’ordinateur posé devant, Handpan Constellation Studio affiche l’instrument et la note jouée."
+de: alt="Eine Hand spielt auf einem Neotone aus Holz; auf dem Computer davor zeigt Handpan Constellation Studio das Instrument und den gespielten Ton."
+hu: alt="Egy kéz fa Neotone-on játszik; az előtte álló számítógépen a Handpan Constellation Studio mutatja a hangszert és a megszólaló hangot."
+zh: alt="一只手在木质 Neotone 上演奏；前方的电脑上，Handpan Constellation Studio 显示乐器和正在演奏的音。"
+----
+fr: alt="Dans l’app, un Neotone Mutant en mode Logique : les mains jouent l’accord, les sept degrés en couleurs en dessous."
+de: alt="In der App ein Neotone Mutant im Logik-Modus: Die Hände spielen den Akkord, darunter die sieben Stufen in Farbe."
+hu: alt="Az appban egy Neotone Mutant Logika módban: a kezek az akkordot játsszák, alattuk a hét fok színesen."
+zh: alt="应用中的 Neotone Mutant 处于逻辑模式：双手演奏和弦，下方是七个彩色音级。"
+----
+fr: aria-label="Ce que tu joues de ton Neotone, sans repère et avec l’app"
+de: aria-label="Was du von deinem Neotone spielst, ohne Anhaltspunkt und mit der App"
+hu: aria-label="Amennyit a Neotone-odból kihasználsz, fogódzó nélkül és az appal"
+zh: aria-label="你在 Neotone 上能演奏的范围：没有参照时与使用应用时"
+----
+fr: alt="La roue des douze tonalités dans l’app, Ré au centre."
+de: alt="Das Rad der zwölf Tonarten in der App, D in der Mitte."
+hu: alt="A tizenkét hangnem kereke az appban, középen a D."
+zh: alt="应用中的十二调性轮盘，中央为 D。"
+----
+fr: aria-label="Le mode Logique sur un Neotone Mutant"
+de: aria-label="Der Logik-Modus auf einem Neotone Mutant"
+hu: aria-label="A Logika mód egy Neotone Mutanton"
+zh: aria-label="Neotone Mutant 上的逻辑模式"
+----
+fr: alt="Le mode Logique sur un Neotone Mutant : la rangée des sept degrés, chacun dans sa couleur, Équilibre, Élan, Aventure, Détente, Tension, Nostalgie, Mystère."
+de: alt="Der Logik-Modus auf einem Neotone Mutant: die Reihe der sieben Stufen, jede in ihrer Farbe: Gleichgewicht, Schwung, Abenteuer, Entspannung, Spannung, Nostalgie, Geheimnis."
+hu: alt="A Logika mód egy Neotone Mutanton: a hét fok sora, mindegyik a saját színében: Egyensúly, Lendület, Kaland, Ellazulás, Feszültség, Nosztalgia, Rejtély."
+zh: alt="Neotone Mutant 上的逻辑模式：七个音级排成一行，各有其颜色：平衡、冲劲、冒险、放松、紧张、怀旧、神秘。"
+----
+fr: alt="L’accord V Tension (La mineur) en constellation fermée sur un Neotone"
+de: alt="Der Akkord V Spannung (a-Moll) als geschlossene Konstellation auf einem Neotone"
+hu: alt="Az V. fok, Feszültség (a-moll) akkordja zárt csillagképként egy Neotone-on"
+zh: alt="V 级“紧张”和弦（A 小三和弦）在 Neotone 上以闭合星座显示"
+----
+fr: alt="Le même accord en constellation ouverte, Neotone"
+de: alt="Derselbe Akkord als offene Konstellation, Neotone"
+hu: alt="Ugyanez az akkord nyitott csillagképként, Neotone"
+zh: alt="同一和弦的开放星座，Neotone"
+----
+fr: alt="Le même accord en tracé des mains, Neotone"
+de: alt="Derselbe Akkord, nach Händen gezeichnet, Neotone"
+hu: alt="Ugyanez az akkord a kezek útjával, Neotone"
+zh: alt="同一和弦的双手路径，Neotone"
+----
+fr: aria-roledescription="carrousel"
+de: aria-roledescription="Karussell"
+hu: aria-roledescription="körforgó"
+zh: aria-roledescription="轮播"
+----
+fr: aria-label="Neotone Connexion, onglet par onglet"
+de: aria-label="Neotone-Verbindung, Tab für Tab"
+hu: aria-label="Neotone Connexion, fülről fülre"
+zh: aria-label="Neotone 连接，逐个选项卡"
+----
+fr: alt="L’onglet État : le handpan affiché, la dernière gamme connue, le wifi, l’USB et le diapason."
+de: alt="Der Tab Status: die angezeigte Handpan, die zuletzt bekannte Tonleiter, WLAN, USB und der Kammerton."
+hu: alt="Az Állapot fül: a megjelenített handpan, az utoljára ismert skála, a wifi, az USB és a kamarahang."
+zh: alt="“状态”选项卡：显示的手碟、最后已知的音阶、wifi、USB 和标准音。"
+----
+fr: alt="Le dessin du handpan avec le nom de la mémoire de chaque zone : on y glisse une gamme pour remplacer la mémoire de la zone."
+de: alt="Die Zeichnung der Handpan mit dem Namen des Speichers jeder Zone: Zieh eine Tonleiter darauf, um den Speicher der Zone zu ersetzen."
+hu: alt="A handpan rajza, minden zónán a memória nevével: ráhúzol egy skálát, és az lecseréli a zóna memóriáját."
+zh: alt="手碟示意图，每个区域标有其记忆名称：把音阶拖上去即可替换该区域的记忆。"
+----
+fr: alt="L’onglet Gammes : l’app à gauche, l’instrument à droite, le bouton Synchroniser dans les deux sens."
+de: alt="Der Tab Tonleitern: links die App, rechts das Instrument, die Schaltfläche Synchronisieren in beide Richtungen."
+hu: alt="A Skálák fül: balra az app, jobbra a hangszer, a Szinkronizálás gomb mindkét irányban."
+zh: alt="“音阶”选项卡：左边是应用，右边是乐器，“同步”按钮双向同步。"
+----
+fr: alt="Deux gammes identiques côte à côte, le choix de celle à garder et de son nom."
+de: alt="Zwei identische Tonleitern nebeneinander: die Wahl, welche bleibt und wie sie heißt."
+hu: alt="Két azonos skála egymás mellett: kiválasztod, melyik maradjon és milyen néven."
+zh: alt="两个相同的音阶并排显示，选择保留哪一个及其名称。"
+----
+fr: alt="L’onglet Enregistrements : les dossiers, la liste des prises, écouter, télécharger, ranger."
+de: alt="Der Tab Aufnahmen: die Ordner, die Liste der Takes, anhören, herunterladen, einordnen."
+hu: alt="A Felvételek fül: a mappák, a felvételek listája, meghallgatás, letöltés, rendszerezés."
+zh: alt="“录音”选项卡：文件夹、录音列表，试听、下载、整理。"
+----
+fr: alt="L’Atlas sonore, région Afrique : choix de la tonalité et de la gamme, Pygmy, Low Pygmy, Ashakiran, Saladin, Integral, Equinox, et le bouton Démo musicale."
+de: alt="Der Klangatlas, Region Afrika: Wahl der Tonart und der Tonleiter, Pygmy, Low Pygmy, Ashakiran, Saladin, Integral, Equinox, und die Schaltfläche Musik-Demo."
+hu: alt="A Hangatlasz, Afrika régió: a hangnem és a skála kiválasztása, Pygmy, Low Pygmy, Ashakiran, Saladin, Integral, Equinox, és a Zenei demó gomb."
+zh: alt="声音图集的非洲区域：选择调性和音阶，Pygmy、Low Pygmy、Ashakiran、Saladin、Integral、Equinox，以及“音乐演示”按钮。"
+----
+fr: alt="L’Atlas sonore, région Îles : Sabye, Jibuk, Lydian, Mixolydian, Paradise, Voyager."
+de: alt="Der Klangatlas, Region Inseln: Sabye, Jibuk, Lydian, Mixolydian, Paradise, Voyager."
+hu: alt="A Hangatlasz, Szigetek régió: Sabye, Jibuk, Lydian, Mixolydian, Paradise, Voyager."
+zh: alt="声音图集的岛屿区域：Sabye、Jibuk、Lydian、Mixolydian、Paradise、Voyager。"
+----
+fr: alt="L’Atlas sonore en thème Planétarium : les gammes du monde dessinées en constellations, Source sereine, Grand large, Échappée vive, Clair-obscur, Routes du désert, Terres de brume."
+de: alt="Der Klangatlas im Thema Planetarium: die Tonleitern der Welt als Konstellationen gezeichnet: Heitere Quelle, Weites Meer, Flucht aus dem Alltag, Hell-Dunkel, Wüstenstraßen, Land des Nebels."
+hu: alt="A Hangatlasz Planetárium témában: a világ skálái csillagképekként rajzolva: Derűs forrás, Nyílt tenger, Eleven kiruccanás, Fény-árnyék, Sivatagi utak, A köd földjei."
+zh: alt="天文馆主题的声音图集：世界各地的音阶绘成星座：宁静之源、远洋、惊险逃生、明暗、沙漠之路、迷雾之地。"
+----
+fr: alt="Le Neotone Sampler, module Drum & Percussions : les quatre modules en haut, la rangée des kits, le handpan au centre avec un son sur chaque zone, les réglages du pad Djembé basse à droite."
+de: alt="Der Neotone Sampler, Modul Drum & Percussion: oben die vier Module, die Reihe der Kits, in der Mitte die Handpan mit einem Klang auf jeder Zone, rechts die Einstellungen des Pads Djembe Bass."
+hu: alt="A Neotone Sampler, Drum & Percussion modul: fent a négy modul és a kitek sora, középen a handpan, minden zónán egy hanggal, jobbra a Dzsembe basszus pad beállításai."
+zh: alt="Neotone Sampler 的 Drum & Percussion 模块：上方是四个模块和一排套鼓，中央的手碟每个区域都有一个声音，右侧是“非洲鼓低音”打击垫的设置。"
+----
+fr: alt="La grille des pads : chaque zone du Neotone en carte, avec son son et sa note ; à droite, le mix du kit, volume du module et volume par famille de sons."
+de: alt="Das Pad-Raster: jede Zone des Neotone als Karte, mit ihrem Klang und ihrem Ton; rechts der Kit-Mix, die Lautstärke des Moduls und die Lautstärke je Klangfamilie."
+hu: alt="A Padrács: a Neotone minden zónája kártyaként, a hangmintájával és a hangjával; jobbra a kit keverése, a modul hangereje és a hangcsaládonkénti hangerő."
+zh: alt="打击垫网格：Neotone 的每个区域都是一张卡片，显示其声音和音高；右侧是套鼓混音，包括模块音量和各声音类别的音量。"
+----
+fr: alt="Le module Basse : un clavier de basse en haut, le handpan avec les notes doublées par la basse et les coups slap, pop et ghost note sur le corps, les réglages à droite."
+de: alt="Das Modul Bass: oben eine Bass-Tastatur, die Handpan mit den vom Bass verdoppelten Tönen und den Schlägen Slap, Pop und Ghost note auf dem Korpus, rechts die Einstellungen."
+hu: alt="A Basszus modul: fent egy basszusbillentyűzet, a handpanon a basszus által duplázott hangok, a testén a slap, pop és ghost note ütések, jobbra a beállítások."
+zh: alt="贝斯模块：上方是贝斯键盘，手碟上标出贝斯加倍的音，以及琴身上的 slap、pop 和 ghost note 击打，右侧是设置。"
+----
+fr: alt="La fenêtre Tous mes kits : sept kits Drum et Ambiances, une recherche, un tri, et un bouton Ouvrir sur chaque kit."
+de: alt="Das Fenster Alle meine Kits: sieben Kits Drum und Ambiences, eine Suche, eine Sortierung und bei jedem Kit eine Schaltfläche Öffnen."
+hu: alt="Az Összes kitem ablak: hét Drum és Hangulatok kit, keresés, rendezés, és minden kitnél egy Megnyitás gomb."
+zh: alt="“我的全部套鼓”窗口：七个 Drum 和氛围套鼓、搜索、排序，每个套鼓都有“打开”按钮。"
+----
+fr: aria-label="Les duos de handpans dans l’app"
+de: aria-label="Die Handpan-Duos in der App"
+hu: aria-label="Handpan-duók az appban"
+zh: aria-label="应用中的手碟二重奏"
+----
+fr: alt="Portrait de David Lesage."
+de: alt="Porträt von David Lesage."
+hu: alt="David Lesage portréja."
+zh: alt="David Lesage 的肖像。"
+
+## ===== Héros
+----
+fr: >Handpan Constellation Studio · pour le Neotone¹ et le Neotone Mutant<
+de: >Handpan Constellation Studio · für den Neotone¹ und den Neotone Mutant<
+hu: >Handpan Constellation Studio · a Neotone¹ és a Neotone Mutant számára<
+zh: >Handpan Constellation Studio · 适用于 Neotone¹ 和 Neotone Mutant<
+----
+fr: >Ton Neotone peut tout jouer. <em>Maintenant, tu le vois.</em><
+de: >Dein Neotone kann alles spielen. <em>Jetzt siehst du es.</em><
+hu: >A Neotone-od bármit le tud játszani. <em>Most már látod is.</em><
+zh: >你的 Neotone 什么都能演奏。<em>现在，你能看见它。</em><
+----
+fr: >Mais pouvoir tout jouer, c’est n’avoir aucun repère : à chaque gamme, les notes changent de place. L’app pose sur ton Neotone sept couleurs qui, elles, ne bougent jamais.<
+de: >Aber alles spielen zu können heißt, keinen Anhaltspunkt zu haben: Mit jeder Tonleiter wandern die Töne an andere Stellen. Die App legt auf deinen Neotone sieben Farben, und die bewegen sich nie.<
+hu: >Csakhogy ha bármit játszhatsz, nincs mibe kapaszkodnod: minden skálánál máshová kerülnek a hangok. Az app hét színt tesz a Neotone-odra, és ezek soha nem mozdulnak el.<
+zh: >但什么都能演奏，也意味着没有任何参照：每换一个音阶，音的位置就会改变。应用在你的 Neotone 上放上七种颜色，而它们永远不会移动。<
+----
+fr: >Voir tout mon Neotone<
+de: >Meinen ganzen Neotone sehen<
+hu: >Megnézem az egész Neotone-omat<
+zh: >看见我的整个 Neotone<
+----
+fr: >9,99 € par mois, premier mois offert. Ta carte est demandée à l’inscription, rien n’est prélevé si tu arrêtes avant la fin du mois.<
+de: >9,99 € pro Monat, erster Monat gratis. Deine Karte wird bei der Anmeldung abgefragt; es wird nichts abgebucht, wenn du vor Monatsende kündigst.<
+hu: >Havi 9,99 €, az első hónap ingyenes. A kártyádat a regisztrációkor kérjük, de semmit nem vonunk le, ha a hónap vége előtt leállítod.<
+zh: >每月 9,99 €，首月免费。注册时需要填写银行卡，如果你在月底前停止，不会扣任何费用。<
+----
+fr: >Ou connecte ton Neotone avec un compte gratuit<
+de: >Oder verbinde deinen Neotone mit einem kostenlosen Konto<
+hu: >Vagy csatlakoztasd a Neotone-odat ingyenes fiókkal<
+zh: >或者用免费账户连接你的 Neotone<
+----
+fr: >Sur ordinateur ou tablette, dans ton navigateur. Ouverte aussi à tout instrument MIDI.<
+de: >Am Computer oder Tablet, in deinem Browser. Auch offen für jedes MIDI-Instrument.<
+hu: >Számítógépen vagy tableten, a böngésződben. Bármilyen MIDI-hangszerrel is működik.<
+zh: >在电脑或平板上，通过浏览器使用。也支持任何 MIDI 乐器。<
+
+## ===== Le chaos cognitif
+----
+fr: >Combien de gammes joues-tu vraiment ?<
+de: >Wie viele Tonleitern spielst du wirklich?<
+hu: >Valójában hány skálán játszol?<
+zh: >你真正会弹的音阶有几个？<
+----
+fr: >Quand les notes changent de place, n’es-tu pas perdu ?<
+de: >Wenn die Töne ihren Platz wechseln, bist du dann nicht verloren?<
+hu: >Amikor a hangok helyet cserélnek, nem tévedsz el?<
+zh: >当音的位置变来变去，你不会迷失吗？<
+----
+fr: >Moi, je l’étais. Sur un Neotone, tu changes de gamme et le chemin n’est plus là : la main cherche, la tête sature. C’est le chaos cognitif. Alors on revient aux gammes qu’on connaît, et l’instrument qui pouvait tout jouer n’en joue qu’une petite part.<
+de: >Ich schon. Auf einem Neotone wechselst du die Tonleiter, und der vertraute Weg ist verschwunden: Die Hand sucht, der Kopf ist überfordert. Das ist kognitives Chaos. Also kehrt man zu den Tonleitern zurück, die man kennt, und das Instrument, das alles spielen konnte, spielt nur noch einen kleinen Teil davon.<
+hu: >Én eltévedtem. A Neotone-on skálát váltasz, és az út eltűnik: a kéz keres, a fej telítődik. Ez a kognitív káosz. Így aztán visszatérünk az ismert skálákhoz, és a hangszer, amely bármit le tudna játszani, csak egy kis részét játssza.<
+zh: >我曾经就是这样。在 Neotone 上，你换了音阶，熟悉的路径就不见了：手在摸索，脑子超载。这就是认知混乱。于是我们又回到熟悉的音阶，原本什么都能演奏的乐器，只发挥了它的一小部分。<
+----
+fr: >« Les notes sous tes doigts ne sont jamais les mêmes deux fois. »<
+de: >„Die Töne unter deinen Fingern sind nie zweimal dieselben.“<
+hu: >„Az ujjaid alatt a hangok soha nem ugyanazok kétszer.”<
+zh: >“你指下的音，从来不会两次相同。”<
+----
+fr: >L’accord se joue : les mains montrent le geste.<
+de: >Der Akkord erklingt: Die Hände zeigen die Bewegung.<
+hu: >Szól az akkord: a kezek mutatják a mozdulatot.<
+zh: >和弦响起：双手展示动作。<
+----
+fr: >Sans repère<
+de: >Ohne Anhaltspunkt<
+hu: >Fogódzó nélkül<
+zh: >没有参照<
+----
+fr: >les gammes que tu connais déjà<
+de: >die Tonleitern, die du schon kennst<
+hu: >a skálák, amelyeket már ismersz<
+zh: >你已经熟悉的音阶<
+----
+fr: >Avec l’app<
+de: >Mit der App<
+hu: >Az appal<
+zh: >使用应用<
+----
+fr: >tout l’instrument, lisible<
+de: >das ganze Instrument, lesbar<
+hu: >az egész hangszer, átláthatóan<
+zh: >整个乐器，一目了然<
+----
+fr: >Voir mon Neotone en couleurs<
+de: >Meinen Neotone in Farbe sehen<
+hu: >Megnézem színesben a Neotone-omat<
+zh: >用颜色看我的 Neotone<
+----
+fr: >Premier mois offert. Relier ton Neotone reste gratuit.<
+de: >Erster Monat gratis. Deinen Neotone zu verbinden bleibt kostenlos.<
+hu: >Az első hónap ingyenes. A Neotone csatlakoztatása ingyenes marad.<
+zh: >首月免费。连接你的 Neotone 始终免费。<
+
+## ===== Le mode Logique
+----
+fr: >Ce que je te propose<
+de: >Was ich dir vorschlage<
+hu: >Amit javaslok neked<
+zh: >我为你准备的<
+----
+fr: >Le mode Logique<
+de: >Der Logik-Modus<
+hu: >A Logika mód<
+zh: >逻辑模式<
+----
+fr: >Une logique de jeu pour les gammes majeures et mineures.<
+de: >Eine Spiellogik für Dur- und Molltonleitern.<
+hu: >Játéklogika a dúr és moll skálákhoz.<
+zh: >一套适用于大调和小调音阶的演奏逻辑。<
+----
+fr: >Tu n’as plus rien à réapprendre quand tu changes de tonalité.<
+de: >Du musst nichts neu lernen, wenn du die Tonart wechselst.<
+hu: >Semmit sem kell újratanulnod, amikor hangnemet váltasz.<
+zh: >换调时，你什么都不用重新学。<
+----
+fr: >Comme un capodastre à la guitare : quelle que soit la tonalité que tu choisis, tes positions restent les mêmes.<
+de: >Wie ein Kapodaster auf der Gitarre: Egal, welche Tonart du wählst, deine Positionen bleiben dieselben.<
+hu: >Mint a kapodaszter a gitáron: bármelyik hangnemet választod, a fogásaid ugyanazok maradnak.<
+zh: >就像吉他上的变调夹：无论你选哪个调，你的指位都保持不变。<
+----
+fr: >Tu choisis ta tonalité sur la roue, le mode Logique la pose sur ton Neotone, en majeur ou en mineur. Tes accords restent sous les mêmes doigts.<
+de: >Du wählst deine Tonart auf dem Rad, der Logik-Modus legt sie auf deinen Neotone, in Dur oder in Moll. Deine Akkorde bleiben unter denselben Fingern.<
+hu: >A kereken kiválasztod a hangnemet, a Logika mód pedig ráteszi a Neotone-odra, dúrban vagy mollban. Az akkordjaid ugyanott maradnak az ujjaid alatt.<
+zh: >你在轮盘上选择调性，逻辑模式把它放到你的 Neotone 上，大调或小调皆可。你的和弦始终在同样的手指下。<
+----
+fr: >La roue des tonalités.<
+de: >Das Rad der Tonarten.<
+hu: >A hangnemek kereke.<
+zh: >调性轮盘。<
+----
+fr: >Change de tonalité. Les couleurs restent à leur place.<
+de: >Wechsle die Tonart. Die Farben bleiben an ihrem Platz.<
+hu: >Válts hangnemet. A színek a helyükön maradnak.<
+zh: >换个调。颜色留在原位。<
+----
+fr: >Un accord garde sa forme et sa couleur : tu le reconnais d’un coup d’œil, ta main le retrouve.<
+de: >Ein Akkord behält seine Form und seine Farbe: Du erkennst ihn auf einen Blick, deine Hand findet ihn wieder.<
+hu: >Egy akkord megtartja az alakját és a színét: első pillantásra felismered, a kezed újra megtalálja.<
+zh: >和弦保持它的形状和颜色：你一眼就能认出它，手也能重新找到它。<
+----
+fr: >Une note d’ancrage pour ne jamais perdre la maison<
+de: >Ein Ankerton, damit du nie den Heimweg verlierst<
+hu: >Egy horgonyhang, hogy mindig hazatalálj<
+zh: >一个锚点音，让你永远找得到“家”<
+----
+fr: >La tristesse en nuances : profonde, orientale, jazz<
+de: >Die Traurigkeit in Nuancen: tief, orientalisch, jazzig<
+hu: >A szomorúság árnyalatai: mély, keleties, jazzes<
+zh: >不同层次的忧伤：深沉、东方、爵士<
+----
+fr: >Les enrichissements +7, +9, +11 posés sur l’instrument<
+de: >Die Erweiterungen +7, +9, +11 direkt auf dem Instrument<
+hu: >A +7, +9, +11 bővítések a hangszeren<
+zh: >+7、+9、+11 扩展音直接标在乐器上<
+----
+fr: >Équilibre, Élan, Aventure, Détente, Tension, Nostalgie, Mystère.<
+de: >Gleichgewicht, Schwung, Abenteuer, Entspannung, Spannung, Nostalgie, Geheimnis.<
+hu: >Egyensúly, Lendület, Kaland, Ellazulás, Feszültség, Nosztalgia, Rejtély.<
+zh: >平衡、冲劲、冒险、放松、紧张、怀旧、神秘。<
+----
+fr: >Essayer le mode Logique<
+de: >Den Logik-Modus ausprobieren<
+hu: >Kipróbálom a Logika módot<
+zh: >试试逻辑模式<
+
+## ===== Constellations
+----
+fr: >Mémoriser les accords<
+de: >Akkorde einprägen<
+hu: >Az akkordok megjegyzése<
+zh: >记住和弦<
+----
+fr: >Les différents types de constellation.<
+de: >Die verschiedenen Arten von Konstellationen.<
+hu: >A csillagképek különféle típusai.<
+zh: >不同类型的星座。<
+----
+fr: >Chaque accord se dessine en constellation : tu vois la forme, puis le chemin, puis les mains.<
+de: >Jeder Akkord wird als Konstellation gezeichnet: Du siehst die Form, dann den Weg, dann die Hände.<
+hu: >Minden akkord csillagképként rajzolódik ki: látod az alakját, aztán az útját, aztán a kezeket.<
+zh: >每个和弦都画成一个星座：你先看到形状，再看到路径，然后是双手。<
+----
+fr: ><b>Fermée</b>La forme de l’accord, d’un coup d’œil.<
+de: ><b>Geschlossen</b>Die Form des Akkords, auf einen Blick.<
+hu: ><b>Zárt</b>Az akkord alakja, egyetlen pillantással.<
+zh: ><b>闭合</b>一眼看清和弦的形状。<
+----
+fr: ><b>Ouverte</b>Le chemin des notes, pour voir le déplacement.<
+de: ><b>Offen</b>Der Weg der Töne, damit du die Bewegung siehst.<
+hu: ><b>Nyitott</b>A hangok útja, hogy lásd a mozgást.<
+zh: ><b>开放</b>音的路径，让你看到移动。<
+----
+fr: ><b>Mains</b>Quelle main, quelle note : tu lis ton jeu.<
+de: ><b>Hände</b>Welche Hand, welcher Ton: Du liest dein Spiel.<
+hu: ><b>Kezek</b>Melyik kéz, melyik hang: olvasod a játékodat.<
+zh: ><b>双手</b>哪只手、哪个音：读懂你的演奏。<
+
+## ===== Neotone Connexion
+----
+fr: >L’app et ton Neotone<
+de: >Die App und dein Neotone<
+hu: >Az app és a Neotone-od<
+zh: >应用与你的 Neotone<
+----
+fr: >Neotone Connexion<
+de: >Neotone-Verbindung<
+zh: >Neotone 连接<
+----
+fr: >Ton Neotone et l’app, synchronisés en temps réel.<
+de: >Dein Neotone und die App, in Echtzeit synchronisiert.<
+hu: >A Neotone-od és az app, valós időben szinkronban.<
+zh: >你的 Neotone 与应用实时同步。<
+----
+fr: >Tu prépares tes gammes dans l’app, elles partent sur ton Neotone. Et tu vois toujours ce qui est chargé.<
+de: >Du bereitest deine Tonleitern in der App vor, und sie gehen auf deinen Neotone. Und du siehst immer, was geladen ist.<
+hu: >Az appban előkészíted a skáláidat, és azok átkerülnek a Neotone-odra. És mindig látod, mi van betöltve.<
+zh: >你在应用里准备好音阶，它们就会传到你的 Neotone 上。而且你随时都能看到加载了什么。<
+----
+fr: >① État<i></i><
+de: >① Status<i></i><
+hu: >① Állapot<i></i><
+zh: >① 状态<i></i><
+----
+fr: >② Mémoires (Quick Load)<i></i><
+de: >② Speicher (Quick Load)<i></i><
+hu: >② Memóriák (Quick Load)<i></i><
+zh: >② 记忆（Quick Load）<i></i><
+----
+fr: >③ Gammes<i></i><
+de: >③ Tonleitern<i></i><
+hu: >③ Skálák<i></i><
+zh: >③ 音阶<i></i><
+----
+fr: >③ Gammes · doublons<i></i><
+de: >③ Tonleitern · Duplikate<i></i><
+hu: >③ Skálák · duplikátumok<i></i><
+zh: >③ 音阶 · 重复项<i></i><
+----
+fr: >④ Enregistrements<i></i><
+de: >④ Aufnahmen<i></i><
+hu: >④ Felvételek<i></i><
+zh: >④ 录音<i></i><
+----
+fr: >La gamme chargée sur ton Neotone, son diapason, la connexion : tu sais où tu en es avant de jouer.<
+de: >Die auf deinem Neotone geladene Tonleiter, ihr Kammerton, die Verbindung: Du weißt, wo du stehst, bevor du spielst.<
+hu: >A Neotone-odra betöltött skála, a kamarahangja, a kapcsolat: játék előtt tudod, hol tartasz.<
+zh: >你的 Neotone 上加载的音阶、它的标准音、连接状态：演奏前你就清楚自己的状况。<
+----
+fr: >Quick Load visuel : tu attrapes une gamme, tu la déposes sur une zone de ton handpan. Cliquer, déposer. Prépare un Quick Load pour le concert, un pour le cours, et passe de l’un à l’autre d’un geste.<
+de: >Visuelles Quick Load: Du greifst eine Tonleiter und legst sie auf eine Zone deiner Handpan. Klicken, ablegen. Bereite ein Quick Load für das Konzert vor, eins für den Unterricht, und wechsle mit einer Geste zwischen beiden.<
+hu: >Vizuális Quick Load: megfogsz egy skálát, és ráejted a handpanod egyik zónájára. Kattintás, ráejtés. Készíts egy Quick Loadot a koncertre, egyet az órára, és egyetlen mozdulattal válts közöttük.<
+zh: >可视化 Quick Load：抓起一个音阶，放到你手碟的某个区域上。点击，放下。为演出准备一套 Quick Load，为上课准备另一套，一个动作就能切换。<
+----
+fr: >Tes gammes dans l’app et sur ton compte Neotone, synchronisées dans les deux sens. Ce qui manque d’un côté part de l’autre.<
+de: >Deine Tonleitern in der App und in deinem Neotone-Konto, in beide Richtungen synchronisiert. Was auf einer Seite fehlt, kommt von der anderen.<
+hu: >A skáláid az appban és a Neotone-fiókodban, mindkét irányban szinkronizálva. Ami az egyik oldalon hiányzik, átkerül a másikról.<
+zh: >你在应用和 Neotone 账户中的音阶，双向同步。一边缺少的，就从另一边补过来。<
+----
+fr: >Mêmes notes, mêmes octaves, même diapason : l’app retrouve les copies. Tu choisis celle à garder, les autres fusionnent dedans.<
+de: >Gleiche Töne, gleiche Oktaven, gleicher Kammerton: Die App findet die Kopien. Du wählst, welche bleibt, die anderen werden mit ihr zusammengeführt.<
+hu: >Ugyanazok a hangok, ugyanazok az oktávok, ugyanaz a kamarahang: az app megtalálja a másolatokat. Kiválasztod, melyik maradjon, a többi beleolvad.<
+zh: >同样的音、同样的八度、同样的标准音：应用会找出副本。你选择保留哪一个，其余的会合并进去。<
+----
+fr: >Ce que ton Neotone a enregistré : écouter, télécharger, ranger en dossiers. Et un fichier MIDI joué par ton Neotone.<
+de: >Was dein Neotone aufgenommen hat: anhören, herunterladen, in Ordnern einordnen. Und eine MIDI-Datei, die dein Neotone abspielt.<
+hu: >Amit a Neotone-od felvett: meghallgatás, letöltés, mappákba rendezés. És egy MIDI-fájl, amelyet a Neotone-od játszik le.<
+zh: >你的 Neotone 录下的内容：试听、下载、分文件夹整理。还能让你的 Neotone 播放 MIDI 文件。<
+
+## ===== L'Atlas sonore
+----
+fr: >Découvrir des gammes<
+de: >Tonleitern entdecken<
+hu: >Skálák felfedezése<
+zh: >发现音阶<
+----
+fr: >L’Atlas sonore<
+de: >Der Klangatlas<
+hu: >A Hangatlasz<
+zh: >声音图集<
+----
+fr: >Ne cherche plus des gammes. Voyage.<
+de: >Such nicht mehr nach Tonleitern. Geh auf Reisen.<
+hu: >Ne keress tovább skálákat. Utazz.<
+zh: >别再找音阶了。去旅行吧。<
+----
+fr: >Choisis une région du monde, écoute la démo d’une gamme, et joue-la dans ta tonalité.<
+de: >Wähle eine Region der Welt, hör dir die Demo einer Tonleiter an und spiel sie in deiner Tonart.<
+hu: >Válassz egy régiót a világban, hallgasd meg egy skála demóját, és játszd el a saját hangnemedben.<
+zh: >选择世界上的一个地区，听一段音阶演示，然后用你的调来演奏。<
+----
+fr: >La découverte est gratuite. Avec Neotone Connexion, dans Studio, chaque gamme rencontrée part sur ton Neotone.<
+de: >Das Entdecken ist kostenlos. Mit der Neotone-Verbindung in Studio geht jede Tonleiter, der du begegnest, auf deinen Neotone.<
+hu: >A felfedezés ingyenes. A Studio csomag Neotone Connexion funkciójával minden skála, amellyel találkozol, átkerül a Neotone-odra.<
+zh: >探索是免费的。使用 Studio 中的 Neotone 连接，你遇到的每个音阶都能传到你的 Neotone 上。<
+----
+fr: >Afrique : la tonalité, la gamme, la démo.<
+de: >Afrika: die Tonart, die Tonleiter, die Demo.<
+hu: >Afrika: a hangnem, a skála, a demó.<
+zh: >非洲：调性、音阶、演示。<
+----
+fr: >Les îles : Sabye, Jibuk, Paradise…<
+de: >Die Inseln: Sabye, Jibuk, Paradise…<
+hu: >A szigetek: Sabye, Jibuk, Paradise…<
+zh: >岛屿：Sabye、Jibuk、Paradise……<
+----
+fr: >Le même atlas, en planétarium.<
+de: >Derselbe Atlas als Planetarium.<
+hu: >Ugyanez az atlasz planetáriumként.<
+zh: >同一个图集，天文馆样式。<
+
+## ===== Neotone Sampler
+----
+fr: >Jouer avec des sons<
+de: >Mit Klängen spielen<
+hu: >Játék hangokkal<
+zh: >用声音演奏<
+----
+fr: >Chaque zone de ton Neotone déclenche le son que tu choisis.<
+de: >Jede Zone deines Neotone löst den Klang aus, den du wählst.<
+hu: >A Neotone-od minden zónája azt a hangot szólaltatja meg, amelyet választasz.<
+zh: >你的 Neotone 的每个区域都会触发你选择的声音。<
+----
+fr: >Batterie, percussions, basse, bols ou tes propres sons : tu frappes ton Neotone, l’app joue le son posé sur la zone frappée. Le Sampler est en bêta.<
+de: >Schlagzeug, Percussion, Bass, Klangschalen oder deine eigenen Klänge: Du schlägst deinen Neotone an, und die App spielt den Klang, der auf der angeschlagenen Zone liegt. Der Sampler ist in der Beta-Phase.<
+hu: >Dob, ütőhangszerek, basszus, hangtálak vagy saját hangjaid: megütöd a Neotone-odat, és az app lejátssza a megütött zónához rendelt hangot. A Sampler béta állapotban van.<
+zh: >鼓、打击乐、贝斯、颂钵或你自己的声音：你敲击 Neotone，应用就播放该区域上设置的声音。Sampler 目前为测试版。<
+----
+fr: >Quatre modules à combiner<
+de: >Vier kombinierbare Module<
+hu: >Négy kombinálható modul<
+zh: >四个可组合的模块<
+----
+fr: >Drum & Percussions, Basse, Ambiances & Sound Healing, Custom. Allume-en deux : chaque frappe les joue ensemble, une batterie doublée d’une basse par exemple.<
+de: >Drum & Percussion, Bass, Ambiences & Sound Healing, Custom. Schalte zwei ein: Jeder Schlag spielt beide zusammen, zum Beispiel ein Schlagzeug, das ein Bass verdoppelt.<
+hu: >Drum & Percussion, Basszus, Hangulatok & Sound Healing, Custom. Kapcsolj be kettőt: minden ütés egyszerre szólaltatja meg őket, például egy dobot basszussal kiegészítve.<
+zh: >Drum & Percussion、贝斯、氛围 & Sound Healing、Custom。打开其中两个：每次敲击都会同时播放，比如鼓加上贝斯。<
+----
+fr: >Une basse qui suit ton jeu<
+de: >Ein Bass, der deinem Spiel folgt<
+hu: >Basszus, amely követi a játékodat<
+zh: >跟随你演奏的贝斯<
+----
+fr: >Tu choisis les notes que la basse double, leur octave et leur intervalle. Les zones du corps jouent des coups étouffés : slap, pop, ghost note.<
+de: >Du wählst die Töne, die der Bass verdoppelt, ihre Oktave und ihr Intervall. Die Zonen des Korpus spielen gedämpfte Schläge: Slap, Pop, Ghost note.<
+hu: >Kiválasztod, mely hangokat duplázza a basszus, milyen oktávban és milyen hangközzel. A test zónái tompa ütéseket játszanak: slap, pop, ghost note.<
+zh: >你选择贝斯要加倍的音、它们的八度和音程。琴身区域演奏闷音击打：slap、pop、ghost note。<
+----
+fr: >Des kits prêts à jouer<
+de: >Spielfertige Kits<
+hu: >Játékra kész kitek<
+zh: >即弹套鼓<
+----
+fr: >Percussions du monde, Batterie Pop, Batterie électro, African Kit, Méditation, Sonorium de Swaram. Tu changes de kit en jouant, avec les touches 1 à 9.<
+de: >Weltpercussion, Pop-Schlagzeug, Elektro-Schlagzeug, African Kit, Meditation, Sonorium de Swaram. Du wechselst das Kit beim Spielen, mit den Tasten 1 bis 9.<
+hu: >Világzenei ütőhangszerek, Pop dobfelszerelés, Elektronikus dobfelszerelés, African Kit, Meditáció, Sonorium de Swaram. Játék közben váltasz kitet, az 1–9 billentyűkkel.<
+zh: >世界打击乐、流行套鼓、电子套鼓、African Kit、冥想、Sonorium de Swaram。演奏时用 1 到 9 键切换套鼓。<
+----
+fr: >Ta bibliothèque, tes sons<
+de: >Deine Bibliothek, deine Klänge<
+hu: >A könyvtárad, a hangjaid<
+zh: >你的音色库，你的声音<
+----
+fr: >Les sons rangés par famille : tu écoutes, puis tu glisses sur une zone. Tes fichiers audio (WAV, MP3, AIFF…) s’importent ou se déposent sur le dessin, et restent sur ton appareil.<
+de: >Die Klänge nach Familien geordnet: Du hörst sie an und ziehst sie dann auf eine Zone. Deine Audiodateien (WAV, MP3, AIFF…) lassen sich importieren oder auf die Zeichnung ziehen und bleiben auf deinem Gerät.<
+hu: >A hangok családonként rendezve: meghallgatod, majd ráhúzod egy zónára. Az audiofájljaidat (WAV, MP3, AIFF…) importálhatod vagy ráhúzhatod a rajzra, és a készülékeden maradnak.<
+zh: >声音按类别整理：先试听，再拖到某个区域上。你的音频文件（WAV、MP3、AIFF……）可以导入或直接拖到图上，并保存在你的设备上。<
+----
+fr: >Le pad et le mix<
+de: >Das Pad und der Mix<
+hu: >A pad és a keverés<
+zh: >打击垫与混音<
+----
+fr: >Pour chaque zone : volume, réverb, hauteur, et une note qui suit la gamme ou reste fixe. Le mix dose tout le module, chaque famille de sons et la réverb du kit.<
+de: >Für jede Zone: Lautstärke, Hall, Tonhöhe und ein Ton, der der Tonleiter folgt oder fest bleibt. Der Mix regelt das ganze Modul, jede Klangfamilie und den Hall des Kits.<
+hu: >Minden zónához: hangerő, zengetés, hangmagasság, és egy hang, amely követi a skálát vagy rögzített marad. A keverés az egész modult, minden hangcsaládot és a kit zengetését szabályozza.<
+zh: >每个区域：音量、混响、音高，以及一个跟随音阶或保持固定的音。混音可调整整个模块、各声音类别和套鼓的混响。<
+----
+fr: >Tes prises et tes sets MIDI<
+de: >Deine Takes und deine MIDI-Sets<
+hu: >A felvételeid és a MIDI-szettjeid<
+zh: >你的录音和 MIDI 场景<
+----
+fr: >Enregistre : le son en WAV et tes frappes en .mid, une piste par module. Lie un kit à un set MIDI de ton Neotone : quand tu changes de set sur l’instrument, l’app suit.<
+de: >Nimm auf: den Klang als WAV und deine Schläge als .mid, eine Spur pro Modul. Verknüpfe ein Kit mit einem MIDI-Set deines Neotone: Wenn du am Instrument das Set wechselst, folgt die App.<
+hu: >Vegyél fel: a hangot WAV-ként, az ütéseidet .mid fájlként, modulonként egy sávval. Rendelj hozzá egy kitet a Neotone-od egyik MIDI-szettjéhez: amikor a hangszeren szettet váltasz, az app követi.<
+zh: >录音：声音存为 WAV，你的击打存为 .mid，每个模块一条音轨。把套鼓关联到 Neotone 的某个 MIDI 场景：你在乐器上切换场景时，应用也会跟着切换。<
+----
+fr: >Le module Drum : un son sur chaque zone, les réglages du pad à droite.<
+de: >Das Modul Drum: ein Klang auf jeder Zone, rechts die Einstellungen des Pads.<
+hu: >A Drum modul: minden zónán egy hang, jobbra a pad beállításai.<
+zh: >Drum 模块：每个区域一个声音，右侧是打击垫设置。<
+----
+fr: ><b>Grille des pads</b>Chaque zone en carte, et le mix du kit.<
+de: ><b>Pad-Raster</b>Jede Zone als Karte, und der Kit-Mix.<
+hu: ><b>Padrács</b>Minden zóna egy kártya, és a kit keverése.<
+zh: ><b>打击垫网格</b>每个区域一张卡片，还有套鼓混音。<
+----
+fr: ><b>Basse</b>Les notes doublées, les coups sur le corps.<
+de: ><b>Bass</b>Die verdoppelten Töne, die Schläge auf dem Korpus.<
+hu: ><b>Basszus</b>A duplázott hangok, az ütések a testen.<
+zh: ><b>贝斯</b>加倍的音，琴身上的击打。<
+----
+fr: ><b>Tous mes kits</b>Chercher, trier, dupliquer, renommer.<
+de: ><b>Alle meine Kits</b>Suchen, sortieren, duplizieren, umbenennen.<
+hu: ><b>Összes kitem</b>Keresés, rendezés, másolás, átnevezés.<
+zh: ><b>我的全部套鼓</b>搜索、排序、复制、重命名。<
+
+## ===== Plusieurs Neotone
+----
+fr: >Plusieurs Neotone<
+de: >Mehrere Neotone<
+hu: >Több Neotone<
+zh: >多台 Neotone<
+----
+fr: >Tous tes Neotone dans un seul compte.<
+de: >Alle deine Neotone in einem einzigen Konto.<
+hu: >Az összes Neotone-od egyetlen fiókban.<
+zh: >你所有的 Neotone 都在一个账户里。<
+----
+fr: >Chacun avec ses gammes. Et deux instruments ensemble jouent des accords qu’aucun des deux ne joue seul.<
+de: >Jeder mit seinen Tonleitern. Und zwei Instrumente zusammen spielen Akkorde, die keines von beiden allein spielt.<
+hu: >Mindegyik a saját skáláival. Két hangszer együtt pedig olyan akkordokat játszik, amelyeket egyikük sem tud egyedül.<
+zh: >每台都有自己的音阶。两台乐器合在一起，能演奏任何一台单独都弹不出的和弦。<
+----
+fr: >Deux Neotone<
+de: >Zwei Neotone<
+hu: >Két Neotone<
+zh: >两台 Neotone<
+----
+fr: >Aux mêmes emplacements, au demi-ton ou à la tierce. Tes mémoires de duo enregistrées.<
+de: >An denselben Stellen, im Halbton- oder Terzabstand. Deine Duo-Speicher werden gesichert.<
+hu: >Ugyanazokon a helyeken, félhangnyi vagy tercnyi eltolással. A duó-memóriáid elmentve.<
+zh: >相同位置，相差半音或三度。你的二重奏记忆都会保存。<
+----
+fr: >Ton acoustique et ton Neotone<
+de: >Deine akustische Handpan und dein Neotone<
+hu: >Az akusztikus handpanod és a Neotone-od<
+zh: >你的原声手碟和你的 Neotone<
+----
+fr: >L’app écrit sur le Neotone la gamme qui manque à l’acoustique. Il devient son joker.<
+de: >Die App schreibt auf den Neotone die Tonleiter, die der akustischen fehlt. Er wird ihr Joker.<
+hu: >Az app ráírja a Neotone-ra azt a skálát, amely az akusztikusból hiányzik. Így a Neotone lesz az aduásza.<
+zh: >应用会把原声手碟缺少的音阶写入 Neotone，让它成为原声手碟的“王牌”。<
+----
+fr: >Plusieurs handpans autour de toi<
+de: >Mehrere Handpans um dich herum<
+hu: >Több handpan körülötted<
+zh: >你身边的多个手碟<
+----
+fr: >L’app calcule le placement, le doigté et les arpèges.<
+de: >Die App berechnet die Anordnung, den Fingersatz und die Arpeggios.<
+hu: >Az app kiszámolja az elrendezést, az ujjrendet és az arpeggiókat.<
+zh: >应用会计算摆放位置、指法和琶音。<
+
+## ===== David
+----
+fr: >Pourquoi cette app<
+de: >Warum diese App<
+hu: >Miért ez az app<
+zh: >为什么做这个应用<
+----
+fr: >Pensée par un joueur de Neotone.<
+de: >Erdacht von einem Neotone-Spieler.<
+hu: >Egy Neotone-játékos álmodta meg.<
+zh: >由一位 Neotone 演奏者设计。<
+----
+fr: >David Lesage a été bêta-testeur du Neotone, puis son ambassadeur. Il a buté sur le même mur que toi : des notes qui changent de place à chaque gamme. L’app est née des dessins qu’il faisait pour s’y retrouver.<
+de: >David Lesage war Beta-Tester des Neotone, dann sein Botschafter. Er ist an dieselbe Wand gestoßen wie du: Töne, die mit jeder Tonleiter ihren Platz wechseln. Die App ist aus den Zeichnungen entstanden, die er machte, um sich zurechtzufinden.<
+hu: >David Lesage a Neotone bétatesztelője volt, később a nagykövete. Ugyanabba a falba ütközött, mint te: a hangok minden skálánál máshová kerülnek. Az app azokból a rajzokból született, amelyeket azért készített, hogy eligazodjon.<
+zh: >David Lesage 曾是 Neotone 的测试者，后来成为它的大使。他和你撞上了同一堵墙：每换一个音阶，音的位置就变了。这个应用源自他为了理清头绪而画的那些图。<
+----
+fr: >Conçue pour le Neotone¹ et le Neotone Mutant, et ouverte à tout instrument MIDI.<
+de: >Entwickelt für den Neotone¹ und den Neotone Mutant, und offen für jedes MIDI-Instrument.<
+hu: >A Neotone¹-hez és a Neotone Mutanthoz tervezve, és bármilyen MIDI-hangszerrel működik.<
+zh: >专为 Neotone¹ 和 Neotone Mutant 设计，也支持任何 MIDI 乐器。<
+
+## ===== Témoignage (Ismael Barredo García ; référence : la version anglaise en ligne)
+----
+fr: >Témoignage<
+de: >Erfahrungsbericht<
+hu: >Vélemény<
+zh: >用户评价<
+----
+fr: >« Lorsque j’adapte une mélodie pour le Neotone, je me demande souvent comment l’accompagner avec les notes de cette gamme. Ce que j’apprécie le plus dans Handpan Constellation Studio, c’est que je peux voir d’un coup d’œil les accords que je peux jouer, les notes qui composent chaque accord et celles qui me manquent si je veux essayer une harmonie différente. Parfois, je découvre que la gamme que j’utilise déjà m’offre plus de possibilités que je ne le pensais. Ce qui compte le plus pour moi, c’est de pouvoir tester ces idées directement sur l’instrument pendant que je travaille sur un morceau. »<
+de: >„Wenn ich eine Melodie für den Neotone bearbeite, frage ich mich oft, wie ich sie mit den Tönen dieser Tonleiter begleiten kann. Was ich an Handpan Constellation Studio am meisten schätze: Ich sehe auf einen Blick, welche Akkorde ich spielen kann, aus welchen Tönen jeder Akkord besteht und welche mir fehlen, wenn ich eine andere Harmonie ausprobieren will. Manchmal entdecke ich, dass die Tonleiter, die ich schon benutze, mir mehr Möglichkeiten bietet, als ich dachte. Am wichtigsten ist mir, diese Ideen direkt auf dem Instrument ausprobieren zu können, während ich an einem Stück arbeite.“<
+hu: >„Amikor egy dallamot a Neotone-ra alkalmazok, gyakran elgondolkodom, hogyan kísérhetném az adott skála hangjaival. A Handpan Constellation Studio legnagyobb erénye számomra, hogy egy pillantással látom, mely akkordokat játszhatom, milyen hangokból épül fel minden akkord, és melyek hiányoznak, ha más harmóniát szeretnék kipróbálni. Néha rájövök, hogy a skála, amelyet már használok, több lehetőséget kínál, mint gondoltam. Számomra az a legfontosabb, hogy ezeket az ötleteket közvetlenül a hangszeren próbálhatom ki, miközben egy darabon dolgozom.”<
+zh: >“当我为 Neotone 改编一段旋律时，我常常思考如何用这个音阶里的音为它伴奏。我最欣赏 Handpan Constellation Studio 的一点是，我能一眼看到可以弹哪些和弦、每个和弦由哪些音组成，以及如果想尝试不同的和声，还缺哪些音。有时我会发现，我正在用的音阶给我的可能性比我想象的更多。对我来说最重要的，是在编曲的同时能直接在乐器上试验这些想法。”<
+----
+fr: >Ismael Barredo García, ambassadeur Neotone, musicien et artiste audiovisuel<
+de: >Ismael Barredo García, Neotone-Botschafter, Musiker und audiovisueller Künstler<
+hu: >Ismael Barredo García, Neotone-nagykövet, zenész és audiovizuális művész<
+zh: >Ismael Barredo García，Neotone 大使，音乐人、视听艺术家<
+
+## ===== Formules
+----
+fr: >Gratuit, puis Studio<
+de: >Kostenlos, dann Studio<
+hu: >Ingyenes, aztán Studio<
+zh: >先免费，再升级 Studio<
+----
+fr: >Commencer est gratuit. Studio, c’est tout ton Neotone.<
+de: >Der Einstieg ist kostenlos. Studio, das ist dein ganzer Neotone.<
+hu: >Az indulás ingyenes. A Studio az egész Neotone-od.<
+zh: >入门免费。Studio 让你用上整个 Neotone。<
+----
+fr: >Gratuit<
+de: >Kostenlos<
+hu: >Ingyenes<
+zh: >免费版<
+----
+fr: >0 € <small>pour toujours, sans carte</small><
+de: >0 € <small>für immer, ohne Karte</small><
+hu: >0 € <small>örökre, kártya nélkül</small><
+zh: >0 € <small>永久免费，无需银行卡</small><
+----
+fr: >Relier ton Neotone en USB ou en MIDI, et voir chaque note jouée à l’écran<
+de: >Deinen Neotone per USB oder MIDI verbinden und jeden gespielten Ton auf dem Bildschirm sehen<
+hu: >A Neotone-od csatlakoztatása USB-n vagy MIDI-n, és minden megszólaló hang a képernyőn<
+zh: >通过 USB 或 MIDI 连接你的 Neotone，在屏幕上看到弹出的每个音<
+----
+fr: >Apprendre tes gammes, avec des exercices validés à l’instant où tu joues<
+de: >Deine Tonleitern lernen, mit Übungen, die direkt beim Spielen ausgewertet werden<
+hu: >A skáláid megtanulása gyakorlatokkal, amelyeket az app abban a pillanatban értékel, ahogy játszol<
+zh: >学习你的音阶，练习在你演奏的瞬间即时判定<
+----
+fr: >La grille d’accords, tes morceaux importés, le son enregistré sur un vrai Neotone<
+de: >Das Akkordraster, deine importierten Stücke, der Klang, aufgenommen auf einem echten Neotone<
+hu: >Az akkordrács, az importált darabjaid, egy valódi Neotone-on felvett hangzás<
+zh: >和弦表、你导入的曲子、在真实 Neotone 上录制的声音<
+----
+fr: >L’Atlas sonore : les gammes du monde, leur démo, et tu les joues tout de suite<
+de: >Der Klangatlas: die Tonleitern der Welt, ihre Demo, und du spielst sie sofort<
+hu: >A Hangatlasz: a világ skálái, a demójuk, és rögtön el is játszhatod őket<
+zh: >声音图集：世界各地的音阶及其演示，你马上就能弹<
+----
+fr: >Le gratuit de l’app : accords, chansons, voix, entraînement<
+de: >Alles Kostenlose der App: Akkorde, Songs, Stimme, Übung<
+hu: >Az app ingyenes része: akkordok, dalok, ének, gyakorlás<
+zh: >应用的免费功能：和弦、歌曲、嗓音、练习<
+----
+fr: >Relier mon Neotone gratuitement<
+de: >Meinen Neotone kostenlos verbinden<
+hu: >Ingyen csatlakoztatom a Neotone-omat<
+zh: >免费连接我的 Neotone<
+----
+fr: >9,99 € <small>par mois, premier mois offert</small><
+de: >9,99 € <small>pro Monat, erster Monat gratis</small><
+hu: >9,99 € <small>havonta, az első hónap ingyenes</small><
+zh: >9,99 € <small>每月，首月免费</small><
+----
+fr: >Tout le gratuit, et :<
+de: >Alles Kostenlose, und dazu:<
+hu: >Minden ingyenes funkció, és még:<
+zh: >所有免费功能，另加：<
+----
+fr: >Tu changes de tonalité sur la roue, tes accords restent sous les mêmes doigts<
+de: >Du wechselst die Tonart auf dem Rad, deine Akkorde bleiben unter denselben Fingern<
+hu: >A kereken váltasz hangnemet, az akkordjaid ugyanott maradnak az ujjaid alatt<
+zh: >在轮盘上换调，你的和弦始终在同样的手指下<
+----
+fr: >Chaque accord garde sa forme et sa couleur, en majeur comme en mineur<
+de: >Jeder Akkord behält seine Form und seine Farbe, in Dur wie in Moll<
+hu: >Minden akkord megtartja az alakját és a színét, dúrban és mollban egyaránt<
+zh: >每个和弦都保持形状和颜色，大调小调皆然<
+----
+fr: >La gamme chargée, son diapason, la connexion : tu sais où tu en es avant de jouer<
+de: >Die geladene Tonleiter, ihr Kammerton, die Verbindung: Du weißt, wo du stehst, bevor du spielst<
+hu: >A betöltött skála, a kamarahangja, a kapcsolat: játék előtt tudod, hol tartasz<
+zh: >已加载的音阶、它的标准音、连接状态：演奏前你就心中有数<
+----
+fr: >Le Quick Load visuel : tu attrapes une gamme, tu la déposes sur ton handpan<
+de: >Das visuelle Quick Load: Du greifst eine Tonleiter und legst sie auf deine Handpan<
+hu: >A vizuális Quick Load: megfogsz egy skálát, és ráejted a handpanodra<
+zh: >可视化 Quick Load：抓起一个音阶，放到你的手碟上<
+----
+fr: >Tes gammes synchronisées dans les deux sens, les doublons retrouvés<
+de: >Deine Tonleitern in beide Richtungen synchronisiert, Duplikate gefunden<
+hu: >A skáláid mindkét irányban szinkronizálva, a duplikátumok felderítve<
+zh: >你的音阶双向同步，重复项自动找出<
+----
+fr: >Ce que ton Neotone a enregistré : écouter, télécharger, ranger en dossiers<
+de: >Was dein Neotone aufgenommen hat: anhören, herunterladen, in Ordnern einordnen<
+hu: >Amit a Neotone-od felvett: meghallgatás, letöltés, mappákba rendezés<
+zh: >你的 Neotone 录下的内容：试听、下载、分文件夹整理<
+----
+fr: >Ton jeu, tes instruments<
+de: >Dein Spiel, deine Instrumente<
+hu: >A játékod, a hangszereid<
+zh: >你的演奏，你的乐器<
+----
+fr: >Ton jeu enregistré, écrit en MIDI<
+de: >Dein Spiel aufgenommen, als MIDI geschrieben<
+hu: >A játékod felvéve, MIDI-ben rögzítve<
+zh: >录下你的演奏，写成 MIDI<
+----
+fr: >Tous tes Neotone dans un seul compte, et les duos<
+de: >Alle deine Neotone in einem einzigen Konto, und die Duos<
+hu: >Az összes Neotone-od egyetlen fiókban, és a duók<
+zh: >你所有的 Neotone 都在一个账户里，还有二重奏<
+----
+fr: >Ton acoustique et ton Neotone ensemble : l’app écrit la gamme qui manque<
+de: >Deine akustische Handpan und dein Neotone zusammen: Die App schreibt die fehlende Tonleiter<
+hu: >Az akusztikus handpanod és a Neotone-od együtt: az app megírja a hiányzó skálát<
+zh: >原声手碟与 Neotone 一起用：应用写入缺少的音阶<
+----
+fr: >Ta carte est demandée à l’inscription, rien n’est prélevé si tu arrêtes avant la fin du mois offert.<
+de: >Deine Karte wird bei der Anmeldung abgefragt; es wird nichts abgebucht, wenn du vor Ende des Gratismonats kündigst.<
+hu: >A kártyádat a regisztrációkor kérjük, de semmit nem vonunk le, ha az ingyenes hónap vége előtt leállítod.<
+zh: >注册时需要填写银行卡，如果你在免费月结束前停止，不会扣任何费用。<
+
+## ===== Questions
+----
+fr: >Questions<
+de: >Fragen<
+hu: >Kérdések<
+zh: >常见问题<
+----
+fr: >Ce qu’on me demande.<
+de: >Was man mich fragt.<
+hu: >Amit kérdezni szoktak tőlem.<
+zh: >大家常问我的问题。<
+----
+fr: >Quels Neotone ?<
+de: >Welche Neotone?<
+hu: >Melyik Neotone-okkal működik?<
+zh: >支持哪些 Neotone？<
+----
+fr: >Le Neotone¹ et le Neotone Mutant. Et tout instrument MIDI.<
+de: >Der Neotone¹ und der Neotone Mutant. Und jedes MIDI-Instrument.<
+hu: >A Neotone¹ és a Neotone Mutant. És bármilyen MIDI-hangszer.<
+zh: >Neotone¹ 和 Neotone Mutant，以及任何 MIDI 乐器。<
+----
+fr: >Faut-il Studio pour relier mon Neotone ?<
+de: >Brauche ich Studio, um meinen Neotone zu verbinden?<
+hu: >Kell a Studio ahhoz, hogy csatlakoztassam a Neotone-omat?<
+zh: >连接我的 Neotone 需要 Studio 吗？<
+----
+fr: >Non. Le relier en USB ou en MIDI est gratuit, avec ton jeu en temps réel et les exercices pour apprendre tes gammes. Studio ouvre Neotone Connexion, le mode Logique et les duos.<
+de: >Nein. Ihn per USB oder MIDI zu verbinden ist kostenlos, mit deinem Spiel in Echtzeit und den Übungen, um deine Tonleitern zu lernen. Studio schaltet die Neotone-Verbindung, den Logik-Modus und die Duos frei.<
+hu: >Nem. USB-n vagy MIDI-n csatlakoztatni ingyenes, a játékod valós idejű megjelenítésével és a skálatanuló gyakorlatokkal együtt. A Studio a Neotone Connexion funkciót, a Logika módot és a duókat nyitja meg.<
+zh: >不需要。通过 USB 或 MIDI 连接是免费的，包括实时显示你的演奏和学习音阶的练习。Studio 解锁 Neotone 连接、逻辑模式和二重奏。<
+----
+fr: >Sur quel appareil ?<
+de: >Auf welchem Gerät?<
+hu: >Milyen eszközön?<
+zh: >在哪种设备上？<
+----
+fr: >Sur ordinateur ou tablette, dans ton navigateur. Sur un téléphone, l’écran est trop petit pour bien voir ton handpan et ses accords. Sur iPhone et iPad, Apple empêche les navigateurs de recevoir un instrument branché en USB : pour relier un pan numérique, ouvre l’app dans Web MIDI Browser, gratuit sur l’App Store.<
+de: >Am Computer oder Tablet, in deinem Browser. Auf einem Handy ist der Bildschirm zu klein, um deine Handpan und ihre Akkorde gut zu sehen. Auf iPhone und iPad verhindert Apple, dass Browser ein per USB angeschlossenes Instrument empfangen: Um eine digitale Handpan zu verbinden, öffne die App in Web MIDI Browser, kostenlos im App Store.<
+hu: >Számítógépen vagy tableten, a böngésződben. Telefonon túl kicsi a képernyő ahhoz, hogy jól lásd a handpanodat és az akkordjait. iPhone-on és iPaden az Apple nem engedi, hogy a böngészők USB-n csatlakoztatott hangszert fogadjanak: digitális handpan csatlakoztatásához nyisd meg az appot a Web MIDI Browserben, amely ingyenes az App Store-ban.<
+zh: >在电脑或平板上，通过浏览器。在手机上，屏幕太小，无法清楚看到你的手碟和它的和弦。在 iPhone 和 iPad 上，Apple 不允许浏览器接收通过 USB 连接的乐器：要连接数字手碟，请在 Web MIDI Browser 中打开应用（App Store 免费下载）。<
+----
+fr: >J’ai aussi un handpan acoustique.<
+de: >Ich habe auch eine akustische Handpan.<
+hu: >Akusztikus handpanom is van.<
+zh: >我还有一个原声手碟。<
+----
+fr: >L’app les voit ensemble : c’est le duo hybride, dans Studio. Et ton acoustique a tout le gratuit de l’app.<
+de: >Die App sieht beide zusammen: Das ist das Hybrid-Duo, in Studio. Und deine akustische Handpan bekommt alles Kostenlose der App.<
+hu: >Az app együtt látja őket: ez a Hibrid duó, a Studio csomagban. Az akusztikus handpanod pedig megkapja az app összes ingyenes funkcióját.<
+zh: >应用会把它们放在一起看：这就是 Studio 中的混合双琴。你的原声手碟也能使用应用的全部免费功能。<
+----
+fr: >Et si j’arrête ?<
+de: >Und wenn ich aufhöre?<
+hu: >És ha abbahagyom?<
+zh: >如果我想停止呢？<
+----
+fr: >Ta carte est demandée à l’inscription, mais rien n’est prélevé avant la fin du mois offert. Ensuite, tu arrêtes quand tu veux, pour le mois suivant.<
+de: >Deine Karte wird bei der Anmeldung abgefragt, aber vor Ende des Gratismonats wird nichts abgebucht. Danach kündigst du, wann du willst, zum Folgemonat.<
+hu: >A kártyádat a regisztrációkor kérjük, de az ingyenes hónap vége előtt semmit nem vonunk le. Utána bármikor leállíthatod, a következő hónaptól.<
+zh: >注册时需要填写银行卡，但免费月结束前不会扣任何费用。之后你随时可以停止，从下个月起生效。<
+----
+fr: >Je n’ai jamais fait de solfège.<
+de: >Ich hatte nie Musiktheorie.<
+hu: >Soha nem tanultam szolfézst.<
+zh: >我从没学过乐理。<
+----
+fr: >Tu commences par les couleurs et les émotions. La théorie vient quand tu la demandes.<
+de: >Du fängst mit den Farben und den Emotionen an. Die Theorie kommt, wenn du danach fragst.<
+hu: >A színekkel és az érzelmekkel kezdesz. Az elmélet akkor jön, amikor kéred.<
+zh: >你从颜色和情绪开始。乐理在你需要时才出现。<
+
+## ===== Fin + barre d'appel + bouton de la fenêtre
+----
+fr: >Ton Neotone sait tout jouer.<br>Il est temps de le voir.<
+de: >Dein Neotone kann alles spielen.<br>Zeit, es zu sehen.<
+hu: >A Neotone-od mindent le tud játszani.<br>Itt az ideje, hogy lásd is.<
+zh: >你的 Neotone 什么都能演奏。<br>是时候看见它了。<
+----
+fr: >9,99 € par mois, premier mois offert. Relier ton Neotone reste gratuit.<
+de: >9,99 € pro Monat, erster Monat gratis. Deinen Neotone zu verbinden bleibt kostenlos.<
+hu: >Havi 9,99 €, az első hónap ingyenes. A Neotone csatlakoztatása ingyenes marad.<
+zh: >每月 9,99 €，首月免费。连接你的 Neotone 始终免费。<
+----
+fr: >Studio · 9,99 €/mois, 1er mois offert<
+de: >Studio · 9,99 €/Monat, 1. Monat gratis<
+hu: >Studio · 9,99 €/hó, 1. hónap ingyenes<
+zh: >Studio · 9,99 €/月，首月免费<
+----
+fr: 'Continuer : enregistrer ma carte'
+de: 'Weiter: meine Karte hinterlegen'
+hu: 'Tovább: megadom a kártyámat'
+zh: '继续：登记我的银行卡'
+
+## ===== Coquille : menu et pied (zh : table de generer-vente-langues.mjs, liens hors page de vente → anglais)
+----
+fr: aria-label="Menu du site"
+de: aria-label="Website-Menü"
+hu: aria-label="Oldalmenü"
+----
+fr: aria-label="Liens du site"
+de: aria-label="Links der Website"
+hu: aria-label="Az oldal linkjei"
+----
+fr: href="/">Accueil</a>
+de: href="/de/">Start</a>
+hu: href="/hu/">Kezdőlap</a>
+----
+fr: href="/neotone/">Le Neotone</a>
+de: href="/de/neotone/">Der Neotone</a>
+hu: href="/hu/neotone/">A Neotone</a>
+----
+fr: href="/yishama/">
+de: href="/de/yishama/">
+hu: href="/hu/yishama/">
+----
+fr: href="/boutique/">Boutique</a>
+de: href="/de/boutique/">Shop</a>
+hu: href="/hu/boutique/">Bolt</a>
+----
+fr: href="/cours/">Cours</a>
+de: href="/de/cours/">Unterricht</a>
+hu: href="/hu/cours/">Órák</a>
+----
+fr: href="/blog/">
+de: href="/de/blog/">
+hu: href="/hu/blog/">
+----
+fr: href="/showroom/">Showroom</a>
+de: href="/de/showroom/">Showroom</a>
+hu: href="/hu/showroom/">Showroom</a>
+----
+fr: href="/a-propos/">À propos</a>
+de: href="/de/a-propos/">Über mich</a>
+hu: href="/hu/a-propos/">Rólam</a>
+----
+fr: href="/contact/">Contact</a>
+de: href="/de/contact/">Kontakt</a>
+hu: href="/hu/contact/">Kapcsolat</a>
+----
+fr: class="site-nom" href="/"
+de: class="site-nom" href="/de/"
+hu: class="site-nom" href="/hu/"
+----
+fr: href="https://play.handpanstudio.app/">Se connecter</a>
+de: href="https://play.handpanstudio.app/">Anmelden</a>
+hu: href="https://play.handpanstudio.app/">Bejelentkezés</a>
+----
+fr: href="/mentions-legales/">Mentions légales</a>
+de: href="/de/mentions-legales/">Impressum</a>
+hu: href="/hu/mentions-legales/">Jogi nyilatkozat</a>
+----
+fr: href="/conditions-generales/">Conditions générales</a>
+de: href="/de/conditions-generales/">AGB</a>
+hu: href="/hu/conditions-generales/">Általános feltételek</a>
+----
+fr: href="/politique-de-confidentialite/">Confidentialité</a>
+de: href="/de/politique-de-confidentialite/">Datenschutz</a>
+hu: href="/hu/politique-de-confidentialite/">Adatvédelem</a>
+
+## ===== Coquille : fenêtre des formules et d'inscription
+----
+fr: <li>Reconnaître ta gamme au micro</li>
+de: <li>Deine Tonleiter über das Mikrofon erkennen</li>
+hu: <li>A skálád felismerése mikrofonnal</li>
+----
+fr: <li>Tous les accords de ton instrument, en couleurs et en constellations</li>
+de: <li>Alle Akkorde deines Instruments, in Farben und Konstellationen</li>
+hu: <li>A hangszered összes akkordja, színekben és csillagképekben</li>
+----
+fr: <li>Les chansons que ton handpan peut jouer ce soir</li>
+de: <li>Die Songs, die deine Handpan heute Abend spielen kann</li>
+hu: <li>A dalok, amelyeket a handpanod még ma este eljátszhat</li>
+----
+fr: <li>Coller les accords et les paroles d’une chanson : l’app te la montre sur ton handpan</li>
+de: <li>Akkorde und Text eines Songs einfügen: Die App zeigt ihn dir auf deiner Handpan</li>
+hu: <li>Egy dal akkordjainak és szövegének beillesztése: az app megmutatja a handpanodon</li>
+----
+fr: <li>Trouver ta voix : ta tessiture, une note guide, un bourdon</li>
+de: <li>Deine Stimme finden: dein Stimmumfang, ein Referenzton, ein Bordun</li>
+hu: <li>A hangod megtalálása: a hangterjedelmed, egy referenciahang, egy bordun</li>
+----
+fr: <li>T’entraîner : technique, accords, rythme, ton rituel</li>
+de: <li>Üben: Technik, Akkorde, Rhythmus, dein Ritual</li>
+hu: <li>Gyakorlás: technika, akkordok, ritmus, a saját rituáléd</li>
+----
+fr: <li>Tout ce que tu crées est sauvegardé</li>
+de: <li>Alles, was du erschaffst, wird gespeichert</li>
+hu: <li>Minden, amit létrehozol, el van mentve</li>
+----
+fr: <li>Savoir quel handpan choisir ensuite</li>
+de: <li>Wissen, welche Handpan du als Nächstes wählst</li>
+hu: <li>Tudni, melyik handpant válaszd legközelebb</li>
+----
+fr: <li>Brancher ton Neotone en MIDI par USB</li>
+de: <li>Deinen Neotone per USB-MIDI anschließen</li>
+hu: <li>A Neotone-od csatlakoztatása USB-MIDI-n</li>
+----
+fr: Choisis ta formule
+de: Wähle deinen Tarif
+hu: Válaszd ki a csomagodat
+----
+fr: aria-label="Fermer"
+de: aria-label="Schließen"
+hu: aria-label="Bezárás"
+----
+fr: >Annuel <span class="m-pastille">jusqu’à −28 %</span>
+de: >Jährlich <span class="m-pastille">bis zu −28 %</span>
+hu: >Éves <span class="m-pastille">akár −28%</span>
+----
+fr: data-m="m">Mensuel</button>
+de: data-m="m">Monatlich</button>
+hu: data-m="m">Havi</button>
+----
+fr: <h3>Gratuit</h3><div class="prix">0 €</div><div class="sous">pour toujours, sans carte</div>
+de: <h3>Kostenlos</h3><div class="prix">0 €</div><div class="sous">für immer, ohne Karte</div>
+hu: <h3>Ingyenes</h3><div class="prix">0 €</div><div class="sous">örökre, kártya nélkül</div>
+----
+fr: Ce que ton handpan sait faire.
+de: Was deine Handpan kann.
+hu: Amire a handpanod képes.
+----
+fr: Choisir ce palier
+de: Diesen Tarif wählen
+hu: Ezt a csomagot választom
+----
+fr: <h3>Essentiel</h3><div class="prix" data-mens="3,49 €" data-ann="29,99 €">3,49 € <small>/ mois</small></div><div class="sous" data-mens="premier mois offert" data-ann="soit 2,50 € par mois, 11,89 € économisés">premier mois offert</div>
+de: <h3>Essential</h3><div class="prix" data-mens="3,49 €" data-ann="29,99 €">3,49 € <small>/ Monat</small></div><div class="sous" data-mens="erster Monat gratis" data-ann="also 2,50 € pro Monat, 11,89 € gespart">erster Monat gratis</div>
+hu: <h3>Alap</h3><div class="prix" data-mens="3,49 €" data-ann="29,99 €">3,49 € <small>/ hó</small></div><div class="sous" data-mens="az első hónap ingyenes" data-ann="azaz havi 2,50 €, 11,89 € megtakarítás">az első hónap ingyenes</div>
+----
+fr: Ce que tu joues vraiment.
+de: Was du wirklich spielst.
+hu: Amit tényleg játszol.
+----
+fr: <li class="her">Tout le Gratuit</li>
+de: <li class="her">Alles aus Kostenlos</li>
+hu: <li class="her">Minden, ami az Ingyenesben</li>
+----
+fr: <li>Transposer tes morceaux</li>
+de: <li>Deine Stücke transponieren</li>
+hu: <li>A darabjaid transzponálása</li>
+----
+fr: <li>Jouer hors ligne</li>
+de: <li>Offline spielen</li>
+hu: <li>Offline játék</li>
+----
+fr: <li>Faire défiler la partition au tempo</li>
+de: <li>Die Partitur im Tempo mitlaufen lassen</li>
+hu: <li>A kotta görgetése a tempóban</li>
+----
+fr: <li>Boucler un passage pour le travailler</li>
+de: <li>Eine Passage in Schleife üben</li>
+hu: <li>Egy részlet ismétlése gyakorláshoz</li>
+----
+fr: <li>Exporter tes partitions en PDF et en image</li>
+de: <li>Deine Partituren als PDF und als Bild exportieren</li>
+hu: <li>A kottáid exportálása PDF-be és képbe</li>
+----
+fr: <li>Écouter ta gamme dans une autre tonalité</li>
+de: <li>Deine Tonleiter in einer anderen Tonart hören</li>
+hu: <li>A skálád meghallgatása más hangnemben</li>
+----
+fr: <li>Voir et écouter ta gamme ailleurs</li>
+de: <li>Deine Tonleiter transponiert sehen und hören</li>
+hu: <li>A skálád megtekintése és meghallgatása transzponálva</li>
+----
+fr: <li>Écrire tes mélodies</li>
+de: <li>Deine Melodien schreiben</li>
+hu: <li>A dallamaid lejegyzése</li>
+----
+fr: <li>Jouer avec un batteur</li>
+de: <li>Mit einem Schlagzeuger spielen</li>
+hu: <li>Játék dobossal</li>
+----
+fr: <li>T’entraîner avec la pluie de notes</li>
+de: <li>Mit dem Notenregen üben</li>
+hu: <li>Gyakorlás a Hangesővel</li>
+----
+fr: <li>Imprimer ton jeu de cartes d’accords</li>
+de: <li>Dein Akkordkarten-Set drucken</li>
+hu: <li>Az akkordkártya-paklid kinyomtatása</li>
+----
+fr: <li>Jouer aux cartes d’accords</li>
+de: <li>Akkordkarten spielen</li>
+hu: <li>Akkordkártya-játék</li>
+----
+fr: Ou au mois : 3,49 €, premier mois offert
+de: Oder monatlich: 3,49 €, erster Monat gratis
+hu: Vagy havonta: 3,49 €, az első hónap ingyenes
+----
+fr: Ou à l’année : 29,99 € (−28 %), en une fois, sans mois d’essai
+de: Oder jährlich: 29,99 € (−28 %), in einer Zahlung, ohne Probemonat
+hu: Vagy évente: 29,99 € (−28%), egy összegben, próbahónap nélkül
+----
+fr: <div class="prix" data-mens="9,99 €" data-ann="89 €">9,99 € <small>/ mois</small></div><div class="sous" data-mens="premier mois offert" data-ann="soit 7,42 € par mois, 30,88 € économisés">premier mois offert</div>
+de: <div class="prix" data-mens="9,99 €" data-ann="89 €">9,99 € <small>/ Monat</small></div><div class="sous" data-mens="erster Monat gratis" data-ann="also 7,42 € pro Monat, 30,88 € gespart">erster Monat gratis</div>
+hu: <div class="prix" data-mens="9,99 €" data-ann="89 €">9,99 € <small>/ hó</small></div><div class="sous" data-mens="az első hónap ingyenes" data-ann="azaz havi 7,42 €, 30,88 € megtakarítás">az első hónap ingyenes</div>
+----
+fr: Un studio autour de tes instruments.
+de: Ein Studio rund um deine Instrumente.
+hu: Stúdió a hangszereid köré.
+----
+fr: <li class="her">Tout Essentiel</li>
+de: <li class="her">Alles aus Essential</li>
+hu: <li class="her">Minden, ami az Alapban</li>
+----
+fr: <li>Travailler ta justesse avec les exercices de chant</li>
+de: <li>Deine Intonation mit den Gesangsübungen trainieren</li>
+hu: <li>A hangtisztaságod fejlesztése énekgyakorlatokkal</li>
+----
+fr: <li>T’entendre dans le casque</li>
+de: <li>Dich im Kopfhörer hören</li>
+hu: <li>Hallani magad a fejhallgatóban</li>
+----
+fr: <li>Jouer avec deux handpans</li>
+de: <li>Mit zwei Handpans spielen</li>
+hu: <li>Játék két handpannal</li>
+----
+fr: <li>Jouer sur plusieurs handpans autour de toi</li>
+de: <li>Auf mehreren Handpans um dich herum spielen</li>
+hu: <li>Játék több handpanon körülötted</li>
+----
+fr: <li>Jouer la Logique sur ton handpan électronique</li>
+de: <li>Die Logik auf deiner elektronischen Handpan spielen</li>
+hu: <li>A Logika játszása az elektronikus handpanodon</li>
+----
+fr: <li>Neotone Connexion : la synchro des gammes, la gestion des enregistrements et Neotone Drums</li>
+de: <li>Neotone-Verbindung: Synchronisierung der Tonleitern, Verwaltung der Aufnahmen und Neotone Drums</li>
+hu: <li>Neotone Connexion: skálaszinkron, a felvételek kezelése és Neotone Drums</li>
+zh: <li>Neotone 连接：音阶同步、录音管理及 Neotone Drums</li>
+----
+fr: <li>Monter sur scène avec tes sets</li>
+de: <li>Mit deinen Sets auf die Bühne gehen</li>
+hu: <li>Színpadra lépni a szettjeiddel</li>
+----
+fr: <li>Révéler les accords de ton duo</li>
+de: <li>Die Akkorde deines Duos enthüllen</li>
+hu: <li>A duód akkordjainak feltárása</li>
+----
+fr: <li>Exporter en MIDI et en MusicXML</li>
+de: <li>Als MIDI und MusicXML exportieren</li>
+hu: <li>Exportálás MIDI-be és MusicXML-be</li>
+----
+fr: <li>Garder tes compositions privées</li>
+de: <li>Deine Kompositionen privat halten</li>
+hu: <li>A szerzeményeid priváttá tétele</li>
+----
+fr: <li>Utiliser l’app sur plusieurs appareils en même temps</li>
+de: <li>Die App auf mehreren Geräten gleichzeitig nutzen</li>
+hu: <li>Az app használata több eszközön egyszerre</li>
+----
+fr: Ou au mois : 9,99 €, premier mois offert
+de: Oder monatlich: 9,99 €, erster Monat gratis
+hu: Vagy havonta: 9,99 €, az első hónap ingyenes
+----
+fr: Ou à l’année : 89 € (−26 %), en une fois, sans mois d’essai
+de: Oder jährlich: 89 € (−26 %), in einer Zahlung, ohne Probemonat
+hu: Vagy évente: 89 € (−26%), egy összegben, próbahónap nélkül
+----
+fr: <h3>Transmettre</h3><div class="prix">À venir</div><div class="sous">pour les professeurs</div>
+de: <h3>Unterrichten</h3><div class="prix">Demnächst</div><div class="sous">für Lehrkräfte</div>
+hu: <h3>Tanítás</h3><div class="prix">Hamarosan</div><div class="sous">tanároknak</div>
+----
+fr: Tes élèves, tes cours, leurs devoirs.
+de: Deine Schüler, deine Kurse, ihre Hausaufgaben.
+hu: A tanítványaid, az óráid, a házi feladataik.
+----
+fr: <li>Suivre tes élèves</li>
+de: <li>Deine Schüler begleiten</li>
+hu: <li>A tanítványaid követése</li>
+----
+fr: <li>Donner des cours individuels et collectifs</li>
+de: <li>Einzel- und Gruppenunterricht geben</li>
+hu: <li>Egyéni és csoportos órák tartása</li>
+----
+fr: <li>Tenir l’agenda de tes cours</li>
+de: <li>Den Kalender deiner Kurse führen</li>
+hu: <li>Az óráid naptárának vezetése</li>
+----
+fr: <li>Enregistrer tes cours</li>
+de: <li>Deine Kurse aufnehmen</li>
+hu: <li>Az óráid rögzítése</li>
+----
+fr: <li>Donner des devoirs à tes élèves</li>
+de: <li>Deinen Schülern Hausaufgaben geben</li>
+hu: <li>Házi feladat adása a tanítványaidnak</li>
+----
+fr: <li>Créer et partager tes cours</li>
+de: <li>Deine Kurse erstellen und teilen</li>
+hu: <li>Az óráid létrehozása és megosztása</li>
+----
+fr: <li>Publier ta fiche de professeur</li>
+de: <li>Dein Lehrerprofil veröffentlichen</li>
+hu: <li>A tanári adatlapod közzététele</li>
+----
+fr: Être prévenu·e
+de: Benachrichtige mich
+hu: Értesítést kérek
+----
+fr: Premier mois offert sur les formules mensuelles. Gratuit : aucune carte. Les abonnements, mensuels comme annuels, se renouvellent par tacite reconduction. Tu changes de formule quand tu veux, dans l’app.
+de: Erster Monat gratis bei den Monatstarifen. Kostenlos: keine Karte. Die Abonnements, monatlich wie jährlich, verlängern sich automatisch. Du wechselst den Tarif, wann du willst, in der App.
+hu: A havi csomagoknál az első hónap ingyenes. Ingyenes csomag: nincs kártya. Az előfizetések, a haviak és az évesek egyaránt, automatikusan megújulnak. Bármikor csomagot válthatsz az appban.
+----
+fr: ← Changer de formule
+de: ← Tarif ändern
+hu: ← Csomag módosítása
+----
+fr: <label>Prénom<input
+de: <label>Vorname<input
+hu: <label>Keresztnév<input
+----
+fr: <label class="m-nom">Nom<input
+de: <label class="m-nom">Nachname<input
+hu: <label class="m-nom">Vezetéknév<input
+----
+fr: <label>E-mail<input
+de: <label>E-Mail<input
+hu: <label>E-mail<input
+----
+fr: <label class="m-mdp">Mot de passe<input
+de: <label class="m-mdp">Passwort<input
+hu: <label class="m-mdp">Jelszó<input
+----
+fr: J’accepte les <a href="/conditions-generales/" target="_blank" rel="noopener">Conditions Générales d’Utilisation</a> et la <a href="/politique-de-confidentialite/" target="_blank" rel="noopener">politique de confidentialité</a>.
+de: Ich akzeptiere die <a href="/de/conditions-generales/" target="_blank" rel="noopener">Allgemeinen Nutzungsbedingungen</a> und die <a href="/de/politique-de-confidentialite/" target="_blank" rel="noopener">Datenschutzerklärung</a>.
+hu: Elfogadom az <a href="/hu/conditions-generales/" target="_blank" rel="noopener">Általános Felhasználási Feltételeket</a> és az <a href="/hu/politique-de-confidentialite/" target="_blank" rel="noopener">adatvédelmi szabályzatot</a>.
+----
+fr: <strong>Bienvenue !</strong>
+de: <strong>Willkommen!</strong>
+hu: <strong>Üdvözlünk!</strong>
+----
+fr: Déjà un compte ? <a href="https://play.handpanstudio.app/">Se connecter</a>
+de: Schon ein Konto? <a href="https://play.handpanstudio.app/">Anmelden</a>
+hu: Már van fiókod? <a href="https://play.handpanstudio.app/">Bejelentkezés</a>
+zh: 已有账户？<a href="https://play.handpanstudio.app/">登录</a>
+----
+fr: ['I','Équilibre','#EF4444'],['II','Élan','#F97316'],['III','Aventure','#EAB308'],['IV','Détente','#22C55E'],['V','Tension','#38BDF8'],['VI','Nostalgie','#5050FF'],['VII','Mystère','#EB00FF']
+de: ['I','Gleichgewicht','#EF4444'],['II','Schwung','#F97316'],['III','Abenteuer','#EAB308'],['IV','Entspannung','#22C55E'],['V','Spannung','#38BDF8'],['VI','Nostalgie','#5050FF'],['VII','Geheimnis','#EB00FF']
+hu: ['I','Egyensúly','#EF4444'],['II','Lendület','#F97316'],['III','Kaland','#EAB308'],['IV','Ellazulás','#22C55E'],['V','Feszültség','#38BDF8'],['VI','Nosztalgia','#5050FF'],['VII','Rejtély','#EB00FF']
+zh: ['I','平衡','#EF4444'],['II','冲劲','#F97316'],['III','冒险','#EAB308'],['IV','放松','#22C55E'],['V','紧张','#38BDF8'],['VI','怀旧','#5050FF'],['VII','神秘','#EB00FF']
+----
+fr: ['Ré','#EA580C'],['Ré#','#F97316']
+de: ['D','#EA580C'],['D#','#F97316']
+hu: ['D','#EA580C'],['D#','#F97316']
+zh: ['D','#EA580C'],['D#','#F97316']
+----
+fr: ['Si','#EB00FF']
+de: ['H','#EB00FF']
+hu: ['H','#EB00FF']
+zh: ['B','#EB00FF']
+----
+fr: <small>/ ${a?'an':'mois'}</small>
+de: <small>/ ${a?'Jahr':'Monat'}</small>
+hu: <small>/ ${a?'év':'hó'}</small>
+----
+fr: NOM={g:'Gratuit',e:'Essentiel',s:'Studio',t:'Transmettre'},PRIX={e:['3,49 € par mois','29,99 € par an'],s:['9,99 € par mois','89 € par an']}
+de: NOM={g:'Kostenlos',e:'Essential',s:'Studio',t:'Unterrichten'},PRIX={e:['3,49 € pro Monat','29,99 € pro Jahr'],s:['9,99 € pro Monat','89 € pro Jahr']}
+hu: NOM={g:'Ingyenes',e:'Alap',s:'Studio',t:'Tanítás'},PRIX={e:['havi 3,49 €','évi 29,99 €'],s:['havi 9,99 €','évi 89 €']}
+----
+fr: recap.innerHTML='Transmettre<small>La formule des professeurs arrive bientôt. On te prévient à l’ouverture.</small>'
+de: recap.innerHTML='Unterrichten<small>Der Tarif für Lehrkräfte kommt bald. Wir sagen dir Bescheid, sobald er startet.</small>'
+hu: recap.innerHTML='Tanítás<small>A tanári csomag hamarosan érkezik. Szólunk, amint elindul.</small>'
+----
+fr: envoi.textContent='Me prévenir'
+de: envoi.textContent='Benachrichtige mich'
+hu: envoi.textContent='Értesítést kérek'
+----
+fr: recap.innerHTML='Gratuit<small>Pour toujours, sans carte bancaire.</small>'
+de: recap.innerHTML='Kostenlos<small>Für immer, ohne Bankkarte.</small>'
+hu: recap.innerHTML='Ingyenes<small>Örökre, bankkártya nélkül.</small>'
+----
+fr: aval.textContent='Ton instrument, tu le déclares ensuite, dans l’app.'
+de: aval.textContent='Dein Instrument gibst du danach in der App an.'
+hu: aval.textContent='A hangszeredet utána, az appban adod meg.'
+----
+fr: envoi.textContent='Créer mon compte'
+de: envoi.textContent='Mein Konto erstellen'
+hu: envoi.textContent='Létrehozom a fiókomat'
+----
+fr: ${an?'':', premier mois offert'}
+de: ${an?'':', erster Monat gratis'}
+hu: ${an?'':', az első hónap ingyenes'}
+----
+fr: an?'Ta carte est demandée à l’étape suivante.':'Ta carte est enregistrée à l’étape suivante. Rien n’est prélevé pendant le mois offert ; tu arrêtes quand tu veux.'
+de: an?'Deine Karte wird im nächsten Schritt abgefragt.':'Deine Karte wird im nächsten Schritt hinterlegt. Während des Gratismonats wird nichts abgebucht; du kannst jederzeit kündigen.'
+hu: an?'A kártyádat a következő lépésben kérjük.':'A kártyádat a következő lépésben adod meg. Az ingyenes hónap alatt semmit nem vonunk le; bármikor leállíthatod.'
+----
+fr: const lien='<a href="'+APP+'">Se connecter</a>'
+de: const lien='<a href="'+APP+'">Anmelden</a>'
+hu: const lien='<a href="'+APP+'">Bejelentkezés</a>'
+----
+fr: 'Un compte existe déjà avec cet email. '
+de: 'Mit dieser E-Mail-Adresse gibt es bereits ein Konto. '
+hu: 'Ezzel az e-mail-címmel már létezik fiók. '
+----
+fr: 'Mot de passe trop court (6 caractères minimum).'
+de: 'Passwort zu kurz (mindestens 6 Zeichen).'
+hu: 'Túl rövid jelszó (legalább 6 karakter).'
+----
+fr: 'Cette adresse e-mail n’est pas valide.'
+de: 'Diese E-Mail-Adresse ist nicht gültig.'
+hu: 'Ez az e-mail-cím nem érvényes.'
+----
+fr: 'Trop de tentatives. Réessaie dans un instant.'
+de: 'Zu viele Versuche. Versuch es gleich noch einmal.'
+hu: 'Túl sok próbálkozás. Próbáld újra egy kicsit később.'
+----
+fr: 'Ce nom est réservé. Choisis-en un autre.'
+de: 'Dieser Name ist reserviert. Wähle einen anderen.'
+hu: 'Ez a név foglalt. Válassz másikat.'
+----
+fr: 'Une erreur est survenue. Réessaie.'
+de: 'Ein Fehler ist aufgetreten. Versuch es noch einmal.'
+hu: 'Hiba történt. Próbáld újra.'
+----
+fr: c==='t'?'Indique ton prénom.':'Indique ton prénom et ton nom.'
+de: c==='t'?'Gib deinen Vornamen an.':'Gib deinen Vor- und Nachnamen an.'
+hu: c==='t'?'Add meg a keresztneved.':'Add meg a vezeték- és keresztneved.'
+----
+fr: 'Coche la case pour accepter les conditions et la politique de confidentialité.'
+de: 'Setz das Häkchen, um die Bedingungen und die Datenschutzerklärung zu akzeptieren.'
+hu: 'Jelöld be a négyzetet a feltételek és az adatvédelmi szabályzat elfogadásához.'
+----
+fr: envoi.textContent='Un instant…'
+de: envoi.textContent='Einen Moment…'
+hu: envoi.textContent='Egy pillanat…'
+----
+fr: 'On te prévient à l’ouverture.'
+de: 'Wir sagen dir Bescheid, sobald es losgeht.'
+hu: 'Szólunk, amint elindul.'
