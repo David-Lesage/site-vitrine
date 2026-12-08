@@ -1,0 +1,64 @@
+<!doctype html>
+<!-- Moitié « ton instrument » des vidéos : ILLUSTRATION honnête (photo du Neotone vue du dessus +
+     impulsion lumineuse sur la zone frappée, aux instants exacts des frappes MIDI envoyées à l'app).
+     Rendu image par image par scene1-instrument.mjs : window.dessiner(tSecondes). -->
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#070b1a;overflow:hidden;font-family:Poppins,"Helvetica Neue",Arial,sans-serif}
+canvas{display:block}
+#lab{position:absolute;left:0;right:0;top:22px;text-align:center;color:#f4d27a;font-size:30px;font-weight:600;letter-spacing:.02em}
+#sous{position:absolute;left:0;right:0;top:60px;text-align:center;color:#8fa0c8;font-size:17px}
+</style></head><body>
+<canvas id="c"></canvas><div id="lab"></div><div id="sous"></div>
+<script>
+const P = new URLSearchParams(location.search);
+const W = +P.get('w') || 800, H = +P.get('h') || 600;
+const c = document.getElementById('c'); const dpr = devicePixelRatio || 1;
+c.width = W * dpr; c.height = H * dpr; c.style.width = W + 'px'; c.style.height = H + 'px';
+const g = c.getContext('2d'); g.scale(dpr, dpr);
+const img = new Image(); img.src = P.get('img') || 'neotone-1-cutout.webp';
+// géométrie de la photo (px de l'image 670x653) : centre, rayon de l'anneau des 9 champs, rotation
+const IMG = { cx: 335, cy: 326 };
+// centres des 10 champs mesurés sur la photo (taches sombres) : x, y, rayon
+const PADS = [[259,77,54],[419,79,54],[130,172,59],[545,180,59],[90,330,66],[579,337,66],[167,479,72],[497,485,73],[330,544,75]];
+const DING = [335,281,100];
+const angPad = PADS.map(([x, y]) => Math.atan2(x - 335, -(y - 310)) * 180 / Math.PI);
+let CONF = { frappes: [], couleurs: {}, labels: {} , diam: 500, cy: 0.57};
+window.configurer = (o) => { CONF = Object.assign(CONF, o); document.getElementById('lab').textContent = CONF.labels.titre || ''; document.getElementById('sous').textContent = CONF.labels.sous || ''; };
+window.pret = () => img.complete && img.naturalWidth > 0;
+// index de champ (0 = ding, 1..9 dans l'ordre du dessin de l'app) → angle (deg, 0 = haut, sens horaire)
+function posChamp(i, k, cx, cy) {
+  const P = i === 0 ? DING : PADS[padPour(CONF.angles[i])];
+  return [cx + (P[0] - IMG.cx) * k, cy + (P[1] - IMG.cy) * k, P[2] * k * 0.95];
+}
+window.dessiner = (t) => {
+  g.clearRect(0, 0, W, H);
+  const fond = g.createRadialGradient(W / 2, H * CONF.cy, 50, W / 2, H * CONF.cy, W * 0.7);
+  fond.addColorStop(0, '#141b36'); fond.addColorStop(1, '#070b1a');
+  g.fillStyle = fond; g.fillRect(0, 0, W, H);
+  const k = CONF.diam / 670, cx = W / 2, cy = H * CONF.cy;
+  g.save(); g.translate(cx, cy);
+  g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 40;
+  g.drawImage(img, -IMG.cx * k, -IMG.cy * k, 670 * k, 653 * k);
+  g.restore();
+  for (const f of CONF.frappes) {
+    const d = t - f.t; if (d < -0.02 || d > 0.9) continue;
+    const [x, y, r] = posChamp(f.i, k, cx, cy);
+    const col = f.couleur || '#ffd36b';
+    const e = Math.max(0, d);
+    // éclat sur le champ
+    const a1 = Math.max(0, 1 - e / 0.45);
+    g.save(); g.globalCompositeOperation = 'lighter';
+    const gr = g.createRadialGradient(x, y, 0, x, y, r * 1.15);
+    gr.addColorStop(0, hexa(col, 0.85 * a1)); gr.addColorStop(0.6, hexa(col, 0.45 * a1)); gr.addColorStop(1, hexa(col, 0));
+    g.fillStyle = gr; g.beginPath(); g.arc(x, y, r * 1.15, 0, 7); g.fill();
+    // onde qui s'élargit
+    const a2 = Math.max(0, 1 - e / 0.9);
+    g.strokeStyle = hexa(col, 0.9 * a2); g.lineWidth = 4 * a2 + 1;
+    g.beginPath(); g.arc(x, y, r * (1 + e * 1.6), 0, 7); g.stroke();
+    g.restore();
+  }
+};
+// champ de l'app (angle autour du ding, 0 = haut) → champ de la photo le plus proche, décalé de 20°
+function padPour(a) { let best = 0, d = 1e9; angPad.forEach((b, j) => { let e = Math.abs(((a + 20 - b) % 360 + 540) % 360 - 180); if (e < d) { d = e; best = j; } }); return best; }
+function hexa(h, a) { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`; }
+</script></body></html>
