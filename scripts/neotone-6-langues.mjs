@@ -26,6 +26,12 @@ const fichier = (l) => `public${chemin(l)}index.html`
 const CAPTURES = ['connexion-etat', 'connexion-quickload-glisser', 'connexion-synchro', 'connexion-doublons', 'connexion-enregistrements',
   'sampler-vue-ensemble-drum', 'sampler-grille-pads-mix', 'sampler-module-basse', 'sampler-tous-mes-kits']
 const IMG = 'public/handpan-app/img/neotone-v2/'
+function tailleWebp(f) {
+  const b = readFileSync(f), t = b.toString('ascii', 12, 16)
+  if (t === 'VP8X') return [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)]
+  if (t === 'VP8L') { const v = b.readUInt32LE(21); return [1 + (v & 0x3fff), 1 + ((v >> 14) & 0x3fff)] }
+  return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff]
+}
 
 const DRAPEAU = {
   fr: '<svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg>',
@@ -65,7 +71,13 @@ function coque(html, page) {
     `<a href="${chemin(l)}" hreflang="${l}" lang="${l}" data-lang-pick="${l}"${l === page ? ' aria-current="true"' : ''}>${NOM[l]}</a>`).join(' · ') + '</span>')
   for (const c of CAPTURES) {
     const propre = existsSync(`${IMG}${page}/${c}.webp`)
-    html = html.replace(new RegExp(`/handpan-app/img/neotone-v2/(?:[a-z]{2}/)?${c}\\.webp`, 'g'), `/handpan-app/img/neotone-v2/${propre ? page + '/' : ''}${c}.webp`)
+    const url = `/handpan-app/img/neotone-v2/${propre ? page + '/' : ''}${c}.webp`
+    html = html.replace(new RegExp(`/handpan-app/img/neotone-v2/(?:[a-z]{2}/)?${c}\\.webp`, 'g'), url)
+    // width/height de la balise = dimensions réelles de l'image servie
+    const [w, h] = tailleWebp(`public${url}`)
+    html = html.replace(new RegExp(`(<img src="${url}"[^>]*?)width="\\d+" height="\\d+"`, 'g'), `$1width="${w}" height="${h}"`)
+    // Quick Load : fond du cadre « contain » = fond de l'image servie (image de David #151727, recadrages #1c1f2a)
+    if (c === 'connexion-quickload-glisser') html = html.replace(new RegExp(`(<img src="${url}"[^>]*?style="object-fit:contain;background:)#[0-9a-f]{6}`), `$1${propre ? '#1c1f2a' : '#151727'}`)
   }
   for (const m of ['data-lang-pick="', '<div class="drapeaux"', 'hreflang="zh"']) if (!html.includes(m)) { console.error(`${page} : ${m} absent après retouche`); process.exit(1) }
   if (Math.abs(html.length - n) > 20000) { console.error(`${page} : retouche anormale`); process.exit(1) }
