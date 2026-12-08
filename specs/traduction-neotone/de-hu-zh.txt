@@ -1301,3 +1301,120 @@ hu: envoi.textContent='Egy pillanat…'
 fr: 'On te prévient à l’ouverture.'
 de: 'Wir sagen dir Bescheid, sobald es losgeht.'
 hu: 'Szólunk, amint elindul.'
+
+## ===== Section « temps réel » USB/MIDI (08/12/2026), images fixes en attendant les vidéos
+----
+fr: <p class="sur rv">Branché en USB</p>
+de: <p class="sur rv">Per USB angeschlossen</p>
+hu: <p class="sur rv">USB-n csatlakoztatva</p>
+zh: <p class="sur rv">USB 连接</p>
+----
+fr: >Ton Neotone et l’app jouent ensemble, en temps réel.<
+de: >Dein Neotone und die App spielen zusammen, in Echtzeit.<
+hu: >A Neotone-od és az app együtt játszik, valós időben.<
+zh: >你的 Neotone 和应用一起演奏，实时同步。<
+----
+fr: >Branche ton Neotone en USB : chaque frappe arrive dans l’app à l’instant où tu joues. Pas de micro, pas d’erreur, pas de délai.<
+de: >Schließ deinen Neotone per USB an: Jeder Anschlag kommt in dem Moment in der App an, in dem du spielst. Kein Mikrofon, keine Fehler, keine Verzögerung.<
+hu: >Csatlakoztasd a Neotone-odat USB-n: minden leütés abban a pillanatban megérkezik az appba, amikor játszol. Nincs mikrofon, nincs tévedés, nincs késés.<
+zh: >用 USB 连接你的 Neotone：你每敲一下，应用都在同一瞬间收到。无需麦克风，没有误判，没有延迟。<
+----
+fr: alt="À gauche, l’illustration d’un Neotone en bois dont une zone est frappée ; à droite, l’app en direct : la même note s’allume et la main 3D la frappe."
+de: alt="Links die Illustration eines Neotone aus Holz, auf dem eine Zone angeschlagen wird; rechts die App live: Derselbe Ton leuchtet auf und die 3D-Hand schlägt ihn an."
+hu: alt="Balra egy fa Neotone illusztrációja, amelyen egy zónát leütnek; jobbra az app élőben: ugyanaz a hang felvillan, és a 3D-s kéz leüti."
+zh: alt="左边是一台木质 Neotone 的示意图，其中一个音区正被敲击；右边是实时运行的应用：同一个音亮起，3D 手正在敲击它。"
+----
+fr: >Tu frappes une note : au même instant, la main 3D de l’app frappe la même.<
+de: >Du schlägst einen Ton an: Im selben Moment schlägt die 3D-Hand der App denselben an.<
+hu: >Leütsz egy hangot: ugyanabban a pillanatban az app 3D-s keze ugyanazt üti le.<
+zh: >你敲一个音：同一瞬间，应用里的 3D 手也敲响同一个音。<
+----
+fr: >La moitié « Ton Neotone » est une illustration. L’autre moitié est l’app, telle qu’elle s’affiche.<
+de: >Die linke Hälfte mit der Beschriftung „Ton Neotone“ ist eine Illustration. Die rechte Hälfte ist die App, wie sie auf dem Bildschirm erscheint (hier auf Französisch).<
+hu: >A bal oldali, „Ton Neotone” feliratú fél illusztráció. A jobb oldali fél az app, ahogy a képernyőn megjelenik (itt franciául).<
+zh: >左半边标有“Ton Neotone”的部分是示意图。右半边是应用在屏幕上的真实样子（此处为法语界面）。<
+----
+fr: alt="M’entraîner avec un Neotone branché : « j’écoute ton Neotone (USB) », les notes à jouer numérotées sur le handpan, et « Il fallait : F#3 » après une fausse note."
+de: alt="Üben mit angeschlossenem Neotone: Die App hört den Neotone per USB, die zu spielenden Töne sind auf der Handpan nummeriert, und nach einem falschen Ton erscheint „Gebraucht wurde: F#3“."
+hu: alt="Gyakorlás csatlakoztatott Neotone-nal: az app USB-n hallgatja a Neotone-t, a lejátszandó hangok számozva vannak a handpanen, és egy rossz hang után megjelenik: „Ez kellett volna: F#3”."
+zh: alt="连接 Neotone 进行练习：应用通过 USB 聆听 Neotone，要演奏的音在手碟上编了号，敲错后显示“应该是：F#3”。"
+----
+fr: alt="Pluie de notes : les notes tombent vers le handpan jusqu’à la ligne « Maintenant », et « Parfait ! » salue une note jouée à temps."
+de: alt="Notenregen: Die Töne fallen bis zur Linie „Jetzt“ auf die Handpan zu, und „Perfekt!“ würdigt einen rechtzeitig gespielten Ton."
+hu: alt="Hangjegyeső: a hangok a handpan felé hullanak egészen a „Most” vonalig, és a „Tökéletes!” egy időben eljátszott hangot jelez."
+zh: alt="音符雨：音符朝手碟落下，直到“现在”线；“完美！”表示一个音准时敲响。"
+----
+fr: <p class="tr-outil">M’entraîner</p>
+de: <p class="tr-outil">Üben</p>
+hu: <p class="tr-outil">Gyakorlás</p>
+zh: <p class="tr-outil">练习</p>
+----
+fr: <p class="tr-outil">Pluie de notes / Handpan Hero</p>
+de: <p class="tr-outil">Notenregen / Handpan Hero</p>
+hu: <p class="tr-outil">Hangjegyeső / Handpan Hero</p>
+zh: <p class="tr-outil">音符雨 / Handpan Hero</p>
+----
+fr: <p class="tr-outil">Neotone Sampler · bêta</p>
+de: <p class="tr-outil">Neotone Sampler · Beta</p>
+hu: <p class="tr-outil">Neotone Sampler · béta</p>
+zh: <p class="tr-outil">Neotone Sampler · 测试版</p>
+----
+fr: <p class="tr-outil">Mes frappes ne s’affichent pas (assistant MIDI)</p>
+de: <p class="tr-outil">My strikes don’t show up (MIDI assistant)</p>
+hu: <p class="tr-outil">Nem jelennek meg a leütéseim (MIDI-varázsló)</p>
+zh: <p class="tr-outil">My strikes don’t show up (MIDI assistant)</p>
+----
+fr: <b>Juste ou faux, l’app le sait</b>
+de: <b>Richtig oder falsch: Die App weiß es</b>
+hu: <b>Jó vagy rossz: az app tudja</b>
+zh: <b>对还是错，应用都知道</b>
+----
+fr: <b>Façon Guitar Hero</b>
+de: <b>Wie bei Guitar Hero</b>
+hu: <b>Guitar Hero-stílusban</b>
+zh: <b>像 Guitar Hero 一样</b>
+----
+fr: <b>Ton Neotone devient une batterie</b>
+de: <b>Dein Neotone wird zum Schlagzeug</b>
+hu: <b>A Neotone-od dobfelszereléssé válik</b>
+zh: <b>你的 Neotone 变成一套鼓</b>
+----
+fr: <b>Branché, c’est parti</b>
+de: <b>Anschließen und los</b>
+hu: <b>Bedugod, és indulhat</b>
+zh: <b>插上就能玩</b>
+----
+fr: <p>Une frappe juste valide la note et passe à la suivante. Une frappe fausse : l’app te dit laquelle il fallait, et elle attend.</p>
+de: <p>Ein richtiger Anschlag bestätigt den Ton und geht zum nächsten. Bei einem falschen Anschlag sagt dir die App, welcher Ton gebraucht wurde, und wartet.</p>
+hu: <p>A jó leütés elfogadja a hangot, és továbblép a következőre. Rossz leütésnél az app megmondja, melyik hang kellett volna, és vár.</p>
+zh: <p>敲对了，这个音通过，进入下一个音。敲错了：应用会告诉你应该是哪个音，并等你。</p>
+----
+fr: <p>Les notes tombent, tu les joues au bon moment. Chaque frappe est jugée : juste, trop tôt, trop tard ou mauvaise note.</p>
+de: <p>Die Töne fallen, du spielst sie im richtigen Moment. Jeder Anschlag wird bewertet: richtig, zu früh, zu spät oder falscher Ton.</p>
+hu: <p>A hangok hullanak, te a megfelelő pillanatban játszod le őket. Minden leütést értékel az app: jó, túl korai, túl késői vagy rossz hang.</p>
+zh: <p>音符落下，你在正确的时刻敲响它们。每一下都会被评判：正确、太早、太晚或敲错音。</p>
+----
+fr: <p>Chaque zone que tu frappes joue le son que tu y as posé : batterie, percussions, basse.</p>
+de: <p>Jede Zone, die du anschlägst, spielt den Klang, den du ihr zugewiesen hast: Schlagzeug, Percussion, Bass.</p>
+hu: <p>Minden zóna, amelyet leütsz, azt a hangot szólaltatja meg, amelyet ráhelyeztél: dob, ütőhangszerek, basszus.</p>
+zh: <p>你敲的每个音区，都会播放你放在上面的声音：鼓、打击乐、贝斯。</p>
+----
+fr: <p>L’app bascule toute seule sur ton Neotone. Et si rien ne s’affiche, l’assistant vérifie tout en 5 étapes.</p>
+de: <p>Die App schaltet von selbst auf deinen Neotone um. Und wenn nichts erscheint, prüft der Assistent alles in 5 Schritten.</p>
+hu: <p>Az app magától átvált a Neotone-odra. Ha pedig semmi nem jelenik meg, a varázsló 5 lépésben mindent ellenőriz.</p>
+zh: <p>应用会自动切换到你的 Neotone。如果什么都没显示，助手会分 5 步全面检查。</p>
+----
+fr: >Voir le Sampler</a>
+de: >Zum Sampler</a>
+hu: >Irány a Sampler</a>
+zh: >查看 Sampler</a>
+----
+fr: >Avec Chrome, Edge ou Firefox, sur ordinateur, tablette ou téléphone Android. Pas encore sur iPhone ni iPad.<
+de: >Mit Chrome, Edge oder Firefox, auf Computer, Tablet oder Android-Smartphone. Noch nicht auf iPhone oder iPad.<
+hu: >Chrome, Edge vagy Firefox böngészővel, számítógépen, tableten vagy androidos telefonon. iPhone-on és iPaden még nem.<
+zh: >使用 Chrome、Edge 或 Firefox，支持电脑、平板和 Android 手机。暂不支持 iPhone 和 iPad。<
+----
+fr: data-img="Image agrandie" data-agrandir-img="Agrandir l’image" data-fermer-img="Fermer l’image"
+de: data-img="Vergrößertes Bild" data-agrandir-img="Bild vergrößern" data-fermer-img="Bild schließen"
+hu: data-img="Felnagyított kép" data-agrandir-img="Kép nagyítása" data-fermer-img="Kép bezárása"
+zh: data-img="放大的图片" data-agrandir-img="放大图片" data-fermer-img="关闭图片"

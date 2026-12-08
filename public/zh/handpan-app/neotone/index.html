@@ -773,6 +773,32 @@ html,body{overflow-x:clip}
 .visionneuse .v-fermer:hover{background:rgba(244,235,217,.16)}
 @media (prefers-reduced-motion:no-preference){.visionneuse[open]{animation:v-entre .22s ease-out}.visionneuse[open]::backdrop{animation:v-fond .22s ease-out}}
 @keyframes v-entre{from{opacity:0;transform:scale(.97)}}@keyframes v-fond{from{opacity:0}}
+/* section temps réel USB/MIDI (08/12/2026) : images fixes en attendant les vidéos ; agrandissement au clic ou au doigt */
+#neo-temps-reel .tr-scene{max-width:1040px;margin:44px auto 0}
+.tr-mention{display:block;margin-top:4px;font-size:12.5px;color:var(--creme2);opacity:.8}
+.tr-duo{display:grid;grid-template-columns:1.6fr 1fr;gap:18px;margin-top:40px}
+.tr-carte{margin:0;display:flex;flex-direction:column;border:1px solid rgba(200,168,102,.28);border-radius:18px;background:rgba(244,235,217,.03);overflow:hidden}
+.tr-carte .zoom-img{border-radius:0}
+.tr-carte .zoom-img img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:50% 0}
+.tr-carte.portrait .zoom-img img{aspect-ratio:1/1;object-position:50% 62%}
+.tr-texte{padding:22px 22px 24px}
+.tr-carte b{display:block;font:600 21px/1.2 var(--serif);color:var(--creme);margin-bottom:10px}
+.tr-carte p{margin:0;color:var(--creme2);font-size:16px}
+.tr-carte p.tr-outil,.neo-cartes article p.tr-outil{margin:0 0 8px;font:700 12.5px/1.35 var(--sans);letter-spacing:.04em;color:var(--or)}
+.neo-cartes.tr-cartes{margin-top:18px;grid-template-columns:1fr 1fr}
+.tr-cartes .tr-icone{display:block;width:40px;height:40px;color:var(--or);margin-bottom:14px}
+.tr-lien{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:6px;color:var(--or);font-weight:700;text-decoration:none}
+.tr-lien:after{content:"↓"}
+.tr-lien:hover{text-decoration:underline}.tr-lien:focus-visible{outline:2px solid var(--or);outline-offset:2px;border-radius:6px}
+.tr-rassure{margin:30px auto 0;max-width:760px;text-align:center;color:var(--creme2);font-size:15px}
+.zoom-img{position:relative;display:block;width:100%;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:inherit;cursor:zoom-in;border-radius:16px}
+.zoom-img:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.zoom-img .agrandir{position:absolute;right:10px;bottom:10px;z-index:2;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:12px;border:1px solid rgba(244,235,217,.35);background:rgba(10,12,24,.62);color:var(--creme);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);transition:background .2s,transform .2s;pointer-events:none}
+.zoom-img .agrandir svg{width:20px;height:20px;display:block}
+.zoom-img:hover .agrandir,.zoom-img:focus-visible .agrandir{background:rgba(10,12,24,.88);transform:scale(1.06)}
+.visionneuse [hidden]{display:none!important}
+.visionneuse .v-img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:14px;box-shadow:0 30px 100px rgba(0,0,0,.6)}
+@media (max-width:860px){.tr-duo,.neo-cartes.tr-cartes{grid-template-columns:1fr}.tr-carte.portrait .zoom-img img{aspect-ratio:4/5;object-position:50% 40%}#neo-temps-reel .tr-scene{margin-top:32px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh","mainEntity":[{"@type":"Question","name":"支持哪些 Neotone？","acceptedAnswer":{"@type":"Answer","text":"Neotone¹ 和 Neotone Mutant，以及任何 MIDI 乐器。"}},{"@type":"Question","name":"连接我的 Neotone 需要 Studio 吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。通过 USB 或 MIDI 连接是免费的，包括实时显示你的演奏和学习音阶的练习。Studio 解锁 Neotone 连接、逻辑模式和二重奏。"}},{"@type":"Question","name":"在哪种设备上？","acceptedAnswer":{"@type":"Answer","text":"在电脑或平板上，通过浏览器。在手机上，屏幕太小，无法清楚看到你的手碟和它的和弦。在 iPhone 和 iPad 上，Apple 不允许浏览器接收通过 USB 连接的乐器：要连接数字手碟，请在 Web MIDI Browser 中打开应用（App Store 免费下载）。"}},{"@type":"Question","name":"我还有一个原声手碟。","acceptedAnswer":{"@type":"Answer","text":"应用会把它们放在一起看：这就是 Studio 中的混合双琴。你的原声手碟也能使用应用的全部免费功能。"}},{"@type":"Question","name":"如果我想停止呢？","acceptedAnswer":{"@type":"Answer","text":"注册时需要填写银行卡，但免费月结束前不会扣任何费用。之后你随时可以停止，从下个月起生效。"}},{"@type":"Question","name":"我从没学过乐理。","acceptedAnswer":{"@type":"Answer","text":"你从颜色和情绪开始。乐理在你需要时才出现。"}}]}</script>
 <script src="/rv.js" defer></script>
@@ -797,6 +823,24 @@ html,body{overflow-x:clip}
       </div>
       <img class="neo-hero-img rv d3" src="/handpan-app/img/neotone-v2/heros-neotone-portable.webp" alt="一只手在木质 Neotone 上演奏；前方的电脑上，Handpan Constellation Studio 显示乐器和正在演奏的音。" width="1193" height="1280">
     </div>
+  </div>
+</section>
+
+<section id="neo-temps-reel" class="neo">
+  <div class="w">
+    <p class="sur rv">USB 连接</p>
+    <h2 class="rv">你的 Neotone 和应用一起演奏，实时同步。</h2>
+    <p class="lead rv">用 USB 连接你的 Neotone：你每敲一下，应用都在同一瞬间收到。无需麦克风，没有误判，没有延迟。</p>
+    <figure class="neo-capture tr-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/tu-frappes-la-main-3d-frappe.webp" alt="左边是一台木质 Neotone 的示意图，其中一个音区正被敲击；右边是实时运行的应用：同一个音亮起，3D 手正在敲击它。" loading="lazy" width="1600" height="660"></button><figcaption>你敲一个音：同一瞬间，应用里的 3D 手也敲响同一个音。<small class="tr-mention">左半边标有“Ton Neotone”的部分是示意图。右半边是应用在屏幕上的真实样子（此处为法语界面）。</small></figcaption></figure>
+    <div class="tr-duo">
+      <article class="tr-carte rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/m-entrainer-juste-ou-faux.webp" alt="连接 Neotone 进行练习：应用通过 USB 聆听 Neotone，要演奏的音在手碟上编了号，敲错后显示“应该是：F#3”。" loading="lazy" width="1600" height="1000"></button><div class="tr-texte"><p class="tr-outil">练习</p><b>对还是错，应用都知道</b><p>敲对了，这个音通过，进入下一个音。敲错了：应用会告诉你应该是哪个音，并等你。</p></div></article>
+      <article class="tr-carte portrait rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/pluie-de-notes-handpan-hero.webp" alt="音符雨：音符朝手碟落下，直到“现在”线；“完美！”表示一个音准时敲响。" loading="lazy" width="1080" height="1520"></button><div class="tr-texte"><p class="tr-outil">音符雨 / Handpan Hero</p><b>像 Guitar Hero 一样</b><p>音符落下，你在正确的时刻敲响它们。每一下都会被评判：正确、太早、太晚或敲错音。</p></div></article>
+    </div>
+    <div class="neo-cartes tr-cartes">
+      <article class="rv" data-a="g"><svg class="tr-icone" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="20" cy="18" rx="13" ry="4.5"/><path d="M7 18v11c0 2.5 5.8 4.5 13 4.5s13-2 13-4.5V18M13 22.5v10M27 22.5v10M20 23v10.5"/><path d="M12 4l6.5 11M29 5l-7 10"/></g></svg><p class="tr-outil">Neotone Sampler · 测试版</p><b>你的 Neotone 变成一套鼓</b><p>你敲的每个音区，都会播放你放在上面的声音：鼓、打击乐、贝斯。</p><a class="tr-lien" href="#neo-sampler">查看 Sampler</a></article>
+      <article class="rv" data-a="d"><svg class="tr-icone" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h12v9H14zM12 13h16v9a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6zM20 28v8"/><path d="M17.5 8h1.5M21 8h1.5"/></g></svg><p class="tr-outil">My strikes don’t show up (MIDI assistant)</p><b>插上就能玩</b><p>应用会自动切换到你的 Neotone。如果什么都没显示，助手会分 5 步全面检查。</p></article>
+    </div>
+    <p class="tr-rassure rv">使用 Chrome、Edge 或 Firefox，支持电脑、平板和 Android 手机。暂不支持 iPhone 和 iPad。</p>
   </div>
 </section>
 
@@ -1027,7 +1071,7 @@ html,body{overflow-x:clip}
 
 <div class="barre-appel" aria-hidden="true"><span>Studio · 9,99 €/月，首月免费</span><a class="btn" href="#inscription" data-modale="inscr" data-palier="s" tabindex="-1">看见我的整个 Neotone</a></div>
 
-<dialog id="visionneuse" class="visionneuse" aria-label="放大的视频" data-agrandir="放大视频"><button class="v-fermer" type="button" aria-label="关闭视频"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button><video muted loop playsinline controls preload="none"></video></dialog>
+<dialog id="visionneuse" class="visionneuse" aria-label="放大的视频" data-agrandir="放大视频" data-img="放大的图片" data-agrandir-img="放大图片" data-fermer-img="关闭图片"><button class="v-fermer" type="button" aria-label="关闭视频"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button><video muted loop playsinline controls preload="none"></video><img class="v-img" alt="" hidden></dialog>
 
 <div id="modale" class="modale" hidden role="dialog" aria-modal="true" aria-labelledby="modale-titre">
   <div class="modale-fond" data-ferme></div>
@@ -1095,22 +1139,28 @@ function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.set
 (()=>{const o=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.3});
  if(!reduit)document.querySelectorAll('video[data-auto]').forEach(v=>o.observe(v))})();
 
-/* visionneuse : clic, tap ou bouton ⤢ sur une vidéo data-auto → la vidéo en grand, en boucle ; Échap, ✕ ou clic sur le fond → fermeture */
-(()=>{const d=document.getElementById('visionneuse');if(!d||!d.showModal)return;const g=d.querySelector('video'),x=d.querySelector('.v-fermer');let src=null;
+/* visionneuse : clic, tap ou bouton ⤢ sur une vidéo data-auto, ou clic/tap sur une image .zoom-img → en grand ; Échap, ✕ ou clic sur le fond → fermeture */
+(()=>{const d=document.getElementById('visionneuse');if(!d||!d.showModal)return;const g=d.querySelector('video'),im=d.querySelector('.v-img'),x=d.querySelector('.v-fermer');let src=null;
+ const lib={v:d.getAttribute('aria-label'),f:x.getAttribute('aria-label')};
  const ICONE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
- const ouvre=v=>{src=v;const t=v.currentTime||0,r=v.videoWidth&&v.videoHeight?v.videoWidth/v.videoHeight:16/9;
+ const mode=i=>{g.hidden=i;if(im)im.hidden=!i;d.setAttribute('aria-label',i?d.dataset.img:lib.v);x.setAttribute('aria-label',i?d.dataset.fermerImg:lib.f)};
+ const ouvre=v=>{mode(false);src=v;const t=v.currentTime||0,r=v.videoWidth&&v.videoHeight?v.videoWidth/v.videoHeight:16/9;
   d.style.setProperty('--rv',r);d.style.setProperty('--ar',String(r));
   g.poster=v.poster;g.setAttribute('aria-label',v.getAttribute('aria-label')||'');g.preload='auto';g.src=v.currentSrc||v.src;
   g.addEventListener('loadedmetadata',()=>{try{g.currentTime=t}catch(e){}},{once:true});
   v.pause();d.showModal();x.focus();if(!reduit)g.play().catch(()=>{})};
- d.addEventListener('close',()=>{g.pause();g.removeAttribute('src');g.load();const v=src;src=null;if(!v)return;
+ const ouvreImg=b=>{const i=b.querySelector('img');if(!im||!i)return;mode(true);src=b;im.alt=i.alt;im.src=i.currentSrc||i.src;d.showModal();x.focus()};
+ d.addEventListener('close',()=>{const v=src;src=null;if(im&&!im.hidden){im.removeAttribute('src');if(v)v.focus({preventScroll:true});return}
+  g.pause();g.removeAttribute('src');g.load();if(!v)return;
   const r=v.getBoundingClientRect();if(!reduit&&r.bottom>0&&r.top<innerHeight)v.play().catch(()=>{});
   const b=v.parentElement.querySelector('.agrandir');if(b)b.focus({preventScroll:true})});
  d.addEventListener('click',e=>{if(e.target===d)d.close()});
  x.addEventListener('click',()=>d.close());
  document.querySelectorAll('video[data-auto]').forEach(v=>{const m=v.parentElement;m.classList.add('zoomable');
   const b=document.createElement('button');b.type='button';b.className='agrandir';b.setAttribute('aria-label',d.dataset.agrandir);b.innerHTML=ICONE;
-  m.appendChild(b);b.addEventListener('click',()=>ouvre(v));v.addEventListener('click',()=>ouvre(v))})})();
+  m.appendChild(b);b.addEventListener('click',()=>ouvre(v));v.addEventListener('click',()=>ouvre(v))});
+ document.querySelectorAll('.zoom-img').forEach(b=>{const i=b.querySelector('img');if(i)b.setAttribute('aria-label',d.dataset.agrandirImg+'. '+i.alt);
+  const s=document.createElement('span');s.className='agrandir';s.setAttribute('aria-hidden','true');s.innerHTML=ICONE;b.appendChild(s);b.addEventListener('click',()=>ouvreImg(b))})})();
 
 /* fenêtre des formules : mensuel ou annuel */
 document.querySelectorAll('.periode button').forEach(b=>b.onclick=()=>{
