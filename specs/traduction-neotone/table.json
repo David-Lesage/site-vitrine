@@ -562,5 +562,97 @@
  "N141": {
   "section": "fenetre",
   "fr": ">pour toujours, sans carte<"
+ },
+ "N142": {
+  "section": "neo-sampler",
+  "fr": ">Jouer avec des sons<"
+ },
+ "N143": {
+  "section": "neo-sampler",
+  "fr": ">Chaque zone de ton Neotone déclenche le son que tu choisis.<"
+ },
+ "N144": {
+  "section": "neo-sampler",
+  "fr": ">Batterie, percussions, basse, bols ou tes propres sons : tu frappes ton Neotone, l’app joue le son posé sur la zone frappée. Le Sampler est en bêta.<"
+ },
+ "N145": {
+  "section": "neo-sampler",
+  "fr": ">Quatre modules à combiner<"
+ },
+ "N146": {
+  "section": "neo-sampler",
+  "fr": ">Drum & Percussions, Basse, Ambiances & Sound Healing, Custom. Allume-en deux : chaque frappe les joue ensemble, une batterie doublée d’une basse par exemple.<"
+ },
+ "N147": {
+  "section": "neo-sampler",
+  "fr": ">Une basse qui suit ton jeu<"
+ },
+ "N148": {
+  "section": "neo-sampler",
+  "fr": ">Tu choisis les notes que la basse double, leur octave et leur intervalle. Les zones du corps jouent des coups étouffés : slap, pop, ghost note.<"
+ },
+ "N149": {
+  "section": "neo-sampler",
+  "fr": ">Des kits prêts à jouer<"
+ },
+ "N150": {
+  "section": "neo-sampler",
+  "fr": ">Percussions du monde, Batterie Pop, Batterie électro, African Kit, Méditation, Sonorium de Swaram. Tu changes de kit en jouant, avec les touches 1 à 9.<"
+ },
+ "N151": {
+  "section": "neo-sampler",
+  "fr": ">Ta bibliothèque, tes sons<"
+ },
+ "N152": {
+  "section": "neo-sampler",
+  "fr": ">Les sons rangés par famille : tu écoutes, puis tu glisses sur une zone. Tes fichiers audio (WAV, MP3, AIFF…) s’importent ou se déposent sur le dessin, et restent sur ton appareil.<"
+ },
+ "N153": {
+  "section": "neo-sampler",
+  "fr": ">Le pad et le mix<"
+ },
+ "N154": {
+  "section": "neo-sampler",
+  "fr": ">Pour chaque zone : volume, réverb, hauteur, et une note qui suit la gamme ou reste fixe. Le mix dose tout le module, chaque famille de sons et la réverb du kit.<"
+ },
+ "N155": {
+  "section": "neo-sampler",
+  "fr": ">Tes prises et tes sets MIDI<"
+ },
+ "N156": {
+  "section": "neo-sampler",
+  "fr": ">Enregistre : le son en WAV et tes frappes en .mid, une piste par module. Lie un kit à un set MIDI de ton Neotone : quand tu changes de set sur l’instrument, l’app suit.<"
+ },
+ "N157": {
+  "section": "neo-sampler",
+  "fr": "alt=\"Le Neotone Sampler, module Drum & Percussions : les quatre modules en haut, la rangée des kits, le handpan au centre avec un son sur chaque zone, les réglages du pad Djembé basse à droite.\""
+ },
+ "N158": {
+  "section": "neo-sampler",
+  "fr": ">Le module Drum : un son sur chaque zone, les réglages du pad à droite.<"
+ },
+ "N159": {
+  "section": "neo-sampler",
+  "fr": "alt=\"La grille des pads : chaque zone du Neotone en carte, avec son son et sa note ; à droite, le mix du kit, volume du module et volume par famille de sons.\""
+ },
+ "N160": {
+  "section": "neo-sampler",
+  "fr": "><b>Grille des pads</b>Chaque zone en carte, et le mix du kit.<"
+ },
+ "N161": {
+  "section": "neo-sampler",
+  "fr": "alt=\"Le module Basse : un clavier de basse en haut, le handpan avec les notes doublées par la basse et les coups slap, pop et ghost note sur le corps, les réglages à droite.\""
+ },
+ "N162": {
+  "section": "neo-sampler",
+  "fr": "><b>Basse</b>Les notes doublées, les coups sur le corps.<"
+ },
+ "N163": {
+  "section": "neo-sampler",
+  "fr": "alt=\"La fenêtre Tous mes kits : sept kits Drum et Ambiances, une recherche, un tri, et un bouton Ouvrir sur chaque kit.\""
+ },
+ "N164": {
+  "section": "neo-sampler",
+  "fr": "><b>Tous mes kits</b>Chercher, trier, dupliquer, renommer.<"
  }
 }
