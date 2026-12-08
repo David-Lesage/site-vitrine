@@ -4656,3 +4656,6 @@ Septembre, et décisions en attente listées ci-dessus.
 
 ### 13/11/2026 — 45ᵉ passe : statistiques de visites (side-session)
 Balise `public/rv.js` + correctif UTM de la redirection de langue (Layout.astro), publiés par `scripts/publier.sh` (commits du 13/11 13h36 et 17e421c). Table/EF/écran côté app (migration 0341, EF releve-visite, console admin › Statistiques).
+
+### 08/12/2026 — Page de vente Neotone : section « Neotone Sampler » (en ligne)
+Section `#neo-sampler` (entre l'Atlas sonore et « Plusieurs Neotone ») : texte en 6 cartes (modules combinables, basse, kits, bibliothèque/import, pad/mix, prises/sets MIDI ; pédale « bientôt » non citée) + 4 captures réelles prises sans compte (Chrome headless, profil vierge) : `public/handpan-app/img/neotone-v2/sampler-*.webp`, PNG bruts + preuves en ligne dans `audits/2026-12-08-captures-sampler-page-neotone/`. EN/ES : fragments N142–N164 ajoutés, section INSÉRÉE à la main dans les pages EN/ES. ⚠️ `generer-neotone-langues.mjs` lancé en entier fait régresser les pages EN/ES en ligne (témoignage Ismael, pastille « ahorra hasta 28 % », promesses des formules, og:image:alt… repassent en français ou changent) : la table/les fragments sont en retard sur les pages publiées, à réaligner avant toute régénération complète. Commit 0ff000b, publié par `scripts/publier.sh` (le verrou bloque la publication Vercel directe).
