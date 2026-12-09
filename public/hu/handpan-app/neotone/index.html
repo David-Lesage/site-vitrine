@@ -799,6 +799,14 @@ html,body{overflow-x:clip}
 .visionneuse [hidden]{display:none!important}
 .visionneuse .v-img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:14px;box-shadow:0 30px 100px rgba(0,0,0,.6)}
 @media (max-width:860px){.tr-duo,.neo-cartes.tr-cartes{grid-template-columns:1fr}.tr-carte.portrait .zoom-img img{aspect-ratio:4/5;object-position:50% 40%}#neo-temps-reel .tr-scene{margin-top:32px}}
+/* section Jam (09/12/2026) : mise en situation « une jam, des accords inconnus » ; captures réelles de Jam Rapide, une par langue */
+#neo-jam .jam-etapes{display:grid;gap:18px;max-width:1040px;margin:40px auto 0}
+#neo-jam .jam-etape{display:grid;grid-template-columns:1.5fr 1fr;align-items:center}
+#neo-jam .jam-etape .zoom-img img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+#neo-jam .jam-etape.sans-image{grid-template-columns:1fr}#neo-jam .jam-etape.sans-image .tr-texte{max-width:780px}
+#neo-jam .jam-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin:0 0 12px;border-radius:50%;border:1px solid rgba(200,168,102,.55);color:var(--or);font:700 14px/1 var(--sans)}
+#neo-jam .jam-scene{max-width:1040px;margin:18px auto 0}
+@media (max-width:860px){#neo-jam .jam-etape{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"hu","mainEntity":[{"@type":"Question","name":"Melyik Neotone-okkal működik?","acceptedAnswer":{"@type":"Answer","text":"A Neotone¹ és a Neotone Mutant. És bármilyen MIDI-hangszer."}},{"@type":"Question","name":"Kell a Studio ahhoz, hogy csatlakoztassam a Neotone-omat?","acceptedAnswer":{"@type":"Answer","text":"Nem. USB-n vagy MIDI-n csatlakoztatni ingyenes, a játékod valós idejű megjelenítésével és a skálatanuló gyakorlatokkal együtt. A Studio a Neotone Connexion funkciót, a Logika módot és a duókat nyitja meg."}},{"@type":"Question","name":"Milyen eszközön?","acceptedAnswer":{"@type":"Answer","text":"Számítógépen vagy tableten, a böngésződben. Telefonon túl kicsi a képernyő ahhoz, hogy jól lásd a handpanodat és az akkordjait. iPhone-on és iPaden az Apple nem engedi, hogy a böngészők USB-n csatlakoztatott hangszert fogadjanak: digitális handpan csatlakoztatásához nyisd meg az appot a Web MIDI Browserben, amely ingyenes az App Store-ban."}},{"@type":"Question","name":"Akusztikus handpanom is van.","acceptedAnswer":{"@type":"Answer","text":"Az app együtt látja őket: ez a Hibrid duó, a Studio csomagban. Az akusztikus handpanod pedig megkapja az app összes ingyenes funkcióját."}},{"@type":"Question","name":"És ha abbahagyom?","acceptedAnswer":{"@type":"Answer","text":"A kártyádat a regisztrációkor kérjük, de az ingyenes hónap vége előtt semmit nem vonunk le. Utána bármikor leállíthatod, a következő hónaptól."}},{"@type":"Question","name":"Soha nem tanultam szolfézst.","acceptedAnswer":{"@type":"Answer","text":"A színekkel és az érzelmekkel kezdesz. Az elmélet akkor jön, amikor kéred."}}]}</script>
 <script src="/rv.js" defer></script>
@@ -841,6 +849,19 @@ html,body{overflow-x:clip}
       <article class="rv" data-a="d"><svg class="tr-icone" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h12v9H14zM12 13h16v9a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6zM20 28v8"/><path d="M17.5 8h1.5M21 8h1.5"/></g></svg><p class="tr-outil">Nem jelennek meg a leütéseim (MIDI-varázsló)</p><b>Bedugod, és indulhat</b><p>Az app magától átvált a Neotone-odra. Ha pedig semmi nem jelenik meg, a varázsló 5 lépésben mindent ellenőriz.</p></article>
     </div>
     <p class="tr-rassure rv">Chrome, Edge vagy Firefox böngészővel, számítógépen, tableten vagy androidos telefonon. iPhone-on és iPaden még nem.</p>
+  </div>
+</section>
+<section id="neo-jam" class="neo">
+  <div class="w">
+    <p class="sur rv">Dzsemen</p>
+    <h2 class="rv">Indul a dzsem. Nem ismered az akkordokat.</h2>
+    <p class="lead rv">Megérkezel egy dzsemre. A zenészek belekezdenek egy darabba, és csak az akkordjait kapod meg: Bm, G, D, A. Nem tudod, milyen hangnemben játszanak. Nyisd meg a Gyors Jamet (Játék › Improvizálás): néhány kattintással tudod, melyik skálán játssz, és a Neotone-od is be tud állni.</p>
+    <div class="jam-etapes">
+      <article class="tr-carte jam-etape rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/hu/jam-accords.webp" alt="Gyors Jam, „Nem ismerem”: a Bm, G, D, A akkordok sorrendben beírva, a dúr és moll akkordok rácsa fölött, és „A hangnem megtalálása” gomb." loading="lazy" width="1600" height="1002"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">1</span><p class="tr-outil">Gyors Jam · Nem ismerem</p><b>Beírod az akkordokat</b><p>Ahogy megkapod őket, sorrendben: megérinted őket a rácson, vagy begépeled. Nincs szükség elméletre.</p></div></article>
+      <article class="tr-carte jam-etape rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/hu/jam-tonalite.webp" alt="Az eredmény: „Ezeknek az akkordoknak a hangneme: B természetes moll”, „Minden akkordod ennek a skálának a része”, minden akkord a fokával, és a többi lehetséges olvasat, D-dúr és A-dúr." loading="lazy" width="1600" height="554"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">2</span><p class="tr-outil">🔎 A hangnem megtalálása</p><b>Az alkalmazás megtalálja a hangnemet</b><p>Itt h-moll (B természetes moll): mind a négy akkord a skála része. A többi lehetséges olvasatot is megmutatja.</p></div></article>
+      <article class="tr-carte jam-etape sans-image rv" data-a="g"><div class="tr-texte"><span class="jam-num" aria-hidden="true">3</span><p class="tr-outil">⚡ Indulhatunk!</p><b>A Neotone-od a megfelelő skálán</b><p>Az alkalmazás elhelyezi az akkordokat a hangszereden, és elmenti a darabot a darabjaid közé. Ha a Neotone-odról hangok hiányoznak, egyedi skálát javasol ehhez a darabhoz, a hangnemében, a saját skáládhoz nem nyúl. A Neotone Connexionnel küldöd át a Neotone-odra.</p><a class="tr-lien" href="#neo-lien">Irány a Neotone Connexion</a></div></article>
+    </div>
+    <figure class="neo-capture jam-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/hu/jam-tonalites.webp" alt="Gyors Jam, „Ismerem a hangnemet”: a 12 hangnem színesen, és a skálatípusok: Dúr, Természetes moll, Harmonikus moll, Melodikus moll." loading="lazy" width="1600" height="730"></button><figcaption>Megadják a hangnemet? Válaszd ki: 12 hangnem, dúrban vagy háromféle mollban.<small class="tr-mention">Képernyőképek az alkalmazásról, ahogy megjelenik.</small></figcaption></figure>
   </div>
 </section>
 

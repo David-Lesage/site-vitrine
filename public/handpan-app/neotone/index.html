@@ -808,6 +808,14 @@ html,body{overflow-x:clip}
 .visionneuse [hidden]{display:none!important}
 .visionneuse .v-img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:14px;box-shadow:0 30px 100px rgba(0,0,0,.6)}
 @media (max-width:860px){.tr-duo,.neo-cartes.tr-cartes{grid-template-columns:1fr}.tr-carte.portrait .zoom-img img{aspect-ratio:4/5;object-position:50% 40%}#neo-temps-reel .tr-scene{margin-top:32px}}
+/* section Jam (09/12/2026) : mise en situation « une jam, des accords inconnus » ; captures réelles de Jam Rapide, une par langue */
+#neo-jam .jam-etapes{display:grid;gap:18px;max-width:1040px;margin:40px auto 0}
+#neo-jam .jam-etape{display:grid;grid-template-columns:1.5fr 1fr;align-items:center}
+#neo-jam .jam-etape .zoom-img img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+#neo-jam .jam-etape.sans-image{grid-template-columns:1fr}#neo-jam .jam-etape.sans-image .tr-texte{max-width:780px}
+#neo-jam .jam-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin:0 0 12px;border-radius:50%;border:1px solid rgba(200,168,102,.55);color:var(--or);font:700 14px/1 var(--sans)}
+#neo-jam .jam-scene{max-width:1040px;margin:18px auto 0}
+@media (max-width:860px){#neo-jam .jam-etape{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quels Neotone ?", "acceptedAnswer": {"@type": "Answer", "text": "Le Neotone¹ et le Neotone Mutant. Et tout instrument MIDI."}}, {"@type": "Question", "name": "Faut-il Studio pour relier mon Neotone ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Le relier en USB ou en MIDI est gratuit, avec ton jeu en temps réel et les exercices pour apprendre tes gammes. Studio ouvre Neotone Connexion, le mode Logique et les duos."}}, {"@type": "Question", "name": "Sur quel appareil ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur ordinateur ou tablette, dans ton navigateur. Sur un téléphone, l’écran est trop petit pour bien voir ton handpan et ses accords. Sur iPhone et iPad, Apple empêche les navigateurs de recevoir un instrument branché en USB : pour relier un pan numérique, ouvre l’app dans Web MIDI Browser, gratuit sur l’App Store."}}, {"@type": "Question", "name": "J’ai aussi un handpan acoustique.", "acceptedAnswer": {"@type": "Answer", "text": "L’app les voit ensemble : c’est le duo hybride, dans Studio. Et ton acoustique a tout le gratuit de l’app."}}, {"@type": "Question", "name": "Et si j’arrête ?", "acceptedAnswer": {"@type": "Answer", "text": "Ta carte est demandée à l’inscription, mais rien n’est prélevé avant la fin du mois offert. Ensuite, tu arrêtes quand tu veux, pour le mois suivant."}}, {"@type": "Question", "name": "Je n’ai jamais fait de solfège.", "acceptedAnswer": {"@type": "Answer", "text": "Tu commences par les couleurs et les émotions. La théorie vient quand tu la demandes."}}]}</script>
 <script src="/rv.js" defer></script>
@@ -850,6 +858,19 @@ html,body{overflow-x:clip}
       <article class="rv" data-a="d"><svg class="tr-icone" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h12v9H14zM12 13h16v9a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6zM20 28v8"/><path d="M17.5 8h1.5M21 8h1.5"/></g></svg><p class="tr-outil">Mes frappes ne s’affichent pas (assistant MIDI)</p><b>Branché, c’est parti</b><p>L’app bascule toute seule sur ton Neotone. Et si rien ne s’affiche, l’assistant vérifie tout en 5 étapes.</p></article>
     </div>
     <p class="tr-rassure rv">Avec Chrome, Edge ou Firefox, sur ordinateur, tablette ou téléphone Android. Pas encore sur iPhone ni iPad.</p>
+  </div>
+</section>
+<section id="neo-jam" class="neo">
+  <div class="w">
+    <p class="sur rv">En jam</p>
+    <h2 class="rv">Une jam démarre. Tu ne connais pas les accords.</h2>
+    <p class="lead rv">Tu arrives dans une jam. Les musiciens lancent un morceau, on te donne juste ses accords : Bm, G, D, A. Tu ne sais pas dans quelle tonalité ils jouent. Ouvre Jam Rapide (Jouer › Improviser) : en quelques clics, tu sais quelle gamme jouer, et ton Neotone peut s’y mettre.</p>
+    <div class="jam-etapes">
+      <article class="tr-carte jam-etape rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/fr/jam-accords.webp" alt="Jam Rapide, « Je ne la connais pas » : les accords Bm, G, D, A notés dans l’ordre, au-dessus de la grille des accords majeurs et mineurs, et le bouton « Trouver la tonalité »." loading="lazy" width="1600" height="1002"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">1</span><p class="tr-outil">Jam Rapide · Je ne la connais pas</p><b>Tu notes les accords</b><p>Tels qu’on te les donne, dans l’ordre : tu les touches dans la grille ou tu les tapes. Pas besoin de théorie.</p></div></article>
+      <article class="tr-carte jam-etape rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/fr/jam-tonalite.webp" alt="Le résultat : « Ces accords vivent en B mineur naturel », « Tous tes accords font partie de cette gamme », chaque accord avec son degré, et les autres lectures possibles, D majeur et A majeur." loading="lazy" width="1600" height="554"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">2</span><p class="tr-outil">🔎 Trouver la tonalité</p><b>L’app trouve la tonalité</b><p>Ici, B mineur naturel (si mineur) : les quatre accords font partie de la gamme. Elle te montre aussi les autres lectures possibles.</p></div></article>
+      <article class="tr-carte jam-etape sans-image rv" data-a="g"><div class="tr-texte"><span class="jam-num" aria-hidden="true">3</span><p class="tr-outil">⚡ C’est parti</p><b>Ton Neotone, dans la bonne gamme</b><p>L’app pose les accords sur ton instrument et range le morceau dans tes morceaux. S’il manque des notes à ton Neotone, elle propose une gamme sur mesure pour ce morceau, dans sa tonalité, sans toucher à ta gamme à toi. Tu l’envoies sur ton Neotone avec Neotone Connexion.</p><a class="tr-lien" href="#neo-lien">Voir Neotone Connexion</a></div></article>
+    </div>
+    <figure class="neo-capture jam-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/fr/jam-tonalites.webp" alt="Jam Rapide, « Je connais la tonalité » : les 12 tonalités en couleurs et les types de gamme Majeur, Mineur naturel, Mineur harmonique et Mineur mélodique." loading="lazy" width="1600" height="730"></button><figcaption>On te donne la tonalité ? Choisis-la : 12 tonalités, en majeur ou dans trois mineurs.<small class="tr-mention">Captures de l’app, telles qu’elles s’affichent.</small></figcaption></figure>
   </div>
 </section>
 

@@ -799,6 +799,14 @@ html,body{overflow-x:clip}
 .visionneuse [hidden]{display:none!important}
 .visionneuse .v-img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:14px;box-shadow:0 30px 100px rgba(0,0,0,.6)}
 @media (max-width:860px){.tr-duo,.neo-cartes.tr-cartes{grid-template-columns:1fr}.tr-carte.portrait .zoom-img img{aspect-ratio:4/5;object-position:50% 40%}#neo-temps-reel .tr-scene{margin-top:32px}}
+/* section Jam (09/12/2026) : mise en situation « une jam, des accords inconnus » ; captures réelles de Jam Rapide, une par langue */
+#neo-jam .jam-etapes{display:grid;gap:18px;max-width:1040px;margin:40px auto 0}
+#neo-jam .jam-etape{display:grid;grid-template-columns:1.5fr 1fr;align-items:center}
+#neo-jam .jam-etape .zoom-img img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+#neo-jam .jam-etape.sans-image{grid-template-columns:1fr}#neo-jam .jam-etape.sans-image .tr-texte{max-width:780px}
+#neo-jam .jam-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin:0 0 12px;border-radius:50%;border:1px solid rgba(200,168,102,.55);color:var(--or);font:700 14px/1 var(--sans)}
+#neo-jam .jam-scene{max-width:1040px;margin:18px auto 0}
+@media (max-width:860px){#neo-jam .jam-etape{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh","mainEntity":[{"@type":"Question","name":"支持哪些 Neotone？","acceptedAnswer":{"@type":"Answer","text":"Neotone¹ 和 Neotone Mutant，以及任何 MIDI 乐器。"}},{"@type":"Question","name":"连接我的 Neotone 需要 Studio 吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。通过 USB 或 MIDI 连接是免费的，包括实时显示你的演奏和学习音阶的练习。Studio 解锁 Neotone 连接、逻辑模式和二重奏。"}},{"@type":"Question","name":"在哪种设备上？","acceptedAnswer":{"@type":"Answer","text":"在电脑或平板上，通过浏览器。在手机上，屏幕太小，无法清楚看到你的手碟和它的和弦。在 iPhone 和 iPad 上，Apple 不允许浏览器接收通过 USB 连接的乐器：要连接数字手碟，请在 Web MIDI Browser 中打开应用（App Store 免费下载）。"}},{"@type":"Question","name":"我还有一个原声手碟。","acceptedAnswer":{"@type":"Answer","text":"应用会把它们放在一起看：这就是 Studio 中的混合双琴。你的原声手碟也能使用应用的全部免费功能。"}},{"@type":"Question","name":"如果我想停止呢？","acceptedAnswer":{"@type":"Answer","text":"注册时需要填写银行卡，但免费月结束前不会扣任何费用。之后你随时可以停止，从下个月起生效。"}},{"@type":"Question","name":"我从没学过乐理。","acceptedAnswer":{"@type":"Answer","text":"你从颜色和情绪开始。乐理在你需要时才出现。"}}]}</script>
 <script src="/rv.js" defer></script>
@@ -841,6 +849,19 @@ html,body{overflow-x:clip}
       <article class="rv" data-a="d"><svg class="tr-icone" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h12v9H14zM12 13h16v9a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6zM20 28v8"/><path d="M17.5 8h1.5M21 8h1.5"/></g></svg><p class="tr-outil">My strikes don’t show up (MIDI assistant)</p><b>插上就能玩</b><p>应用会自动切换到你的 Neotone。如果什么都没显示，助手会分 5 步全面检查。</p></article>
     </div>
     <p class="tr-rassure rv">使用 Chrome、Edge 或 Firefox，支持电脑、平板和 Android 手机。暂不支持 iPhone 和 iPad。</p>
+  </div>
+</section>
+<section id="neo-jam" class="neo">
+  <div class="w">
+    <p class="sur rv">即兴合奏现场</p>
+    <h2 class="rv">合奏开始了，你却不知道和弦。</h2>
+    <p class="lead rv">你来到一场即兴合奏。乐手们开始演奏一首曲子，只告诉你和弦：Bm、G、D、A。你不知道他们在什么调上。打开快速 Jam（播放 › 即兴演奏）：点几下，你就知道该弹哪个音阶，你的 Neotone 也能跟上。</p>
+    <div class="jam-etapes">
+      <article class="tr-carte jam-etape rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/zh/jam-accords.webp" alt="快速 Jam“我不知道”：按顺序记下的和弦 Bm、G、D、A，下方是大调与小调和弦网格，以及“查找调性”按钮。" loading="lazy" width="1600" height="1012"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">1</span><p class="tr-outil">快速 Jam · 我不知道</p><b>记下和弦</b><p>按别人告诉你的顺序：在网格里点选，或直接输入。不需要乐理。</p></div></article>
+      <article class="tr-carte jam-etape rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/zh/jam-tonalite.webp" alt="结果：“这些和弦存在于 B 天然小调”“你所有的和弦都属于这个音阶”，每个和弦标出级数，以及其他可能的解读：D 大调和 A 大调。" loading="lazy" width="1600" height="556"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">2</span><p class="tr-outil">🔎 查找调性</p><b>应用找出调性</b><p>这里是 B 天然小调（b 小调）：四个和弦都在这个音阶里。它也会列出其他可能的解读。</p></div></article>
+      <article class="tr-carte jam-etape sans-image rv" data-a="g"><div class="tr-texte"><span class="jam-num" aria-hidden="true">3</span><p class="tr-outil">⚡ 开始吧</p><b>你的 Neotone，用上对的音阶</b><p>应用把和弦排布到你的乐器上，并把这首曲子存进你的曲目。如果你的 Neotone 缺少某些音，它会为这首曲子按其调性定制一个音阶，不改动你自己的音阶。再通过 Neotone 连接把它发送到你的 Neotone。</p><a class="tr-lien" href="#neo-lien">查看 Neotone 连接</a></div></article>
+    </div>
+    <figure class="neo-capture jam-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/zh/jam-tonalites.webp" alt="快速 Jam“我知道调”：彩色的 12 个调，以及音阶类型：大调、天然小调、和声小调、小调旋律。" loading="lazy" width="1600" height="739"></button><figcaption>别人告诉你调了？直接选：12 个调，大调或三种小调。<small class="tr-mention">应用截图，与实际显示一致。</small></figcaption></figure>
   </div>
 </section>
 
