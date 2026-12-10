@@ -6,7 +6,7 @@ cover: "/images/blog/let-it-be/de/02-mentrainer.webp"
 category: "methode"
 tags: ["Let It Be", "Akkorde", "Üben", "Schritt für Schritt"]
 lang: "de"
-permalink: "let-it-be-handpan-schritt-fuer-schritt"
+permalink: "let-it-be-au-handpan-pas-a-pas"
 youtubeId: "lljrklGCQJo"
 draft: false
 ---

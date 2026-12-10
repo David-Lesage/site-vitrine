@@ -6,7 +6,7 @@ cover: "/images/blog/let-it-be/es/02-mentrainer.webp"
 category: "methode"
 tags: ["Let It Be", "acordes", "Practicar", "paso a paso"]
 lang: "es"
-permalink: "let-it-be-handpan-paso-a-paso"
+permalink: "let-it-be-au-handpan-pas-a-pas"
 youtubeId: "lljrklGCQJo"
 draft: false
 ---

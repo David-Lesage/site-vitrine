@@ -6,7 +6,7 @@ cover: "/images/blog/coque/es/07-ajuster.webp"
 category: "methode"
 tags: ["cuerpo", "editor de escalas", "micrófono", "paso a paso"]
 lang: "es"
-permalink: "anadir-cuerpo-handpan-paso-a-paso"
+permalink: "ajouter-la-coque-de-ton-handpan-pas-a-pas"
 youtubeId: "0vXb05x6cSM"
 draft: false
 ---

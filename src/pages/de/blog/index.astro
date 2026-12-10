@@ -26,10 +26,16 @@ import { categoryLabel } from '@/lib/blogCategories'
 
 const lang = 'de' as const
 
-// Articles FRANÇAIS : ce sont eux qu'on présente, faute de version allemande.
-const posts = (await getCollection('blog', (e) => e.data.lang === 'fr' && !e.data.draft)).sort(
+// 10/12/2026 (chantier 117) : les articles écrits dans la langue d'abord, puis les articles
+// FRANÇAIS qui n'y ont pas encore de version (même permalink = même article).
+const natifs = (await getCollection('blog', (e) => e.data.lang === lang && !e.data.draft)).sort(
   (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
 )
+const traduits = new Set(natifs.map((p) => p.data.permalink))
+const francais = (await getCollection('blog', (e) => e.data.lang === 'fr' && !e.data.draft && !traduits.has(e.data.permalink))).sort(
+  (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
+)
+const posts = [...natifs, ...francais]
 
 const dateFmt = new Intl.DateTimeFormat('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })
 const title = 'Handpan-Blog: mit Farben lernen · David Lesage'
@@ -57,7 +63,7 @@ const ldJSON = breadcrumbLdJson([
     <p
       class="mx-auto mt-8 max-w-2xl rounded-card border border-copper/30 bg-copper/5 px-5 py-4 text-center text-sm leading-relaxed text-ink-soft"
     >
-      Die Blogartikel sind noch nicht ins Deutsche übersetzt: Du liest sie vorerst
+      Die meisten Blogartikel sind noch nicht ins Deutsche übersetzt: Du liest sie vorerst
       <strong class="font-700 text-ink">auf Französisch</strong>. Die Übersetzung ist in Arbeit.
     </p>
 
@@ -70,7 +76,7 @@ const ldJSON = breadcrumbLdJson([
           class="group flex flex-col overflow-hidden rounded-card border border-ink/10 bg-cream-deep shadow-sm transition hover:-translate-y-1 hover:shadow-md"
         >
           {/* Lien vers la route FRANÇAISE : c'est là que vit l'article. */}
-          <a href={localizePath(`/blog/${post.data.permalink}`, 'fr')} class="block">
+          <a href={localizePath(`/blog/${post.data.permalink}`, post.data.lang)} class="block">
             <img
               src={post.data.cover}
               alt={post.data.title}
@@ -84,20 +90,22 @@ const ldJSON = breadcrumbLdJson([
             <div class="flex flex-wrap items-center gap-2 text-xs font-600 uppercase tracking-[0.12em] text-copper">
               <span>{categoryLabel(post.data.category, lang)}</span>
               <span class="text-ink-soft/60">· {dateFmt.format(post.data.pubDate)}</span>
-              <span class="rounded-full bg-ink/8 px-2 py-0.5 normal-case tracking-normal text-ink-soft/80">
-                🇫🇷 Auf Französisch
-              </span>
+              {post.data.lang === 'fr' && (
+                <span class="rounded-full bg-ink/8 px-2 py-0.5 normal-case tracking-normal text-ink-soft/80">
+                  🇫🇷 Auf Französisch
+                </span>
+              )}
             </div>
             <h2 class="mt-3 font-display text-xl font-700 leading-snug text-ink">
               <a
-                href={localizePath(`/blog/${post.data.permalink}`, 'fr')}
+                href={localizePath(`/blog/${post.data.permalink}`, post.data.lang)}
                 class="transition-colors group-hover:text-rust"
               >
                 {post.data.title}
               </a>
             </h2>
             <p class="mt-3 flex-1 text-sm leading-relaxed text-ink-soft/85">{post.data.description}</p>
-            <span class="mt-4 text-sm font-700 text-rust">Artikel lesen (auf Französisch) →</span>
+            <span class="mt-4 text-sm font-700 text-rust">{post.data.lang === 'fr' ? 'Artikel lesen (auf Französisch) →' : 'Artikel lesen →'}</span>
           </div>
         </article>
       ))}

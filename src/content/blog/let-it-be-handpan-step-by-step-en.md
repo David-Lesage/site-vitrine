@@ -6,7 +6,7 @@ cover: "/images/blog/let-it-be/en/02-mentrainer.webp"
 category: "methode"
 tags: ["Let It Be", "chords", "Practise", "step by step"]
 lang: "en"
-permalink: "let-it-be-handpan-step-by-step"
+permalink: "let-it-be-au-handpan-pas-a-pas"
 youtubeId: "lljrklGCQJo"
 draft: false
 ---

@@ -6,7 +6,7 @@ cover: "/images/blog/coque/en/07-ajuster.webp"
 category: "methode"
 tags: ["shell", "scale editor", "mic", "step by step"]
 lang: "en"
-permalink: "add-your-handpan-shell-step-by-step"
+permalink: "ajouter-la-coque-de-ton-handpan-pas-a-pas"
 youtubeId: "0vXb05x6cSM"
 draft: false
 ---

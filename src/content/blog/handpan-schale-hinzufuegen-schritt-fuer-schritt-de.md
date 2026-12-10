@@ -6,7 +6,7 @@ cover: "/images/blog/coque/de/07-ajuster.webp"
 category: "methode"
 tags: ["Schale", "Skalen-Editor", "Mikrofon", "Schritt für Schritt"]
 lang: "de"
-permalink: "handpan-schale-hinzufuegen-schritt-fuer-schritt"
+permalink: "ajouter-la-coque-de-ton-handpan-pas-a-pas"
 youtubeId: "0vXb05x6cSM"
 draft: false
 ---
