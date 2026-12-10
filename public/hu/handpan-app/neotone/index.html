@@ -843,10 +843,13 @@ html,body{overflow-x:clip}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"hu","mainEntity":[{"@type":"Question","name":"Melyik Neotone-okkal működik?","acceptedAnswer":{"@type":"Answer","text":"A Neotone¹ és a Neotone Mutant. És bármilyen MIDI-hangszer."}},{"@type":"Question","name":"Kell a Studio ahhoz, hogy csatlakoztassam a Neotone-omat?","acceptedAnswer":{"@type":"Answer","text":"Nem. USB-n vagy MIDI-n csatlakoztatni ingyenes, a játékod valós idejű megjelenítésével és a skálatanuló gyakorlatokkal együtt. A Studio a Neotone Connexion funkciót, a Logika módot és a duókat nyitja meg."}},{"@type":"Question","name":"Milyen eszközön?","acceptedAnswer":{"@type":"Answer","text":"Számítógépen vagy tableten, a böngésződben. Telefonon túl kicsi a képernyő ahhoz, hogy jól lásd a handpanodat és az akkordjait. iPhone-on és iPaden az Apple nem engedi, hogy a böngészők USB-n csatlakoztatott hangszert fogadjanak: digitális handpan csatlakoztatásához nyisd meg az appot a Web MIDI Browserben, amely ingyenes az App Store-ban."}},{"@type":"Question","name":"Akusztikus handpanom is van.","acceptedAnswer":{"@type":"Answer","text":"Az app együtt látja őket: ez a Hibrid duó, a Studio csomagban. Az akusztikus handpanod pedig megkapja az app összes ingyenes funkcióját."}},{"@type":"Question","name":"És ha abbahagyom?","acceptedAnswer":{"@type":"Answer","text":"A kártyádat a regisztrációkor kérjük, de az ingyenes hónap vége előtt semmit nem vonunk le. Utána bármikor leállíthatod, a következő hónaptól."}},{"@type":"Question","name":"Soha nem tanultam szolfézst.","acceptedAnswer":{"@type":"Answer","text":"A színekkel és az érzelmekkel kezdesz. Az elmélet akkor jön, amikor kéred."}}]}</script>
 <script src="/rv.js" defer></script>
 <style>/* drapeaux de langue (repris de /handpan-app/ le 08/12/2026 ; cible de 44 px au doigt) */.drapeaux{display:flex;align-items:center;margin:-12px -7px -12px auto;flex:none}.drapeaux a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:8px;opacity:.7;transition:opacity .2s,transform .2s}.drapeaux a:hover,.drapeaux a:focus-visible{opacity:1;transform:translateY(-1px)}.drapeaux a:focus-visible{outline:2px solid var(--creme);outline-offset:-2px}.drapeaux svg{display:block;width:30px;height:20px;border-radius:4px;overflow:hidden;outline:1px solid rgba(244,235,217,.25)}.drapeaux a[aria-current]{opacity:1}.drapeaux a[aria-current] svg{outline:2px solid var(--or);outline-offset:2px}@media(max-width:860px){.site-menu .drapeaux{margin:-6px 0 -8px -7px}}@media(max-width:420px){.drapeaux svg{width:24px;height:16px}}</style>
+<script>document.documentElement.classList.add('avec-js')</script>
+<link rel="stylesheet" href="/handpan-app/neotone-assets/neotone-cas.css">
+<script src="/handpan-app/neotone-assets/neotone-cas.js" defer></script>
 </head>
 <body>
 <canvas id="ciel"></canvas>
-<header class="site-menu"><a class="site-nom" href="/en/">David Lesage</a><nav aria-label="Oldalmenü"><a href="/en/">Kezdőlap</a><a href="/en/neotone/">A Neotone</a><a href="/en/yishama/">Yishama</a><a href="/en/boutique/">Bolt</a><a href="/en/cours/">Órák</a><a href="/en/handpan-app/" aria-current="page">Handpan Constellation Studio</a><a href="/en/blog/">Blog</a><a href="/en/showroom/">Showroom</a><a href="/en/a-propos/">Rólam</a><a href="/en/contact/">Kapcsolat</a></nav><div class="drapeaux" role="navigation" aria-label="Nyelv"><a href="/handpan-app/neotone/" hreflang="fr" lang="fr" data-lang-pick="fr" title="Français" aria-label="Français"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg></a><a href="/en/handpan-app/neotone/" hreflang="en" lang="en" data-lang-pick="en" title="English" aria-label="English"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg></a><a href="/es/handpan-app/neotone/" hreflang="es" lang="es" data-lang-pick="es" title="Español" aria-label="Español"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#aa151b"/><rect y=".5" width="3" height="1" fill="#f1bf00"/></svg></a><a href="/de/handpan-app/neotone/" hreflang="de" lang="de" data-lang-pick="de" title="Deutsch" aria-label="Deutsch"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#000"/><rect y=".667" width="3" height=".667" fill="#dd0000"/><rect y="1.333" width="3" height=".667" fill="#ffce00"/></svg></a><a href="/hu/handpan-app/neotone/" hreflang="hu" lang="hu" data-lang-pick="hu" title="Magyar" aria-label="Magyar" aria-current="true"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#477050"/><rect width="3" height="1.333" fill="#fff"/><rect width="3" height=".667" fill="#ce2939"/></svg></a><a href="/zh/handpan-app/neotone/" hreflang="zh" lang="zh" data-lang-pick="zh" title="中文" aria-label="中文"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#de2910"/><polygon points="5,2 5.9,4.8 8.9,4.8 6.5,6.5 7.4,9.3 5,7.6 2.6,9.3 3.5,6.5 1.1,4.8 4.1,4.8" fill="#ffde00"/><polygon points="11,1 11.4,2.2 12.7,2.2 11.7,2.9 12.1,4.1 11,3.4 9.9,4.1 10.3,2.9 9.3,2.2 10.6,2.2" fill="#ffde00"/><polygon points="13,4 13.4,5.2 14.7,5.2 13.7,5.9 14.1,7.1 13,6.4 11.9,7.1 12.3,5.9 11.3,5.2 12.6,5.2" fill="#ffde00"/><polygon points="13,8 13.4,9.2 14.7,9.2 13.7,9.9 14.1,11.1 13,10.4 11.9,11.1 12.3,9.9 11.3,9.2 12.6,9.2" fill="#ffde00"/><polygon points="11,11 11.4,12.2 12.7,12.2 11.7,12.9 12.1,14.1 11,13.4 9.9,14.1 10.3,12.9 9.3,12.2 10.6,12.2" fill="#ffde00"/></svg></a></div></header>
+<header class="site-menu"><a class="site-nom" href="/en/">David Lesage</a><nav aria-label="Oldalmenü"><a href="/en/">Kezdőlap</a><a href="/en/neotone/">A Neotone</a><a href="/en/yishama/">Yishama</a><a href="/en/boutique/">Bolt</a><a href="/en/cours/">Órák</a><a href="/en/handpan-app/" aria-current="page">Handpan Constellation Studio</a><a href="/en/blog/">Blog</a><a href="/en/showroom/">Showroom</a><a href="/en/a-propos/">Rólam</a><a href="/en/contact/">Kapcsolat</a></nav><button type="button" class="notation-bascule" data-notation hidden aria-pressed="false" aria-label="Hangok megjelenítése Do Re Mi vagy A B C formában"><span data-v="s">Do Ré Mi</span><span data-v="l">A B C</span></button><div class="drapeaux" role="navigation" aria-label="Nyelv"><a href="/handpan-app/neotone/" hreflang="fr" lang="fr" data-lang-pick="fr" title="Français" aria-label="Français"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg></a><a href="/en/handpan-app/neotone/" hreflang="en" lang="en" data-lang-pick="en" title="English" aria-label="English"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg></a><a href="/es/handpan-app/neotone/" hreflang="es" lang="es" data-lang-pick="es" title="Español" aria-label="Español"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#aa151b"/><rect y=".5" width="3" height="1" fill="#f1bf00"/></svg></a><a href="/de/handpan-app/neotone/" hreflang="de" lang="de" data-lang-pick="de" title="Deutsch" aria-label="Deutsch"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#000"/><rect y=".667" width="3" height=".667" fill="#dd0000"/><rect y="1.333" width="3" height=".667" fill="#ffce00"/></svg></a><a href="/hu/handpan-app/neotone/" hreflang="hu" lang="hu" data-lang-pick="hu" title="Magyar" aria-label="Magyar" aria-current="true"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#477050"/><rect width="3" height="1.333" fill="#fff"/><rect width="3" height=".667" fill="#ce2939"/></svg></a><a href="/zh/handpan-app/neotone/" hreflang="zh" lang="zh" data-lang-pick="zh" title="中文" aria-label="中文"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#de2910"/><polygon points="5,2 5.9,4.8 8.9,4.8 6.5,6.5 7.4,9.3 5,7.6 2.6,9.3 3.5,6.5 1.1,4.8 4.1,4.8" fill="#ffde00"/><polygon points="11,1 11.4,2.2 12.7,2.2 11.7,2.9 12.1,4.1 11,3.4 9.9,4.1 10.3,2.9 9.3,2.2 10.6,2.2" fill="#ffde00"/><polygon points="13,4 13.4,5.2 14.7,5.2 13.7,5.9 14.1,7.1 13,6.4 11.9,7.1 12.3,5.9 11.3,5.2 12.6,5.2" fill="#ffde00"/><polygon points="13,8 13.4,9.2 14.7,9.2 13.7,9.9 14.1,11.1 13,10.4 11.9,11.1 12.3,9.9 11.3,9.2 12.6,9.2" fill="#ffde00"/><polygon points="11,11 11.4,12.2 12.7,12.2 11.7,12.9 12.1,14.1 11,13.4 9.9,14.1 10.3,12.9 9.3,12.2 10.6,12.2" fill="#ffde00"/></svg></a></div></header>
 <main>
 
 <section id="hero" class="scene anim">
@@ -866,6 +869,26 @@ html,body{overflow-x:clip}
   </div>
 </section>
 
+<section id="neo-besoins" class="neo">
+  <div class="w">
+    <p class="sur rv">Minden eszköz egy igényre felel</p>
+    <h2 class="rv">Melyik a tiéd?</h2>
+    <ul class="besoins rv">
+      <li><a href="#neo-part"><span>✦</span>Minden skálánál elveszítem a fogódzóimat</a></li>
+      <li><a href="#neo-voix"><span>✦</span>Játék közben énekelek</a></li>
+      <li><a href="#neo-atlas"><span>✦</span>Új skálákat szeretnék felfedezni</a></li>
+      <li><a href="#neo-essayer"><span>✦</span>Lassú betölteni egy skálát csak a kipróbáláshoz</a></li>
+      <li><a href="#neo-lien"><span>✦</span>Nem látom a memóriáimat</a></li>
+      <li><a href="#neo-jam"><span>✦</span>Jam van, és nem ismerem az akkordokat</a></li>
+      <li><a href="#neo-chanson"><span>✦</span>A saját dalomat szeretném játszani</a></li>
+      <li><a href="#neo-partition"><span>✦</span>Meg szeretném jegyezni az akkordjaimat</a></li>
+      <li><a href="#neo-entrainer"><span>✦</span>Egyedül gyakorlok</a></li>
+      <li><a href="#neo-rythmes"><span>✦</span>A ritmusaim körbe-körbe járnak</a></li>
+      <li><a href="#neo-plusieurs"><span>✦</span>Ketten játszunk</a></li>
+    </ul>
+  </div>
+</section>
+
 <section id="neo-temps-reel" class="neo">
   <div class="w">
     <p class="sur rv">USB-n csatlakoztatva</p>
@@ -873,7 +896,7 @@ html,body{overflow-x:clip}
     <p class="lead rv">Csatlakoztasd a Neotone-odat USB-n: minden leütés abban a pillanatban megérkezik az appba, amikor játszol. Nincs mikrofon, nincs tévedés, nincs késés.</p>
     <figure class="neo-capture tr-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/tu-frappes-la-main-3d-frappe.webp" alt="Balra egy fa Neotone illusztrációja, amelyen egy zónát leütnek; jobbra az app élőben: ugyanaz a hang felvillan, és a 3D-s kéz leüti." loading="lazy" width="1600" height="660"></button><figcaption>Leütsz egy hangot: ugyanabban a pillanatban az app 3D-s keze ugyanazt üti le.<small class="tr-mention">A bal oldali, „Ton Neotone” feliratú fél illusztráció. A jobb oldali fél az app, ahogy a képernyőn megjelenik (itt franciául).</small></figcaption></figure>
     <div class="tr-duo">
-      <article class="tr-carte rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/m-entrainer-juste-ou-faux.webp" alt="Gyakorlás csatlakoztatott Neotone-nal: az app USB-n hallgatja a Neotone-t, a lejátszandó hangok számozva vannak a handpanen, és egy rossz hang után megjelenik: „Ez kellett volna: F#3”." loading="lazy" width="1600" height="1000"></button><div class="tr-texte"><p class="tr-outil">Gyakorlás</p><b>Jó vagy rossz: az app tudja</b><p>A jó leütés elfogadja a hangot, és továbblép a következőre. Rossz leütésnél az app megmondja, melyik hang kellett volna, és vár.</p></div></article>
+      <article class="tr-carte rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/mains-3d.webp" alt="Az app 3D kezei a handpanon megütik azt a hangot, amelyet épp most játszottak a Neotone-on." loading="lazy" width="1600" height="660"></button><div class="tr-texte"><p class="tr-outil">A 3D kezek</p><b>A mozdulataid, a képernyőn</b><p>Minden ütésnél az app 3D kezei ugyanazt a hangot játsszák, ugyanabban a pillanatban. Nemcsak a hangot látod, hanem a mozdulatot is.</p></div></article>
       <article class="tr-carte portrait rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/pluie-de-notes-handpan-hero.webp" alt="Hangjegyeső: a hangok a handpan felé hullanak egészen a „Most” vonalig, és a „Tökéletes!” egy időben eljátszott hangot jelez." loading="lazy" width="1080" height="1520"></button><div class="tr-texte"><p class="tr-outil">Hangjegyeső / Handpan Hero</p><b>Guitar Hero-stílusban</b><p>A hangok hullanak, te a megfelelő pillanatban játszod le őket. Minden leütést értékel az app: jó, túl korai, túl késői vagy rossz hang.</p></div></article>
     </div>
     <div class="neo-cartes tr-cartes">
@@ -883,42 +906,52 @@ html,body{overflow-x:clip}
     <p class="tr-rassure rv">Chrome, Edge vagy Firefox böngészővel, számítógépen, tableten vagy androidos telefonon. iPhone-on és iPaden még nem.</p>
   </div>
 </section>
-<section id="neo-jam" class="neo">
-  <div class="w">
-    <p class="sur rv">Dzsemen</p>
-    <h2 class="rv">Indul a dzsem. Nem ismered az akkordokat.</h2>
-    <p class="lead rv">Megérkezel egy dzsemre. A zenészek belekezdenek egy darabba, és csak az akkordjait kapod meg: Bm, G, D, A. Nem tudod, milyen hangnemben játszanak. Nyisd meg a Gyors Jamet (Játék › Improvizálás): néhány kattintással tudod, melyik skálán játssz, és a Neotone-od is be tud állni.</p>
-    <div class="jam-etapes">
-      <article class="tr-carte jam-etape rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/hu/jam-accords.webp" alt="Gyors Jam, „Nem ismerem”: a Bm, G, D, A akkordok sorrendben beírva, a dúr és moll akkordok rácsa fölött, és „A hangnem megtalálása” gomb." loading="lazy" width="1600" height="1002"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">1</span><p class="tr-outil">Gyors Jam · Nem ismerem</p><b>Beírod az akkordokat</b><p>Ahogy megkapod őket, sorrendben: megérinted őket a rácson, vagy begépeled. Nincs szükség elméletre.</p></div></article>
-      <article class="tr-carte jam-etape rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/hu/jam-tonalite.webp" alt="Az eredmény: „Ezeknek az akkordoknak a hangneme: B természetes moll”, „Minden akkordod ennek a skálának a része”, minden akkord a fokával, és a többi lehetséges olvasat, D-dúr és A-dúr." loading="lazy" width="1600" height="554"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">2</span><p class="tr-outil">🔎 A hangnem megtalálása</p><b>Az alkalmazás megtalálja a hangnemet</b><p>Itt h-moll (B természetes moll): mind a négy akkord a skála része. A többi lehetséges olvasatot is megmutatja.</p></div></article>
-      <article class="tr-carte jam-etape sans-image rv" data-a="g"><div class="tr-texte"><span class="jam-num" aria-hidden="true">3</span><p class="tr-outil">⚡ Indulhatunk!</p><b>A Neotone-od a megfelelő skálán</b><p>Az alkalmazás elhelyezi az akkordokat a hangszereden, és elmenti a darabot a darabjaid közé. Ha a Neotone-odról hangok hiányoznak, egyedi skálát javasol ehhez a darabhoz, a hangnemében, a saját skáládhoz nem nyúl. A Neotone Connexionnel küldöd át a Neotone-odra.</p><a class="tr-lien" href="#neo-lien">Irány a Neotone Connexion</a></div></article>
-    </div>
-    <figure class="neo-capture jam-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/hu/jam-tonalites.webp" alt="Gyors Jam, „Ismerem a hangnemet”: a 12 hangnem színesen, és a skálatípusok: Dúr, Természetes moll, Harmonikus moll, Melodikus moll." loading="lazy" width="1600" height="730"></button><figcaption>Megadják a hangnemet? Válaszd ki: 12 hangnem, dúrban vagy háromféle mollban.<small class="tr-mention">Képernyőképek az alkalmazásról, ahogy megjelenik.</small></figcaption></figure>
-  </div>
-</section>
 
 <section id="neo-part" class="neo">
   <div class="w">
     <div class="neo-deux">
       <div>
-        <p class="sur rv">Valójában hány skálán játszol?</p>
-        <h2 class="rv">Amikor a hangok helyet cserélnek, nem tévedsz el?</h2>
-        <p class="lead rv">Én eltévedtem. A Neotone-on skálát váltasz, és az út eltűnik: a kéz keres, a fej telítődik. Ez a kognitív káosz. Így aztán visszatérünk az ismert skálákhoz, és a hangszer, amely bármit le tudna játszani, csak egy kis részét játssza.</p>
+        <p class="sur rv">Az elektronikus handpan kihívása</p>
+        <h2 class="rv">Minden betöltött skálánál elveszítettem a fogódzóimat.</h2>
+        <p class="lead rv">Amikor megkaptam a Neotone-omat, el voltam ragadtatva: minden skála, minden hangnemben. Aztán betöltöttem egy második skálát. A kezem oda ment, ahol az előző hang volt… és a hang már nem volt ott.</p>
+        <p class="lead rv">Minden új skála elmozdítja a hangokat. Amit a kezed megtanult, már nem érvényes: keresel, habozol, a fejed túlterhelődik. Ezt neveztem el <b>kognitív káosznak</b>. Így azt tesszük, amit mindenki: visszatérünk ahhoz a két-három skálához, amit ismerünk, és a hangszer, amely mindent tudna játszani, csak egy kis részét játssza.</p>
         <blockquote class="rv">„Az ujjaid alatt a hangok soha nem ugyanazok kétszer.”</blockquote>
       </div>
-      <figure class="neo-capture rv" data-a="d"><img src="/handpan-app/img/c28/neotone-logique-mains.webp" alt="Az appban egy Neotone Mutant Logika módban: a kezek az akkordot játsszák, alattuk a hét fok színesen." loading="lazy" width="1600" height="990"><figcaption>Szól az akkord: a kezek mutatják a mozdulatot.</figcaption></figure>
+      <figure class="bonhomme perdu rv" data-a="d"><svg viewBox="0 0 300 260" role="img" aria-labelledby="bh-t"><title id="bh-t">Egy kis figura körülnéz: a színes hangok szanaszét szóródtak.</title>
+<line class="bh-chemin" x1="52" y1="232" x2="248" y2="232" stroke="#c8a866" stroke-width="2" stroke-dasharray="4 6"/>
+<g fill="none" stroke="#f4ebd9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150 116v58"/><path d="M150 174l-22 46M150 174l22 46"/><path d="M150 132l-34-28M150 132l34-28"/>
+</g>
+<g class="bh-tete"><circle cx="150" cy="92" r="23" fill="#0b0d17" stroke="#f4ebd9" stroke-width="5"/>
+<circle cx="142" cy="88" r="3" fill="#f4ebd9"/><circle cx="158" cy="88" r="3" fill="#f4ebd9"/>
+<path class="bh-moue" d="M140 103q5-5 10 0t10 0" fill="none" stroke="#f4ebd9" stroke-width="3" stroke-linecap="round"/>
+<path class="bh-sourire" d="M140 100q10 9 20 0" fill="none" stroke="#f4ebd9" stroke-width="3" stroke-linecap="round"/></g>
+<g class="bh-q" fill="#c8a866" font-family="Fraunces,Georgia,serif" font-weight="700"><text x="100" y="62" font-size="30">?</text><text x="186" y="48" font-size="24">?</text><text x="206" y="86" font-size="20">?</text></g>
+<g><circle class="bh-point" r="9" fill="#EF4444" transform="translate(40 40)"/><circle class="bh-point" r="9" fill="#F97316" transform="translate(250 60)"/><circle class="bh-point" r="9" fill="#EAB308" transform="translate(60 190)"/><circle class="bh-point" r="9" fill="#22C55E" transform="translate(262 182)"/><circle class="bh-point" r="9" fill="#38BDF8" transform="translate(150 24)"/><circle class="bh-point" r="9" fill="#5050FF" transform="translate(22 118)"/><circle class="bh-point" r="9" fill="#EB00FF" transform="translate(280 122)"/></g>
+</svg><figcaption>Én, minden új skálánál.</figcaption></figure>
+    </div>
+    <div class="chaos rv" data-chaos data-compteur="{i} / {n}" data-legende-c="Fogódzó nélkül: a skála megváltozott, a hangok is. Hová lett az akkordod?" data-legende-l="Logika mód: skálát váltasz, a fogódzóid a helyükön maradnak.">
+      <div class="chaos-cadre">
+        <figure data-etat="c" data-premier><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/chaos-1.webp" alt="Az appban egy Neotone egy első skálával: a hangok a helyükön." loading="lazy" width="1600" height="1000"></button><figcaption>Fogódzó nélkül: egy skála…</figcaption></figure>
+        <figure data-etat="c"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/chaos-2.webp" alt="Ugyanaz a Neotone skálaváltás után: a hangok máshová kerültek." loading="lazy" width="1600" height="1000"></button><figcaption>Egy másik skála: minden elmozdult.</figcaption></figure>
+        <figure data-etat="c"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/chaos-3.webp" alt="Egy harmadik skála: a hangok megint máshová kerültek." loading="lazy" width="1600" height="1000"></button><figcaption>És még egy.</figcaption></figure>
+        <figure data-etat="l" data-premier><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/logique-1.webp" alt="A Neotone Logika módban: a fokok színesen, mindegyik a helyén." loading="lazy" width="1600" height="1000"></button><figcaption>Logika mód: a fogódzók maradnak.</figcaption></figure>
+        <figure data-etat="l"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/logique-2.webp" alt="A Neotone Logika módban egy másik hangnemben: a színek és a helyek ugyanazok." loading="lazy" width="1600" height="1000"></button><figcaption>Másik hangnem, ugyanazok a helyek.</figcaption></figure>
+      </div>
+      <div class="chaos-cmd js-seul"><button type="button" class="bouton-js chaos-change">⟳ Skálaváltás</button><button type="button" class="interrupteur chaos-logique" role="switch" aria-checked="false"><span class="rail" aria-hidden="true"></span>Logika mód</button></div>
+      <p class="chaos-legende js-seul" aria-live="polite"></p>
+      <p class="tr-mention" style="text-align:center">Képernyőképek az appról, ahogy a képernyőn megjelenik.</p>
     </div>
     <div class="neo-jauge rv" aria-label="Amennyit a Neotone-odból kihasználsz, fogódzó nélkül és az appal">
       <div><span>Fogódzó nélkül</span><i style="--p:.14"></i><small>a skálák, amelyeket már ismersz</small></div>
       <div><span>Az appal</span><i style="--p:1"></i><small>az egész hangszer, átláthatóan</small></div>
     </div>
-    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Megnézem színesben a Neotone-omat</a><p class="rassure">Az első hónap ingyenes. A Neotone csatlakoztatása ingyenes marad.</p></div>
   </div>
 </section>
 
 <section id="neo-repere" class="neo">
   <div class="w">
-    <p class="sur rv">Amit javaslok neked</p>
+    <p class="sur rv">A megoldás, amit megépítettem</p>
     <p class="neo-grand rv">A Logika mód</p>
     <h2 class="rv">Játéklogika a dúr és moll skálákhoz.</h2>
     <p class="lead rv">Semmit sem kell újratanulnod, amikor hangnemet váltasz.</p>
@@ -942,34 +975,45 @@ html,body{overflow-x:clip}
       </div>
     </div>
     <figure class="neo-capture moyen rv"><img src="/handpan-app/img/c28/neotone-logique-7-degres.webp" alt="A Logika mód egy Neotone Mutanton: a hét fok sora, mindegyik a saját színében: Egyensúly, Lendület, Kaland, Ellazulás, Feszültség, Nosztalgia, Rejtély." loading="lazy" width="1600" height="990"><figcaption>Egyensúly, Lendület, Kaland, Ellazulás, Feszültség, Nosztalgia, Rejtély.</figcaption></figure>
-    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Kipróbálom a Logika módot</a><p class="rassure">Az első hónap ingyenes. A Neotone csatlakoztatása ingyenes marad.</p></div>
-  </div>
-</section>
-
-<section id="neo-constellations" class="neo">
-  <div class="w">
-    <p class="sur rv">Az akkordok megjegyzése</p>
-    <h2 class="rv">A csillagképek különféle típusai.</h2>
-    <p class="lead rv">Minden akkord csillagképként rajzolódik ki: látod az alakját, aztán az útját, aztán a kezeket.</p>
-    <div class="neo-traces">
+    <div class="honnete rv" id="neo-constellations">
+      <h3>Amit a Logika mód nem csinál</h3>
+      <p>Lefedi <b>az összes dúr és moll skálát, minden hangnemben</b>. Nem helyettesít minden skálát: a pentaton skálák, a Pygmy és a saját skáláid megtartják a saját helyeiket.</p>
+      <p>Ezeknél az app megmutatja az <b>akkordjaik konstellációit</b>: látod a formát, aztán az utat, aztán a kezeket. Kinyomtathatod őket kottaként vagy kártyaként, és megjegyezheted őket.</p>
+      <div class="neo-traces">
       <figure class="rv" data-a="g"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-fermee.webp" alt="Az V. fok, Feszültség (a-moll) akkordja zárt csillagképként egy Neotone-on" loading="lazy"><figcaption><b>Zárt</b>Az akkord alakja, egyetlen pillantással.</figcaption></figure>
       <figure class="rv"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-ouverte.webp" alt="Ugyanez az akkord nyitott csillagképként, Neotone" loading="lazy"><figcaption><b>Nyitott</b>A hangok útja, hogy lásd a mozgást.</figcaption></figure>
       <figure class="rv" data-a="d"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-mains.webp" alt="Ugyanez az akkord a kezek útjával, Neotone" loading="lazy"><figcaption><b>Kezek</b>Melyik kéz, melyik hang: olvasod a játékodat.</figcaption></figure>
     </div>
+    </div>
+    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Kipróbálom a Logika módot</a><p class="rassure">Az első hónap ingyenes. A Neotone csatlakoztatása ingyenes marad.</p></div>
   </div>
 </section>
 
-<section id="neo-lien" class="neo">
+<section id="neo-voix" class="neo">
   <div class="w">
-    <p class="sur rv">Az app és a Neotone-od</p>
-    <p class="neo-grand rv">Neotone Connexion</p>
-    <h2 class="rv">A Neotone-od és az app, valós időben szinkronban.</h2>
-    <p class="lead rv">Az appban előkészíted a skáláidat, és azok átkerülnek a Neotone-odra. És mindig látod, mi van betöltve.</p>
-        <div class="neo-carrousel rv" data-carrousel aria-roledescription="körforgó" aria-label="Neotone Connexion, fülről fülre">
-      <div class="nc-onglets" role="tablist"><button type="button" role="tab" aria-selected="true" data-i="0">① Állapot<i></i></button><button type="button" role="tab" aria-selected="false" data-i="1">② Memóriák (Quick Load)<i></i></button><button type="button" role="tab" aria-selected="false" data-i="2">③ Skálák<i></i></button><button type="button" role="tab" aria-selected="false" data-i="3">③ Skálák · duplikátumok<i></i></button><button type="button" role="tab" aria-selected="false" data-i="4">④ Felvételek<i></i></button></div>
-      <div class="nc-cadre"><img src="/handpan-app/img/neotone-v2/hu/connexion-etat.webp" alt="Az Állapot fül: a megjelenített handpan, az utoljára ismert skála, a wifi, az USB és a kamarahang." width="1955" height="1222" style="object-position:0% 0" class=on loading="eager"><img src="/handpan-app/img/neotone-v2/hu/connexion-quickload-glisser.webp" alt="A handpan rajza, minden zónán a memória nevével: ráhúzol egy skálát, és az lecseréli a zóna memóriáját." width="1108" height="779" style="object-fit:contain;background:#1c1f2a" loading="lazy"><img src="/handpan-app/img/neotone-v2/hu/connexion-synchro.webp" alt="A Skálák fül: balra az app, jobbra a hangszer, a Szinkronizálás gomb mindkét irányban." width="1916" height="1198" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/hu/connexion-doublons.webp" alt="Két azonos skála egymás mellett: kiválasztod, melyik maradjon és milyen néven." width="1510" height="944" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/hu/connexion-enregistrements.webp" alt="A Felvételek fül: a mappák, a felvételek listája, meghallgatás, letöltés, rendszerezés." width="1916" height="1198" style="object-position:0% 0" loading="lazy"></div>
-      <div class="nc-textes" aria-live="polite"><p data-i="0" class=on>A Neotone-odra betöltött skála, a kamarahangja, a kapcsolat: játék előtt tudod, hol tartasz.</p><p data-i="1">Vizuális Quick Load: megfogsz egy skálát, és ráejted a handpanod egyik zónájára. Kattintás, ráejtés. Készíts egy Quick Loadot a koncertre, egyet az órára, és egyetlen mozdulattal válts közöttük.</p><p data-i="2">A skáláid az appban és a Neotone-fiókodban, mindkét irányban szinkronizálva. Ami az egyik oldalon hiányzik, átkerül a másikról.</p><p data-i="3">Ugyanazok a hangok, ugyanazok az oktávok, ugyanaz a kamarahang: az app megtalálja a másolatokat. Kiválasztod, melyik maradjon, a többi beleolvad.</p><p data-i="4">Amit a Neotone-od felvett: meghallgatás, letöltés, mappákba rendezés. És egy MIDI-fájl, amelyet a Neotone-od játszik le.</p></div>
+    <p class="sur rv">Az igény · énekelni játék közben</p>
+    <h2 class="rv">A hangod és a handpanod egymás útjában állnak.</h2>
+    <p class="cas-voix rv">„Amikor énekelek, a handpanom elnyomja a hangomat: ugyanazokban a hangokban vagyunk.”</p>
+    <p class="lead rv">A Logika mód három elrendezésben létezik. A hangok elhelyezése nem mozdul: csak az oktáv változik. Helyet hagysz a hangodnak, vagy egy másik hangszernek.</p>
+    <div class="tess rv" data-tess>
+      <div class="tess-choix" role="group" aria-label="A három elrendezés">
+        <button type="button" data-d="profond" aria-pressed="true" data-texte="&lt;b&gt;🌑 Mély&lt;/b&gt;, &lt;span class=&quot;note&quot; data-n=&quot;C&quot; data-o=&quot;2&quot;&gt;C2&lt;/span&gt;-től &lt;span class=&quot;note&quot; data-n=&quot;G&quot; data-o=&quot;4&quot;&gt;G4&lt;/span&gt;-ig: a handpanod lemegy a mélybe. Szabadon hagyja a magasat a &lt;b&gt;magas hangoknak&lt;/b&gt;.">🌑 Mély</button>
+        <button type="button" data-d="brillant" aria-pressed="false" data-texte="&lt;b&gt;☀️ Fényes&lt;/b&gt;, &lt;span class=&quot;note&quot; data-n=&quot;C&quot; data-o=&quot;3&quot;&gt;C3&lt;/span&gt;-tól &lt;span class=&quot;note&quot; data-n=&quot;G&quot; data-o=&quot;5&quot;&gt;G5&lt;/span&gt;-ig: a handpanod felmegy a magasba. Szabadon hagyja a mélyet a &lt;b&gt;mély hangoknak&lt;/b&gt;.">☀️ Fényes</button>
+        <button type="button" data-d="ample" aria-pressed="false" data-texte="&lt;b&gt;🌈 Tág&lt;/b&gt;, &lt;span class=&quot;note&quot; data-n=&quot;C&quot; data-o=&quot;2&quot;&gt;C2&lt;/span&gt;-től &lt;span class=&quot;note&quot; data-n=&quot;G&quot; data-o=&quot;5&quot;&gt;G5&lt;/span&gt;-ig, egy réssel a 4. oktávban: a &lt;b&gt;középfekvésű hangok&lt;/b&gt; helye.">🌈 Tág</button>
+      </div>
+      <div class="tess-schema" aria-hidden="true">
+        <span class="lbl">A handpanod</span><div class="tess-piste tess-pan"><i style="left:0;width:72.1%"></i></div>
+        <span class="lbl">Szabad hely a hangodnak</span><div class="tess-piste tess-voix"><i style="left:72.1%;width:27.9%"></i></div>
+        <div class="tess-axe"><span style="left:0%"><span class="note" data-n="C" data-o="2">C2</span></span><span style="left:27.9%"><span class="note" data-n="C" data-o="3">C3</span></span><span style="left:55.8%"><span class="note" data-n="C" data-o="4">C4</span></span><span style="left:83.7%"><span class="note" data-n="C" data-o="5">C5</span></span><span style="left:100%"><span class="note" data-n="G" data-o="5">G5</span></span></div>
+      </div>
+      <p class="tess-texte" aria-live="polite"><b>🌑 Mély</b>, <span class="note" data-n="C" data-o="2">C2</span>-től <span class="note" data-n="G" data-o="4">G4</span>-ig: a handpanod lemegy a mélybe. Szabadon hagyja a magasat a <b>magas hangoknak</b>.</p>
     </div>
+    <div class="voix-usages">
+      <article class="rv" data-a="g"><b>A hangod, vagy egy másik hangszer</b><p>Minden elrendezés felszabadít egy frekvenciatartományt. A hangod, egy furulya vagy egy hegedű ott elfér anélkül, hogy a handpanoddal küzdene.</p></article>
+      <article class="rv" data-a="d"><b>Két handpan ugyanazon a skálán</b><p>Válasszatok mindketten más elrendezést: ugyanazt a skálát játsszátok, két különböző oktávban, és a két handpanotok kiegészíti egymást.</p></article>
+    </div>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/dispositions.webp" alt="Az elrendezés kiválasztása az appban: Mély, Fényes és Tág." loading="lazy" width="1600" height="1000"></button><figcaption>Az elrendezés kiválasztása, az appban.</figcaption></figure>
+    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Kipróbálom a Logika módot</a><p class="rassure">Az első hónap ingyenes. A Neotone csatlakoztatása ingyenes marad.</p></div>
   </div>
 </section>
 
@@ -979,22 +1023,181 @@ html,body{overflow-x:clip}
     <p class="neo-grand rv">A Hangatlasz</p>
     <h2 class="rv">Ne skálaneveket magolj. Utazz.</h2>
     <p class="lead rv">Amara, Kurd, Hijaz… Ezek a nevek nem árulják el, mit fogsz érezni. Az Atlaszban a világ egy régiójából indulsz. Minden skálát egy mondatban mesél el neked, meghallgatod, és már ott is van a handpanodon, abban a hangnemben, amelyet választasz.</p>
-    <figure class="neo-capture at-vue rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/hu/vue.webp" alt="A Hangatlasz az alkalmazásban, klasszikus nézet: a Kelta régió, az Amara skála D-ben, a mondata („A legnépszerűbb skála. Természetes, folyékony és nosztalgikus, mint az eső.”) és a Zenei demó gomb; balra az Amara a handpanon, a Dm, F, Am akkordokkal." loading="lazy" width="1600" height="730"></button><figcaption>Kelta, Amara D-ben: a skála már a handpanon van, az akkordjai közvetlenül alatta.<small class="tr-mention">Hangatlasz, klasszikus nézet. Képernyőképek az alkalmazásról, ahogy megjelenik.</small></figcaption></figure>
+    <figure class="neo-capture at-vue rv"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/atlas/fr/vue.webp" alt="A Hangatlasz az appban, klasszikus nézet: a D Kurd skála, a magyarázó mondata és a Zenei demó gomb; balra a skála a handpanon, az akkordjaival." loading="lazy" width="1600" height="730"></button><figcaption><span class="note" data-n="D">D</span> Kurd, a handpan legismertebb skálája: már a hangszeren, az akkordjai közvetlenül alatta.<small class="tr-mention">Hangatlasz, klasszikus nézet (Felfedezés › Hangatlasz). Képernyőképek az appról, ahogy a képernyőn megjelenik.</small></figcaption></figure>
     <div class="at-voyage" data-at-voyage>
       <div class="at-tete rv"><h3>Öt állomás, a világ nyolc régiójából</h3><div class="at-fleches"><button type="button" class="at-fleche" data-at="-1" aria-label="Előző régió"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="at-fleche" data-at="1" aria-label="Következő régió"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
       <ol class="at-rail" tabindex="0" aria-label="A Hangatlasz régiói">
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/hu/celtique.webp" alt="A Hangatlasz, Kelta régió: a Amara D-ben skála, a hangjai, a magyarázó mondata, a jellege és a Zenei demó gomb." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Kelta<span>Amara D-ben</span></p><b>Ködös erdők és régi legendák</b><p>Itt él az Amara, a skála, amelyről mindenki beszél. Az Atlasz egyszerűen elmondja, milyen: természetes, folyékony, nosztalgikus, mint az eső.</p><p class="at-gammes">Amara · Celtic Major · Dorian · Aeolian · B‑Mourn</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/hu/orient.webp" alt="A Hangatlasz, Kelet régió: a Hijaz A-ban skála, a hangjai, a magyarázó mondata, a jellege és a Zenei demó gomb." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Kelet<span>Hijaz A-ban</span></p><b>A sivatag meleg szelei</b><p>A Hijaz és két, félhangnyira lévő hangja: igéző feszültség, a flamenco és a Kelet színeivel.</p><p class="at-gammes">Hijaz · Hijaz Kar · Romanian Hijaz · Maqam Rast · Maqam Nahawand</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/hu/afrique.webp" alt="A Hangatlasz, Afrika régió: a Pygmy F-ben skála, a hangjai, a magyarázó mondata, a jellege és a Zenei demó gomb." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Afrika<span>Pygmy F-ben</span></p><b>A föld ritmusai</b><p>A Pygmy lágy és földes, az aka nép többszólamú énekei ihlették. Öt hang, és már indul is a transz.</p><p class="at-gammes">Pygmy · Low Pygmy · Ashakiran · Saladin · Equinox</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/hu/japon.webp" alt="A Hangatlasz, Japán régió: a Hirajoshi E-ben skála, a hangjai, a magyarázó mondata, a jellege és a Zenei demó gomb." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Japán<span>Hirajoshi E-ben</span></p><b>Zen kertek, koto és cseresznyevirág</b><p>A Hirajoshi, a koto klasszikus skálája: elegáns, visszafogott, öt hang, amely teret hagy a csendnek.</p><p class="at-gammes">Akebono · Kokin‑Joshi · Iwato · Hirajoshi · Sakura</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/hu/iles.webp" alt="A Hangatlasz, Szigetek régió: a Sabye G-ben skála, a hangjai, a magyarázó mondata, a jellege és a Zenei demó gomb." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Szigetek<span>Sabye G-ben</span></p><b>Kék lagúna, nyitott horizont</b><p>A Sabye maga a tiszta remény: fényes, légies, határozottan pozitív. Szabályos hangközök, súrlódás nélkül.</p><p class="at-gammes">Sabye · Jibuk · Paradise · Voyager · Lydian</p></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/hu/celtique.webp" alt="A Hangatlasz, Kelta régió: a Amara D-ben skála, a hangjai, a magyarázó mondata, a jellege és a Zenei demó gomb." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Kelta<span>Amara <span class="note" data-n="D">D</span>-ben</span></p><b>Ködös erdők és régi legendák</b><p>Itt él az Amara, a skála, amelyről mindenki beszél. Az Atlasz egyszerűen elmondja, milyen: természetes, folyékony, nosztalgikus, mint az eső.</p><p class="at-gammes">Amara · Celtic Major · Dorian · Aeolian · B‑Mourn</p><button type="button" class="bouton-js at-ecoute" data-g="amara" data-k="D" data-stop="■ Állj" aria-pressed="false" hidden><span class="lib">▶ A hangjai meghallgatása</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/hu/orient.webp" alt="A Hangatlasz, Kelet régió: a Hijaz A-ban skála, a hangjai, a magyarázó mondata, a jellege és a Zenei demó gomb." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Kelet<span>Hijaz <span class="note" data-n="A">A</span>-ban</span></p><b>A sivatag meleg szelei</b><p>A Hijaz és két, félhangnyira lévő hangja: igéző feszültség, a flamenco és a Kelet színeivel.</p><p class="at-gammes">Hijaz · Hijaz Kar · Romanian Hijaz · Maqam Rast · Maqam Nahawand</p><button type="button" class="bouton-js at-ecoute" data-g="hijaz" data-k="A" data-stop="■ Állj" aria-pressed="false" hidden><span class="lib">▶ A hangjai meghallgatása</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/hu/afrique.webp" alt="A Hangatlasz, Afrika régió: a Pygmy F-ben skála, a hangjai, a magyarázó mondata, a jellege és a Zenei demó gomb." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Afrika<span>Pygmy <span class="note" data-n="F">F</span>-ben</span></p><b>A föld ritmusai</b><p>A Pygmy lágy és földes, az aka nép többszólamú énekei ihlették. Öt hang, és már indul is a transz.</p><p class="at-gammes">Pygmy · Low Pygmy · Ashakiran · Saladin · Equinox</p><button type="button" class="bouton-js at-ecoute" data-g="pygmy" data-k="F" data-stop="■ Állj" aria-pressed="false" hidden><span class="lib">▶ A hangjai meghallgatása</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/hu/japon.webp" alt="A Hangatlasz, Japán régió: a Hirajoshi E-ben skála, a hangjai, a magyarázó mondata, a jellege és a Zenei demó gomb." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Japán<span>Hirajoshi <span class="note" data-n="E">E</span>-ben</span></p><b>Zen kertek, koto és cseresznyevirág</b><p>A Hirajoshi, a koto klasszikus skálája: elegáns, visszafogott, öt hang, amely teret hagy a csendnek.</p><p class="at-gammes">Akebono · Kokin‑Joshi · Iwato · Hirajoshi · Sakura</p><button type="button" class="bouton-js at-ecoute" data-g="hirajoshi" data-k="E" data-stop="■ Állj" aria-pressed="false" hidden><span class="lib">▶ A hangjai meghallgatása</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/hu/iles.webp" alt="A Hangatlasz, Szigetek régió: a Sabye G-ben skála, a hangjai, a magyarázó mondata, a jellege és a Zenei demó gomb." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Szigetek<span>Sabye <span class="note" data-n="G">G</span>-ben</span></p><b>Kék lagúna, nyitott horizont</b><p>A Sabye maga a tiszta remény: fényes, légies, határozottan pozitív. Szabályos hangközök, súrlódás nélkül.</p><p class="at-gammes">Sabye · Jibuk · Paradise · Voyager · Lydian</p><button type="button" class="bouton-js at-ecoute" data-g="sabye" data-k="G" data-stop="■ Állj" aria-pressed="false" hidden><span class="lib">▶ A hangjai meghallgatása</span></button></div></li>
       </ol>
+    </div>
+    <div class="at-jeu rv" data-atlas-jeu data-titre="{k} {g}" data-titre-min="0" data-tonalite="Hangnem" hidden>
+      <h3>Rajtad a sor: egy régió, egy skála, egy hangnem</h3>
+      <p>Koppints egy régióra a skáláiért, majd a virág egy hangjára a hangnemváltáshoz. A ▶ hangról hangra lejátssza a skálát, a legmélyebbtől a legmagasabbig, majd vissza.</p>
+      <div class="aj-grille">
+        <div class="aj-fleur" role="group" aria-label="A tizenkét hangnem"><div class="aj-coeur" aria-hidden="true"><b></b><small>a középső hang</small></div></div>
+        <div>
+          <p class="aj-titre">Régiók</p><ul class="aj-regions" aria-label="Régiók"><li><button type="button" data-r="celtic" data-k="D" data-gammes="amara,celtic_major,dorian,aeolian,b_mourn" aria-pressed="false">Kelta</button></li><li><button type="button" data-r="orient" data-k="A" data-gammes="hijaz,hijaz_kar,romanian_hijaz,maqam_rast,maqam_nahawand" aria-pressed="false">Kelet</button></li><li><button type="button" data-r="africa" data-k="F" data-gammes="pygmy,low_pygmy,ashakiran,saladin,equinox" aria-pressed="false">Afrika</button></li><li><button type="button" data-r="japan" data-k="E" data-gammes="akebono,kokin_joshi,iwato,hirajoshi,sakura" aria-pressed="false">Japán</button></li><li><button type="button" data-r="islands" data-k="G" data-gammes="sabye,jibuk,paradise,voyager,lydian" aria-pressed="false">Szigetek</button></li><li><button type="button" data-r="space" data-k="D" data-gammes="kurd,astral,mystic,cosmos,moon" data-defaut aria-pressed="false">Űr</button></li></ul>
+          <p class="aj-titre">Skálák</p><ul class="aj-gammes" aria-label="A régió skálái"></ul>
+          <div class="aj-sel"><b aria-live="polite"></b><ol class="aj-notes" aria-label="A skála hangjai"></ol>
+            <div class="aj-cmd"><button type="button" class="bouton-js plein aj-jouer" data-play="▶ A skála meghallgatása" data-stop="■ Állj" aria-pressed="false"><span class="lib">▶ A skála meghallgatása</span></button><button type="button" class="bouton-js aj-lent" aria-pressed="false">🐢 Lassabban</button></div>
+            <p class="aj-mention">Hangok: az app handpan-mintái. A skála egy oktávban, ahogy az Atlaszban szerepel.</p></div>
+        </div>
+      </div>
     </div>
     <div class="at-gestes">
       <div class="rv" data-a="g"><h3 class="at-sous">Három mozdulat, és a skála a tiéd</h3><ol class="at-etapes"><li><span class="jam-num" aria-hidden="true">1</span><div><b>Megérteni</b><p>A név alatt egy mondat elmondja a skála jellemét. Utána a természetét, dúr vagy moll, és azt, ami különlegessé teszi.</p></div></li><li><span class="jam-num" aria-hidden="true">2</span><div><b>Meghallgatni</b><p>A „✨ Zenei demó” egy rövid, 15–25 másodperces darabot játszik, a skála stílusában írva.</p></div></li><li><span class="jam-num" aria-hidden="true">3</span><div><b>A saját hangnemedben játszani</b><p>Érintsd meg a középső hangot: a tizenkét hangnem virágként nyílik ki. Választasz, és a skála azonnal a handpanodon van, az akkordjaival együtt.</p></div></li></ol></div>
       <figure class="neo-capture at-fleur rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/hu/tonalite.webp" alt="A hangnem kiválasztása a Hangatlaszban: a tizenkét hang színesen, virágként elrendezve az aktuális hangnem, a D körül." loading="lazy" width="1000" height="464"></button><figcaption>A tizenkét hangnem, virágként a középső hang körül.</figcaption></figure>
     </div>
-    <div class="at-neotone rv"><b>És a Neotone-odon?</b><p>A Studio csomag Neotone Connexion funkciójával az „⚡ A skála betöltése a Neotone-omra” gomb a hangszeredre küldi: számolj egy-két perccel. Előbb meghallgatnád? „Próbáld ki az alkalmazás hangjaival”: az USB-n csatlakoztatott Neotone-od indítóként szolgál, és az alkalmazás játssza a skálát.</p><a class="tr-lien" href="#neo-lien">Irány a Neotone Connexion</a></div>
+    <div class="at-neotone rv"><b>És a Neotone-odon?</b><p>Az Atlaszban, elektronikus módban két út van. Hogy azonnal halld: „🎧 Próbáld ki az alkalmazás hangjaival” – a Neotone-od megtartja a skáláját, és az app azt játssza, amelyiket kipróbálod. Hogy a tiéd legyen: „⚡ A skála betöltése a Neotone-omra”, egy kattintással, számolj kb. egy perccel. Mindkettő a Neotone Connexionön keresztül megy, a Studio csomagban.</p><a class="tr-lien" href="#neo-essayer">Skála kipróbálása betöltés nélkül</a></div>
+  </div>
+</section>
+
+<section id="neo-essayer" class="neo">
+  <div class="w">
+    <p class="sur rv">Az igény · egy skála kipróbálása</p>
+    <h2 class="rv">Betölteni egy skálát, csak hogy kipróbáld? Minden alkalommal egy perc várakozás.</h2>
+    <p class="cas-voix rv">„Betöltöm, várok, játszom harminc másodpercig… nem tetszik. És kezdhetem elölről.”</p>
+    <p class="lead rv">A „🎧 Próbáld ki az alkalmazás hangjaival” funkcióval azonnal hallod. A Neotone-od megtartja a skáláját: indítóként szolgál, és az app a saját hangjával játssza azt a skálát, amelyet kipróbálsz.</p>
+    <div class="gain rv"><div><span>⚡ Betöltés a kipróbáláshoz</span><b>≈ 1 perc</b><small>skálánként. Tíz skála: kb. tíz perc várakozás.</small></div><div class="vite"><span>🎧 Kipróbálás az app hangjaival</span><b>Azonnal</b><small>Várakozás nélkül váltasz egyik skáláról a másikra.</small></div></div>
+    <ol class="cas-etapes">
+      <li class="rv" data-a="g"><span class="num" aria-hidden="true">1</span><b>Csatlakoztasd a Neotone-od</b><p>USB-n. Megtartja a rá betöltött skálát, semmi sem kerül átküldésre.</p></li>
+      <li class="rv"><span class="num" aria-hidden="true">2</span><b>Válassz skálát az Atlaszban</b><p>Elektronikus módban koppints a „🎧 Próbáld ki az alkalmazás hangjaival” gombra.</p></li>
+      <li class="rv" data-a="d"><span class="num" aria-hidden="true">3</span><b>Üss</b><p>Minden megütött helyen az app a kipróbált skála azon a helyen lévő hangját játssza. Egy megfelelő nélküli hely néma marad.</p></li>
+    </ol>
+    <div class="cas-alerte rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v5M12 18v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><p><b>Némítsd le a Neotone-od.</b> Ha van hangszórója, a saját hangját is játssza: vedd le a hangerejét vagy húzd ki a jack csatlakozót, hogy csak a kipróbált skálát halld.</p></div>
+    <div class="essai-demo rv" data-essai data-pad="Hely" hidden>
+      <b>Az elv, nyolc helyen</b>
+      <p>Ugyanazok a helyek, két skála. Koppints egy helyre, majd válts skálát.</p>
+      <div class="ed-mode" role="group" aria-label="A megszólaló skála"><button type="button" class="bouton-js" data-g="kurd" data-k="D" aria-pressed="true">A Neotone-ra betöltve: <span class="note" data-n="D">D</span> Kurd</button><button type="button" class="bouton-js" data-g="hijaz" data-k="A" aria-pressed="false">🎧 Kipróbálva: <span class="note" data-n="A">A</span> Hijaz</button></div>
+      <ul class="ed-pads" aria-label="Helyek"></ul>
+      <p class="aj-mention">Az elv illusztrációja, nem képernyőkép az appról: itt a helyek mélytől magasig vannak rendezve. A Neotone-odon a saját elrendezése számít.</p>
+    </div>
+    <p class="note-studio rv">Ehhez az apphoz kapcsolt Neotone-fiók és a Studio csomag kell (vagy a Neotone-vásárlóknak fenntartott hozzáférés).</p>
+  </div>
+</section>
+
+<section id="neo-lien" class="neo">
+  <div class="w">
+    <p class="sur rv">Az app és a Neotone-od</p>
+    <p class="neo-grand rv">Neotone Connexion</p>
+    <h2 class="rv">A Neotone-od és az app, valós időben szinkronban.</h2>
+    <p class="lead rv">Az appban előkészíted a skáláidat, és azok átkerülnek a Neotone-odra. És mindig látod, mi van betöltve.</p>
+        <div class="cas-bloc">
+      <h3 class="rv">A memóriáid, végre láthatóan</h3>
+      <div class="cas-pb rv"><span class="cas-etiq">A probléma</span><p>A hivatalos weboldalon minden memóriahely egy hatalmas legördülő lista. Semmi vizuális: lehetetlen egy pillantással látni, mi hol van.</p></div>
+      <div class="cas-sol rv"><span class="cas-etiq">A megoldás</span><p>A <b>vizuális Quick Load</b>: a skáláidat ráhúzod és ráejted a hangszered rajzára. 18 memória (1–9 a külső koszorún, 11–19 belül) és több készlet: egy a koncertre, egy az órára. Minden skála neve megjelenik a rajzon, körbeírva vagy rövidítve.</p></div>
+      <div class="cas-cote">
+        <figure class="moins rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/dh-officiel-liste.webp" alt="A hivatalos Neotone weboldal: egy memóriahelyhez egy hosszú, legördülő skálalista." loading="lazy" width="1200" height="1012"></button><figcaption><b>A hivatalos weboldal</b>Helyenként egy legördülő lista.</figcaption></figure>
+        <figure class="rv" data-a="d"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/quickload-noms.webp" alt="A vizuális Quick Load az appban: minden skála neve a hangszer rajza körül, helyről helyre." loading="lazy" width="1600" height="1000"></button><figcaption><b>A vizuális Quick Load</b>Az összes memóriád egy pillantással.</figcaption></figure>
+      </div>
+      <div class="cas-cote">
+        <figure class="rv" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/quickload-glisser-avant.webp" alt="A vizuális Quick Load húzásra készen: balra a hangszer rajza, minden zónán a memória nevével, jobbra a skálák listája; egy buborék jelzi, hogy ezt a skálát egy memóriára húzhatod." loading="lazy" width="1600" height="446"></button><figcaption><b>Húzd és ejtsd</b>Megfogsz egy skálát, és egy helyre ejted.</figcaption></figure>
+        <figure class="rv" data-a="d"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/quickload-abrege.webp" alt="A skálák nevei rövidítve, közvetlenül a rajz helyein." loading="lazy" width="1110" height="1116"></button><figcaption><b>Rövidített nevek</b>A rajz tele is átlátható marad.</figcaption></figure>
+      </div>
+      <p class="cas-note rv">Egy memória lejátszásához magán a Neotone-on hívod elő: a kupola, majd a hang. Számolj kb. 25 másodperccel.</p>
+    </div>
+    <div class="cas-bloc">
+      <h3 class="rv">A Neotone-od és az app, mindig egyetértésben</h3>
+      <div class="cas-pb rv"><span class="cas-etiq">A probléma</span><p>Egy skála az appban készült, egy másik a hangszeren lett beállítva: hamar nem tudod, melyik hol van.</p></div>
+      <div class="cas-sol rv"><span class="cas-etiq">A megoldás</span><p>A szinkronizálás <b>mindkét irányban</b> működik: ami az egyik oldalon hiányzik, átmegy a másikra. Egy skála betöltése az appból a Neotone-odra pedig: egy kattintás, kb. egy perc.</p></div>
+      <div class="cas-cote">
+        <figure class="rv" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/synchro-vers-app.webp" alt="Folyamatban lévő szinkronizálás, skálák a Neotone-ról az appba." loading="lazy" width="1600" height="1000"></button><figcaption><b>A Neotone-ról az appba</b>A hangszer skálái megérkeznek az appba.</figcaption></figure>
+        <figure class="rv" data-a="d"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/synchro-vers-neotone.webp" alt="Folyamatban lévő szinkronizálás, skálák az appból a Neotone-ra." loading="lazy" width="1600" height="1000"></button><figcaption><b>Az appból a Neotone-ra</b>Az app skálái átkerülnek a hangszerre.</figcaption></figure>
+      </div>
+    </div>
+    <h3 class="cas-bloc rv" style="font:600 22px/1.25 var(--serif);color:var(--creme);text-align:center">A teljes Neotone Connexion, fülről fülre</h3>
+    <div class="neo-carrousel rv" data-carrousel aria-roledescription="körforgó" aria-label="Neotone Connexion, fülről fülre">
+      <div class="nc-onglets" role="tablist"><button type="button" role="tab" aria-selected="true" data-i="0">① Állapot<i></i></button><button type="button" role="tab" aria-selected="false" data-i="1">② Memóriák (Quick Load)<i></i></button><button type="button" role="tab" aria-selected="false" data-i="2">③ Skálák<i></i></button><button type="button" role="tab" aria-selected="false" data-i="3">③ Skálák · duplikátumok<i></i></button><button type="button" role="tab" aria-selected="false" data-i="4">④ Felvételek<i></i></button></div>
+      <div class="nc-cadre"><img src="/handpan-app/img/neotone-v2/hu/connexion-etat.webp" alt="Az Állapot fül: a megjelenített handpan, az utoljára ismert skála, a wifi, az USB és a kamarahang." width="1955" height="1222" style="object-position:0% 0" class=on loading="eager"><img src="/handpan-app/img/neotone-v2/hu/connexion-quickload-glisser.webp" alt="A handpan rajza, minden zónán a memória nevével: ráhúzol egy skálát, és az lecseréli a zóna memóriáját." width="1108" height="779" style="object-fit:contain;background:#1c1f2a" loading="lazy"><img src="/handpan-app/img/neotone-v2/hu/connexion-synchro.webp" alt="A Skálák fül: balra az app, jobbra a hangszer, a Szinkronizálás gomb mindkét irányban." width="1916" height="1198" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/hu/connexion-doublons.webp" alt="Két azonos skála egymás mellett: kiválasztod, melyik maradjon és milyen néven." width="1510" height="944" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/hu/connexion-enregistrements.webp" alt="A Felvételek fül: a mappák, a felvételek listája, meghallgatás, letöltés, rendszerezés." width="1916" height="1198" style="object-position:0% 0" loading="lazy"></div>
+      <div class="nc-textes" aria-live="polite"><p data-i="0" class=on>A Neotone-odra betöltött skála, a kamarahangja, a kapcsolat: játék előtt tudod, hol tartasz.</p><p data-i="1">Vizuális Quick Load: megfogsz egy skálát, és ráejted a handpanod egyik zónájára. Kattintás, ráejtés. Készíts egy Quick Loadot a koncertre, egyet az órára, és egyetlen mozdulattal válts közöttük.</p><p data-i="2">A skáláid az appban és a Neotone-fiókodban, mindkét irányban szinkronizálva. Ami az egyik oldalon hiányzik, átkerül a másikról.</p><p data-i="3">Ugyanazok a hangok, ugyanazok az oktávok, ugyanaz a kamarahang: az app megtalálja a másolatokat. Kiválasztod, melyik maradjon, a többi beleolvad.</p><p data-i="4">Amit a Neotone-od felvett: meghallgatás, letöltés, mappákba rendezés. És egy MIDI-fájl, amelyet a Neotone-od játszik le.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="neo-jam" class="neo">
+  <div class="w">
+    <p class="sur rv">Dzsemen</p>
+    <h2 class="rv">Indul a dzsem. Nem ismered az akkordokat.</h2>
+    <p class="lead rv">Megérkezel egy dzsemre. A zenészek belekezdenek egy darabba, és csak az akkordjait kapod meg: <span class="note" data-n="B" data-s="m">Bm</span>, <span class="note" data-n="G">G</span>, <span class="note" data-n="D">D</span>, <span class="note" data-n="A">A</span>. Nem tudod, milyen hangnemben játszanak. Nyisd meg a Gyors Jamet (Játék › Improvizálás): néhány kattintással tudod, melyik skálán játssz, és a Neotone-od is be tud állni.</p>
+    <div class="jam-etapes">
+      <article class="tr-carte jam-etape rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/hu/jam-accords.webp" alt="Gyors Jam, „Nem ismerem”: a Bm, G, D, A akkordok sorrendben beírva, a dúr és moll akkordok rácsa fölött, és „A hangnem megtalálása” gomb." loading="lazy" width="1600" height="1002"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">1</span><p class="tr-outil">Gyors Jam · Nem ismerem</p><b>Beírod az akkordokat</b><p>Ahogy megkapod őket, sorrendben: megérinted őket a rácson, vagy begépeled. Nincs szükség elméletre.</p></div></article>
+      <article class="tr-carte jam-etape rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/hu/jam-tonalite.webp" alt="Az eredmény: „Ezeknek az akkordoknak a hangneme: B természetes moll”, „Minden akkordod ennek a skálának a része”, minden akkord a fokával, és a többi lehetséges olvasat, D-dúr és A-dúr." loading="lazy" width="1600" height="554"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">2</span><p class="tr-outil">🔎 A hangnem megtalálása</p><b>Az alkalmazás megtalálja a hangnemet</b><p>Itt h-moll (B természetes moll): mind a négy akkord a skála része. A többi lehetséges olvasatot is megmutatja.</p></div></article>
+      <article class="tr-carte jam-etape sans-image rv" data-a="g"><div class="tr-texte"><span class="jam-num" aria-hidden="true">3</span><p class="tr-outil">⚡ Indulhatunk!</p><b>A Neotone-od a megfelelő skálán</b><p>Az alkalmazás elhelyezi az akkordokat a hangszereden, és elmenti a darabot a darabjaid közé. Ha a Neotone-odról hangok hiányoznak, egyedi skálát javasol ehhez a darabhoz, a hangnemében, a saját skáládhoz nem nyúl. A Neotone Connexionnel küldöd át a Neotone-odra.</p><a class="tr-lien" href="#neo-lien">Irány a Neotone Connexion</a></div></article>
+    </div>
+    <figure class="neo-capture jam-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/hu/jam-tonalites.webp" alt="Gyors Jam, „Ismerem a hangnemet”: a 12 hangnem színesen, és a skálatípusok: Dúr, Természetes moll, Harmonikus moll, Melodikus moll." loading="lazy" width="1600" height="730"></button><figcaption>Megadják a hangnemet? Válaszd ki: 12 hangnem, dúrban vagy háromféle mollban.<small class="tr-mention">Képernyőképek az alkalmazásról, ahogy megjelenik.</small></figcaption></figure>
+  </div>
+</section>
+
+<section id="neo-chanson" class="neo">
+  <div class="w">
+    <p class="sur rv">Az igény · a saját dalod játszása</p>
+    <h2 class="rv">Megvannak az akkordok és a dalszöveg. Egy olvasható kotta hiányzik.</h2>
+    <p class="cas-voix rv">„Megtalálom egy dal akkordjait az interneten. De a handpanomon nem tudom, hol játsszam őket, sem azt, melyik szónál váltsak.”</p>
+    <p class="lead rv">A „Az ÉN dalom játszása” funkcióban beilleszted az akkordokat és a szöveget. Az app a megfelelő szavakra teszi az akkorddiagramokat, megtalálja a verzéket és a refréneket, és megnyitja a kottatartót a játékhoz. Neotone-on a diagramok a Logika elrendezést követik.</p>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/chanson-formulaire.webp" alt="„A dalom játszása a handpanomon”, Az én darabom lépés: a mező, ahová az akkordokat a szöveg fölé illeszted, egy versszak- és refrénpéldával; mellette Fájl feltöltése és Gyors jam." loading="lazy" width="1600" height="1098"></button><figcaption>Az app űrlapja: az akkordokat a szöveg fölé illeszted, jelölve a versszakokat és a refréneket, ahogy a példában.<small class="tr-mention">Képernyőkép az appból, ahogy megjelenik (itt franciául).</small></figcaption></figure>
+    <ol class="cas-etapes">
+      <li class="rv" data-a="g"><span class="num" aria-hidden="true">1</span><b>Beilleszted</b><p>Az akkordokat és a szöveget, bárhonnan is származnak.</p></li>
+      <li class="rv"><span class="num" aria-hidden="true">2</span><b>Az app rendez</b><p>A diagramok a megfelelő szavakon, a verzék és a refrének megtalálva.</p></li>
+      <li class="rv" data-a="d"><span class="num" aria-hidden="true">3</span><b>Játszol</b><p>A kottatartónál: a dal halad, te énekelsz és játszol.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="neo-partition" class="neo">
+  <div class="w">
+    <p class="sur rv">Az igény · nyomot hagyni, megjegyezni az akkordokat</p>
+    <h2 class="rv">Amit nem látsz, azt hamar elfelejted.</h2>
+    <p class="lead rv">A kottaszerkesztő képekben írja le a darabodat. Öt nézet: az akkordsor, a hangszer egyedül, a teljes kotta, a dal szöveggel és diagramokkal, vagy a rács. PDF-be vagy PNG-be exportálod, tintatakarékos opcióval.</p>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/partition-editeur.webp" alt="Az app kottaszerkesztője: egy darab az akkorddiagramjaival." loading="lazy" width="1600" height="1000"></button><figcaption>A kottaszerkesztő.</figcaption></figure>
+    <div class="cas-bloc">
+      <h3 class="rv">Az akkordkártyák</h3>
+      <p class="rv">Nyomtatva vagy a képernyőn: kártyáról kártyára a telefonodon, asztalra kiterítve iPaden vagy számítógépen. Megnézed az akkordot, eljátszod, megfordítod a kártyát.</p>
+      <div class="neo-deux" style="margin-top:22px;align-items:start">
+        <figure class="cas-un rv" style="margin:0" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/cartes.webp" alt="Az app akkordkártyái, asztalra kiterítve." loading="lazy" width="1600" height="1000"></button><figcaption>Az akkordkártyák, az appban.</figcaption></figure>
+        <div class="rv" data-a="d"><p style="color:var(--creme);font-weight:700">Próbáld ki: fordítsd meg a kártyákat</p><p style="color:var(--creme2);font-size:15px">Példa: a <span class="note" data-n="D">D</span> Kurd akkordjai. A hátoldalon az akkord hangjai.</p><ul class="cartes-jeu"><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="A kártya megfordítása"><span class="face recto"><span class="note" data-n="D" data-s="m">Dm</span><small>↻</small></span><span class="face verso"><span class="note" data-n="D">D</span> · <span class="note" data-n="F">F</span> · <span class="note" data-n="A">A</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="A kártya megfordítása"><span class="face recto"><span class="note" data-n="F">F</span><small>↻</small></span><span class="face verso"><span class="note" data-n="F">F</span> · <span class="note" data-n="A">A</span> · <span class="note" data-n="C">C</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="A kártya megfordítása"><span class="face recto"><span class="note" data-n="G" data-s="m">Gm</span><small>↻</small></span><span class="face verso"><span class="note" data-n="G">G</span> · <span class="note" data-n="Bb">Bb</span> · <span class="note" data-n="D">D</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="A kártya megfordítása"><span class="face recto"><span class="note" data-n="A" data-s="m">Am</span><small>↻</small></span><span class="face verso"><span class="note" data-n="A">A</span> · <span class="note" data-n="C">C</span> · <span class="note" data-n="E">E</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="A kártya megfordítása"><span class="face recto"><span class="note" data-n="Bb">Bb</span><small>↻</small></span><span class="face verso"><span class="note" data-n="Bb">Bb</span> · <span class="note" data-n="D">D</span> · <span class="note" data-n="F">F</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="A kártya megfordítása"><span class="face recto"><span class="note" data-n="C">C</span><small>↻</small></span><span class="face verso"><span class="note" data-n="C">C</span> · <span class="note" data-n="E">E</span> · <span class="note" data-n="G">G</span></span></button></li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="neo-entrainer" class="neo">
+  <div class="w">
+    <p class="sur rv">Az igény · egyedül fejlődni</p>
+    <h2 class="rv">Egyedül senki sem mondja meg, hogy jó hang volt-e. Sem azt, hogy ütemben voltál-e.</h2>
+    <p class="lead rv">Csatlakoztatott Neotone-nal a „Gyakorlás” MIDI-n hallja minden ütésedet. Semmi „nagyjából”: a hang jó, vagy az app megmondja, melyiket várta.</p>
+    <div class="cas-cote">
+      <figure class="rv" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/entrainer.webp" alt="Gyakorlás: a hét fok sorozata a handpanen, a 3D kezekkel; alul Hallgasd, Ismételd és Játszd ütemben, a tempó 85 BPM a − és a + között." loading="lazy" width="1600" height="950"></button><figcaption><b>Hallgasd, ismételd, játszd ütemben</b>A három lépés, és a tempó kéznél.</figcaption></figure>
+      <figure class="rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/m-entrainer-juste-ou-faux.webp" alt="Gyakorlás csatlakoztatott Neotone-nal: az app USB-n hallja a Neotone-t, a játszandó hangok számozva a handpanon, és egy rossz hang után megjelenik: „Ez kellett: F#3”." loading="lazy" width="1600" height="1000"></button><figcaption><b>Jó vagy rossz, az app tudja</b>Rossz hang? Megmondja, melyik kellett volna.</figcaption></figure>
+    </div>
+    <ul class="cas-liste rv">
+      <li><b>Hallgasd → Ismételd → Játszd ütemben</b>: három lépés minden gyakorlathoz.</li>
+      <li><b>Beszámolás</b> a kezdés előtt, <b>dobos vagy metronóm</b>, ami visz.</li>
+      <li><b>A tempó</b> egy mozdulattal állítható, − és + gombbal.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="neo-rythmes" class="neo">
+  <div class="w">
+    <p class="sur rv">Az igény · a ritmus</p>
+    <h2 class="rv">Ismered a skáláidat. De a ritmusaid körbe-körbe járnak.</h2>
+    <p class="lead rv">A Ritmus és poliritmus (béta) és a Ritmusatlasz segítségével a világ minden tájáról tanulhatsz ritmusokat, közvetlenül a handpanodon, a saját hangjaival.</p>
+    <div class="compteurs rv"><div><b data-compte="165">165</b><span>ritmus</span></div><div><b data-compte="22">22</b><span>régió a világból</span></div></div>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/rythme-atlas.webp" alt="Az app Ritmusatlasza: a ritmusok a világ régiói szerint rendezve." loading="lazy" width="1600" height="1000"></button><figcaption>A Ritmusatlasz: egy ritmus, a régiója, és a handpanod hangjaival játszod.</figcaption></figure>
+    <div class="cas-bloc">
+      <h3 class="rv">Automatikus gyorsítás</h3>
+      <p class="rv">A Ritmus és poliritmusban az <b>⏩ Automatikus gyorsítás</b> játék közben emeli a tempót: alapból +5 BPM minden 4 ütemben, 160 BPM-ig. Mindhárom érték állítható. A ritmusszerkesztőben és a gyakorlatkészítőben is megtalálod.</p>
+      <div class="accel rv" data-accel data-depart="80" data-plafond="100" hidden>
+        <div class="accel-bpm" aria-live="off"><b>80</b><small>BPM</small></div>
+        <div class="accel-mesures" aria-hidden="true"></div>
+        <div class="chaos-cmd"><button type="button" class="bouton-js accel-go" data-play="▶ A gyorsítás megtekintése" data-stop="■ Állj" aria-pressed="false"><span class="lib">▶ A gyorsítás megtekintése</span></button></div>
+        <p>Illusztráció: 80-ról 100 BPM-re, +5 minden 4 ütemben. Az appban a lépés, az ütemek száma és a felső határ állítható.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1025,16 +1228,20 @@ html,body{overflow-x:clip}
   <div class="w">
     <div class="neo-deux">
       <div>
-        <p class="sur rv">Több Neotone</p>
-        <h2 class="rv">Az összes Neotone-od egyetlen fiókban.</h2>
-        <p class="lead rv">Mindegyik a saját skáláival. Két hangszer együtt pedig olyan akkordokat játszik, amelyeket egyikük sem tud egyedül.</p>
+        <p class="sur rv">Az igény · kettesben játszani</p>
+        <h2 class="rv">Két handpannal hamar egymás hangjaira léptek.</h2>
+        <p class="lead rv">Az app megmutatja, hogyan egészíti ki egymást két hangszer. És az összes Neotone-od elfér egyetlen fiókban, mindegyik a saját skáláival.</p>
       </div>
       <div class="media rv" data-a="d"><video src="/handpan-app/img/v/duo-acoustique-neotone.mp4" poster="/handpan-app/img/v/duo-acoustique-neotone.webp" muted loop playsinline preload="none" data-auto aria-label="Egy Neotone egy akusztikus handpan mellett az appban"></video></div>
     </div>
     <div class="neo-cartes trois">
-      <article class="rv" data-a="g"><b>Két Neotone</b><p>Ugyanazokon a helyeken, félhangnyi vagy tercnyi eltolással. A duó-memóriáid elmentve.</p></article>
-      <article class="rv"><b>Az akusztikus handpanod és a Neotone-od</b><p>Az app ráírja a Neotone-ra azt a skálát, amely az akusztikusból hiányzik. Így a Neotone lesz az aduásza.</p></article>
-      <article class="rv" data-a="d"><b>Több handpan körülötted</b><p>Az app kiszámolja az elrendezést, az ujjrendet és az arpeggiókat.</p></article>
+      <article class="rv" data-a="g"><b>Két Neotone</b><p>Ugyanazok a helyek, félhanggal, egész hanggal vagy terccel eltolva: kérdés-felelet játékhoz. A „Betöltés a két Neotone-omra” mindkét skálát elküldi.</p></article>
+      <article class="rv"><b>Az akusztikus handpanod és a Neotone-od</b><p>A vegyes duó iránytűje az akusztikus handpanodból indul ki: az app a Neotone-ra írja azt a skálát, amely kiegészíti. Így a Neotone lesz az aduásza.</p></article>
+      <article class="rv" data-a="d"><b>A duó akkordjai</b><p>„A duó akkordjainak felfedése” megmutatja azokat, amelyeket egyik hangszer sem játszik egyedül.</p></article>
+    </div>
+    <div class="cas-cote">
+      <figure class="rv" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/duo-neotone.webp" alt="Két Neotone az appban, egymás mellett, egymást kiegészítő skálákkal." loading="lazy" width="1600" height="1000"></button><figcaption><b>Két Neotone</b>Egymás mellett, egymást kiegészítő skálákkal.</figcaption></figure>
+      <figure class="rv" data-a="d"><button type="button" class="zoom-img"><!-- TODO captures hu --><img src="/handpan-app/img/neotone-v2/cas/fr/reveler-duo.webp" alt="„A duó akkordjainak felfedése”: az akkordok, amelyeket a két hangszer együtt játszik." loading="lazy" width="1600" height="1000"></button><figcaption><b>A duó akkordjainak felfedése</b>Amit együtt játszotok, és nem egyedül.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -1089,6 +1296,7 @@ html,body{overflow-x:clip}
         </ul>
         <p class="st-groupe">Neotone Connexion</p>
         <ul class="neo-liste">
+          <li>🎧 Egy Atlasz-skála kipróbálása az app hangjaival, betöltés nélkül</li>
           <li>A betöltött skála, a kamarahangja, a kapcsolat: játék előtt tudod, hol tartasz</li>
           <li>A vizuális Quick Load: megfogsz egy skálát, és ráejted a handpanodra</li>
           <li>A skáláid mindkét irányban szinkronizálva, a duplikátumok felderítve</li>

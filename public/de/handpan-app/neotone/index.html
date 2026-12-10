@@ -843,10 +843,13 @@ html,body{overflow-x:clip}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Welche Neotone?","acceptedAnswer":{"@type":"Answer","text":"Der Neotone¹ und der Neotone Mutant. Und jedes MIDI-Instrument."}},{"@type":"Question","name":"Brauche ich Studio, um meinen Neotone zu verbinden?","acceptedAnswer":{"@type":"Answer","text":"Nein. Ihn per USB oder MIDI zu verbinden ist kostenlos, mit deinem Spiel in Echtzeit und den Übungen, um deine Tonleitern zu lernen. Studio schaltet die Neotone-Verbindung, den Logik-Modus und die Duos frei."}},{"@type":"Question","name":"Auf welchem Gerät?","acceptedAnswer":{"@type":"Answer","text":"Am Computer oder Tablet, in deinem Browser. Auf einem Handy ist der Bildschirm zu klein, um deine Handpan und ihre Akkorde gut zu sehen. Auf iPhone und iPad verhindert Apple, dass Browser ein per USB angeschlossenes Instrument empfangen: Um eine digitale Handpan zu verbinden, öffne die App in Web MIDI Browser, kostenlos im App Store."}},{"@type":"Question","name":"Ich habe auch eine akustische Handpan.","acceptedAnswer":{"@type":"Answer","text":"Die App sieht beide zusammen: Das ist das Hybrid-Duo, in Studio. Und deine akustische Handpan bekommt alles Kostenlose der App."}},{"@type":"Question","name":"Und wenn ich aufhöre?","acceptedAnswer":{"@type":"Answer","text":"Deine Karte wird bei der Anmeldung abgefragt, aber vor Ende des Gratismonats wird nichts abgebucht. Danach kündigst du, wann du willst, zum Folgemonat."}},{"@type":"Question","name":"Ich hatte nie Musiktheorie.","acceptedAnswer":{"@type":"Answer","text":"Du fängst mit den Farben und den Emotionen an. Die Theorie kommt, wenn du danach fragst."}}]}</script>
 <script src="/rv.js" defer></script>
 <style>/* drapeaux de langue (repris de /handpan-app/ le 08/12/2026 ; cible de 44 px au doigt) */.drapeaux{display:flex;align-items:center;margin:-12px -7px -12px auto;flex:none}.drapeaux a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:8px;opacity:.7;transition:opacity .2s,transform .2s}.drapeaux a:hover,.drapeaux a:focus-visible{opacity:1;transform:translateY(-1px)}.drapeaux a:focus-visible{outline:2px solid var(--creme);outline-offset:-2px}.drapeaux svg{display:block;width:30px;height:20px;border-radius:4px;overflow:hidden;outline:1px solid rgba(244,235,217,.25)}.drapeaux a[aria-current]{opacity:1}.drapeaux a[aria-current] svg{outline:2px solid var(--or);outline-offset:2px}@media(max-width:860px){.site-menu .drapeaux{margin:-6px 0 -8px -7px}}@media(max-width:420px){.drapeaux svg{width:24px;height:16px}}</style>
+<script>document.documentElement.classList.add('avec-js')</script>
+<link rel="stylesheet" href="/handpan-app/neotone-assets/neotone-cas.css">
+<script src="/handpan-app/neotone-assets/neotone-cas.js" defer></script>
 </head>
 <body>
 <canvas id="ciel"></canvas>
-<header class="site-menu"><a class="site-nom" href="/de/">David Lesage</a><nav aria-label="Website-Menü"><a href="/de/">Start</a><a href="/de/neotone/">Der Neotone</a><a href="/de/yishama/">Yishama</a><a href="/de/boutique/">Shop</a><a href="/de/cours/">Unterricht</a><a href="/en/handpan-app/" aria-current="page">Handpan Constellation Studio</a><a href="/de/blog/">Blog</a><a href="/de/showroom/">Showroom</a><a href="/de/a-propos/">Über mich</a><a href="/de/contact/">Kontakt</a></nav><div class="drapeaux" role="navigation" aria-label="Sprache"><a href="/handpan-app/neotone/" hreflang="fr" lang="fr" data-lang-pick="fr" title="Français" aria-label="Français"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg></a><a href="/en/handpan-app/neotone/" hreflang="en" lang="en" data-lang-pick="en" title="English" aria-label="English"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg></a><a href="/es/handpan-app/neotone/" hreflang="es" lang="es" data-lang-pick="es" title="Español" aria-label="Español"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#aa151b"/><rect y=".5" width="3" height="1" fill="#f1bf00"/></svg></a><a href="/de/handpan-app/neotone/" hreflang="de" lang="de" data-lang-pick="de" title="Deutsch" aria-label="Deutsch" aria-current="true"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#000"/><rect y=".667" width="3" height=".667" fill="#dd0000"/><rect y="1.333" width="3" height=".667" fill="#ffce00"/></svg></a><a href="/hu/handpan-app/neotone/" hreflang="hu" lang="hu" data-lang-pick="hu" title="Magyar" aria-label="Magyar"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#477050"/><rect width="3" height="1.333" fill="#fff"/><rect width="3" height=".667" fill="#ce2939"/></svg></a><a href="/zh/handpan-app/neotone/" hreflang="zh" lang="zh" data-lang-pick="zh" title="中文" aria-label="中文"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#de2910"/><polygon points="5,2 5.9,4.8 8.9,4.8 6.5,6.5 7.4,9.3 5,7.6 2.6,9.3 3.5,6.5 1.1,4.8 4.1,4.8" fill="#ffde00"/><polygon points="11,1 11.4,2.2 12.7,2.2 11.7,2.9 12.1,4.1 11,3.4 9.9,4.1 10.3,2.9 9.3,2.2 10.6,2.2" fill="#ffde00"/><polygon points="13,4 13.4,5.2 14.7,5.2 13.7,5.9 14.1,7.1 13,6.4 11.9,7.1 12.3,5.9 11.3,5.2 12.6,5.2" fill="#ffde00"/><polygon points="13,8 13.4,9.2 14.7,9.2 13.7,9.9 14.1,11.1 13,10.4 11.9,11.1 12.3,9.9 11.3,9.2 12.6,9.2" fill="#ffde00"/><polygon points="11,11 11.4,12.2 12.7,12.2 11.7,12.9 12.1,14.1 11,13.4 9.9,14.1 10.3,12.9 9.3,12.2 10.6,12.2" fill="#ffde00"/></svg></a></div></header>
+<header class="site-menu"><a class="site-nom" href="/de/">David Lesage</a><nav aria-label="Website-Menü"><a href="/de/">Start</a><a href="/de/neotone/">Der Neotone</a><a href="/de/yishama/">Yishama</a><a href="/de/boutique/">Shop</a><a href="/de/cours/">Unterricht</a><a href="/en/handpan-app/" aria-current="page">Handpan Constellation Studio</a><a href="/de/blog/">Blog</a><a href="/de/showroom/">Showroom</a><a href="/de/a-propos/">Über mich</a><a href="/de/contact/">Kontakt</a></nav><button type="button" class="notation-bascule" data-notation hidden aria-pressed="false" aria-label="Noten als Do Re Mi oder als C D E anzeigen"><span data-v="s">Do Ré Mi</span><span data-v="l">A B C</span></button><div class="drapeaux" role="navigation" aria-label="Sprache"><a href="/handpan-app/neotone/" hreflang="fr" lang="fr" data-lang-pick="fr" title="Français" aria-label="Français"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg></a><a href="/en/handpan-app/neotone/" hreflang="en" lang="en" data-lang-pick="en" title="English" aria-label="English"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg></a><a href="/es/handpan-app/neotone/" hreflang="es" lang="es" data-lang-pick="es" title="Español" aria-label="Español"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#aa151b"/><rect y=".5" width="3" height="1" fill="#f1bf00"/></svg></a><a href="/de/handpan-app/neotone/" hreflang="de" lang="de" data-lang-pick="de" title="Deutsch" aria-label="Deutsch" aria-current="true"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#000"/><rect y=".667" width="3" height=".667" fill="#dd0000"/><rect y="1.333" width="3" height=".667" fill="#ffce00"/></svg></a><a href="/hu/handpan-app/neotone/" hreflang="hu" lang="hu" data-lang-pick="hu" title="Magyar" aria-label="Magyar"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#477050"/><rect width="3" height="1.333" fill="#fff"/><rect width="3" height=".667" fill="#ce2939"/></svg></a><a href="/zh/handpan-app/neotone/" hreflang="zh" lang="zh" data-lang-pick="zh" title="中文" aria-label="中文"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#de2910"/><polygon points="5,2 5.9,4.8 8.9,4.8 6.5,6.5 7.4,9.3 5,7.6 2.6,9.3 3.5,6.5 1.1,4.8 4.1,4.8" fill="#ffde00"/><polygon points="11,1 11.4,2.2 12.7,2.2 11.7,2.9 12.1,4.1 11,3.4 9.9,4.1 10.3,2.9 9.3,2.2 10.6,2.2" fill="#ffde00"/><polygon points="13,4 13.4,5.2 14.7,5.2 13.7,5.9 14.1,7.1 13,6.4 11.9,7.1 12.3,5.9 11.3,5.2 12.6,5.2" fill="#ffde00"/><polygon points="13,8 13.4,9.2 14.7,9.2 13.7,9.9 14.1,11.1 13,10.4 11.9,11.1 12.3,9.9 11.3,9.2 12.6,9.2" fill="#ffde00"/><polygon points="11,11 11.4,12.2 12.7,12.2 11.7,12.9 12.1,14.1 11,13.4 9.9,14.1 10.3,12.9 9.3,12.2 10.6,12.2" fill="#ffde00"/></svg></a></div></header>
 <main>
 
 <section id="hero" class="scene anim">
@@ -866,6 +869,26 @@ html,body{overflow-x:clip}
   </div>
 </section>
 
+<section id="neo-besoins" class="neo">
+  <div class="w">
+    <p class="sur rv">Jedes Werkzeug antwortet auf ein Bedürfnis</p>
+    <h2 class="rv">Welches ist deins?</h2>
+    <ul class="besoins rv">
+      <li><a href="#neo-part"><span>✦</span>Mit jeder Tonleiter verliere ich die Orientierung</a></li>
+      <li><a href="#neo-voix"><span>✦</span>Ich singe beim Spielen</a></li>
+      <li><a href="#neo-atlas"><span>✦</span>Ich will Tonleitern entdecken</a></li>
+      <li><a href="#neo-essayer"><span>✦</span>Eine Tonleiter zum Ausprobieren laden dauert</a></li>
+      <li><a href="#neo-lien"><span>✦</span>Ich sehe meine Speicher nicht</a></li>
+      <li><a href="#neo-jam"><span>✦</span>Eine Jam, und ich kenne die Akkorde nicht</a></li>
+      <li><a href="#neo-chanson"><span>✦</span>Ich will mein Lied spielen</a></li>
+      <li><a href="#neo-partition"><span>✦</span>Ich will mir meine Akkorde merken</a></li>
+      <li><a href="#neo-entrainer"><span>✦</span>Ich übe allein</a></li>
+      <li><a href="#neo-rythmes"><span>✦</span>Meine Rhythmen drehen sich im Kreis</a></li>
+      <li><a href="#neo-plusieurs"><span>✦</span>Ich spiele zu zweit</a></li>
+    </ul>
+  </div>
+</section>
+
 <section id="neo-temps-reel" class="neo">
   <div class="w">
     <p class="sur rv">Per USB angeschlossen</p>
@@ -873,7 +896,7 @@ html,body{overflow-x:clip}
     <p class="lead rv">Schließ deinen Neotone per USB an: Jeder Anschlag kommt in dem Moment in der App an, in dem du spielst. Kein Mikrofon, keine Fehler, keine Verzögerung.</p>
     <figure class="neo-capture tr-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/tu-frappes-la-main-3d-frappe.webp" alt="Links die Illustration eines Neotone aus Holz, auf dem eine Zone angeschlagen wird; rechts die App live: Derselbe Ton leuchtet auf und die 3D-Hand schlägt ihn an." loading="lazy" width="1600" height="660"></button><figcaption>Du schlägst einen Ton an: Im selben Moment schlägt die 3D-Hand der App denselben an.<small class="tr-mention">Die linke Hälfte mit der Beschriftung „Ton Neotone“ ist eine Illustration. Die rechte Hälfte ist die App, wie sie auf dem Bildschirm erscheint (hier auf Französisch).</small></figcaption></figure>
     <div class="tr-duo">
-      <article class="tr-carte rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/m-entrainer-juste-ou-faux.webp" alt="Üben mit angeschlossenem Neotone: Die App hört den Neotone per USB, die zu spielenden Töne sind auf der Handpan nummeriert, und nach einem falschen Ton erscheint „Gebraucht wurde: F#3“." loading="lazy" width="1600" height="1000"></button><div class="tr-texte"><p class="tr-outil">Üben</p><b>Richtig oder falsch: Die App weiß es</b><p>Ein richtiger Anschlag bestätigt den Ton und geht zum nächsten. Bei einem falschen Anschlag sagt dir die App, welcher Ton gebraucht wurde, und wartet.</p></div></article>
+      <article class="tr-carte rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/mains-3d.webp" alt="Die 3D-Hände der App schlagen auf der Handpan den Ton an, der gerade auf dem Neotone gespielt wurde." loading="lazy" width="1600" height="660"></button><div class="tr-texte"><p class="tr-outil">Die 3D-Hände</p><b>Deine Gesten, auf dem Bildschirm</b><p>Bei jedem Schlag spielen die 3D-Hände der App denselben Ton, im selben Moment. Du siehst die Geste, nicht nur den Ton.</p></div></article>
       <article class="tr-carte portrait rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/pluie-de-notes-handpan-hero.webp" alt="Notenregen: Die Töne fallen bis zur Linie „Jetzt“ auf die Handpan zu, und „Perfekt!“ würdigt einen rechtzeitig gespielten Ton." loading="lazy" width="1080" height="1520"></button><div class="tr-texte"><p class="tr-outil">Notenregen / Handpan Hero</p><b>Wie bei Guitar Hero</b><p>Die Töne fallen, du spielst sie im richtigen Moment. Jeder Anschlag wird bewertet: richtig, zu früh, zu spät oder falscher Ton.</p></div></article>
     </div>
     <div class="neo-cartes tr-cartes">
@@ -883,42 +906,52 @@ html,body{overflow-x:clip}
     <p class="tr-rassure rv">Mit Chrome, Edge oder Firefox, auf Computer, Tablet oder Android-Smartphone. Noch nicht auf iPhone oder iPad.</p>
   </div>
 </section>
-<section id="neo-jam" class="neo">
-  <div class="w">
-    <p class="sur rv">Bei der Jam</p>
-    <h2 class="rv">Eine Jam beginnt. Du kennst die Akkorde nicht.</h2>
-    <p class="lead rv">Du kommst zu einer Jam. Die Musiker legen mit einem Stück los, und du bekommst nur seine Akkorde: Bm, G, D, A. Du weißt nicht, in welcher Tonart sie spielen. Öffne Schnelle Jam (Spielen › Improvisieren): mit wenigen Klicks weißt du, welche Tonleiter du spielst, und dein Neotone kann mitgehen.</p>
-    <div class="jam-etapes">
-      <article class="tr-carte jam-etape rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/de/jam-accords.webp" alt="Schnelle Jam, „Ich kenne sie nicht.“: die Akkorde Bm, G, D, A der Reihe nach notiert, über dem Raster der Dur- und Mollakkorde, und der Knopf „Die Tonart finden“." loading="lazy" width="1600" height="1002"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">1</span><p class="tr-outil">Schnelle Jam · Ich kenne sie nicht.</p><b>Du notierst die Akkorde</b><p>So, wie man sie dir sagt, in der richtigen Reihenfolge: im Raster antippen oder eintippen. Keine Theorie nötig.</p></div></article>
-      <article class="tr-carte jam-etape rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/de/jam-tonalite.webp" alt="Das Ergebnis: „Diese Akkorde gelten in B natürlicher Moll“, „Alle deine Akkorde sind Teil dieser Tonleiter“, jeder Akkord mit seiner Stufe, und die anderen möglichen Lesarten, D-Dur und A-Dur." loading="lazy" width="1600" height="554"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">2</span><p class="tr-outil">🔎 Die Tonart finden</p><b>Die App findet die Tonart</b><p>Hier h-Moll („B natürlicher Moll“ in der App): alle vier Akkorde gehören zur Tonleiter. Sie zeigt dir auch die anderen möglichen Lesarten.</p></div></article>
-      <article class="tr-carte jam-etape sans-image rv" data-a="g"><div class="tr-texte"><span class="jam-num" aria-hidden="true">3</span><p class="tr-outil">⚡ Los geht’s</p><b>Dein Neotone in der richtigen Tonleiter</b><p>Die App legt die Akkorde auf dein Instrument und speichert das Stück bei deinen Stücken. Fehlen deinem Neotone Töne, schlägt sie eine individuelle Tonleiter für dieses Stück vor, in seiner Tonart, ohne deine eigene Tonleiter anzufassen. Du schickst sie mit der Neotone-Verbindung auf deinen Neotone.</p><a class="tr-lien" href="#neo-lien">Zur Neotone-Verbindung</a></div></article>
-    </div>
-    <figure class="neo-capture jam-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/de/jam-tonalites.webp" alt="Schnelle Jam, „Ich kenne die Tonart“: die 12 Tonarten in Farbe und die Tonleiter-Typen Dur, Natürlicher Moll, Harmonische Molltonart und Melodische Molltonart." loading="lazy" width="1600" height="730"></button><figcaption>Man gibt dir die Tonart vor? Wähl sie aus: 12 Tonarten, in Dur oder in drei Moll-Varianten.<small class="tr-mention">Bildschirmfotos der App, so wie sie angezeigt wird.</small></figcaption></figure>
-  </div>
-</section>
 
 <section id="neo-part" class="neo">
   <div class="w">
     <div class="neo-deux">
       <div>
-        <p class="sur rv">Wie viele Tonleitern spielst du wirklich?</p>
-        <h2 class="rv">Wenn die Töne ihren Platz wechseln, bist du dann nicht verloren?</h2>
-        <p class="lead rv">Ich schon. Auf einem Neotone wechselst du die Tonleiter, und der vertraute Weg ist verschwunden: Die Hand sucht, der Kopf ist überfordert. Das ist kognitives Chaos. Also kehrt man zu den Tonleitern zurück, die man kennt, und das Instrument, das alles spielen konnte, spielt nur noch einen kleinen Teil davon.</p>
+        <p class="sur rv">Die Herausforderung der elektronischen Handpan</p>
+        <h2 class="rv">Mit jeder geladenen Tonleiter verlor ich meine Orientierung.</h2>
+        <p class="lead rv">Als mein Neotone ankam, war ich hingerissen: alle Tonleitern, in allen Tonarten. Dann lud ich eine zweite Tonleiter. Meine Hand ging dorthin, wo der Ton vorher war … und der Ton war nicht mehr da.</p>
+        <p class="lead rv">Jede neue Tonleiter verschiebt die Töne. Was deine Hand gelernt hatte, gilt nicht mehr: Du suchst, du zögerst, der Kopf ist überlastet. Ich habe das <b>kognitives Chaos</b> genannt. Also machen wir es wie alle: Wir kehren zu den zwei oder drei Tonleitern zurück, die wir kennen, und das Instrument, das alles spielen könnte, spielt nur einen kleinen Teil davon.</p>
         <blockquote class="rv">„Die Töne unter deinen Fingern sind nie zweimal dieselben.“</blockquote>
       </div>
-      <figure class="neo-capture rv" data-a="d"><img src="/handpan-app/img/c28/neotone-logique-mains.webp" alt="In der App ein Neotone Mutant im Logik-Modus: Die Hände spielen den Akkord, darunter die sieben Stufen in Farbe." loading="lazy" width="1600" height="990"><figcaption>Der Akkord erklingt: Die Hände zeigen die Bewegung.</figcaption></figure>
+      <figure class="bonhomme perdu rv" data-a="d"><svg viewBox="0 0 300 260" role="img" aria-labelledby="bh-t"><title id="bh-t">Eine kleine Figur schaut sich um: Die farbigen Töne liegen verstreut.</title>
+<line class="bh-chemin" x1="52" y1="232" x2="248" y2="232" stroke="#c8a866" stroke-width="2" stroke-dasharray="4 6"/>
+<g fill="none" stroke="#f4ebd9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150 116v58"/><path d="M150 174l-22 46M150 174l22 46"/><path d="M150 132l-34-28M150 132l34-28"/>
+</g>
+<g class="bh-tete"><circle cx="150" cy="92" r="23" fill="#0b0d17" stroke="#f4ebd9" stroke-width="5"/>
+<circle cx="142" cy="88" r="3" fill="#f4ebd9"/><circle cx="158" cy="88" r="3" fill="#f4ebd9"/>
+<path class="bh-moue" d="M140 103q5-5 10 0t10 0" fill="none" stroke="#f4ebd9" stroke-width="3" stroke-linecap="round"/>
+<path class="bh-sourire" d="M140 100q10 9 20 0" fill="none" stroke="#f4ebd9" stroke-width="3" stroke-linecap="round"/></g>
+<g class="bh-q" fill="#c8a866" font-family="Fraunces,Georgia,serif" font-weight="700"><text x="100" y="62" font-size="30">?</text><text x="186" y="48" font-size="24">?</text><text x="206" y="86" font-size="20">?</text></g>
+<g><circle class="bh-point" r="9" fill="#EF4444" transform="translate(40 40)"/><circle class="bh-point" r="9" fill="#F97316" transform="translate(250 60)"/><circle class="bh-point" r="9" fill="#EAB308" transform="translate(60 190)"/><circle class="bh-point" r="9" fill="#22C55E" transform="translate(262 182)"/><circle class="bh-point" r="9" fill="#38BDF8" transform="translate(150 24)"/><circle class="bh-point" r="9" fill="#5050FF" transform="translate(22 118)"/><circle class="bh-point" r="9" fill="#EB00FF" transform="translate(280 122)"/></g>
+</svg><figcaption>Ich, bei jeder neuen Tonleiter.</figcaption></figure>
+    </div>
+    <div class="chaos rv" data-chaos data-compteur="{i} / {n}" data-legende-c="Ohne Anhaltspunkt: Die Tonleiter hat sich geändert, die Töne auch. Wo ist dein Akkord geblieben?" data-legende-l="Logik-Modus: Du wechselst die Tonleiter, deine Orientierungspunkte bleiben, wo sie sind.">
+      <div class="chaos-cadre">
+        <figure data-etat="c" data-premier><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/chaos-1.webp" alt="In der App ein Neotone mit einer ersten Tonleiter: die Töne an ihren Stellen." loading="lazy" width="1600" height="1000"></button><figcaption>Ohne Anhaltspunkt: eine Tonleiter …</figcaption></figure>
+        <figure data-etat="c"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/chaos-2.webp" alt="Derselbe Neotone nach einem Tonleiterwechsel: Die Töne haben ihren Platz gewechselt." loading="lazy" width="1600" height="1000"></button><figcaption>Eine andere Tonleiter: Alles hat sich bewegt.</figcaption></figure>
+        <figure data-etat="c"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/chaos-3.webp" alt="Eine dritte Tonleiter: Die Töne haben wieder ihren Platz gewechselt." loading="lazy" width="1600" height="1000"></button><figcaption>Und noch eine.</figcaption></figure>
+        <figure data-etat="l" data-premier><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/logique-1.webp" alt="Der Neotone im Logik-Modus: die Stufen in Farben, jede an ihrem Platz." loading="lazy" width="1600" height="1000"></button><figcaption>Logik-Modus: Die Orientierungspunkte bleiben.</figcaption></figure>
+        <figure data-etat="l"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/logique-2.webp" alt="Der Neotone im Logik-Modus in einer anderen Tonart: Farben und Stellen sind dieselben." loading="lazy" width="1600" height="1000"></button><figcaption>Andere Tonart, dieselben Stellen.</figcaption></figure>
+      </div>
+      <div class="chaos-cmd js-seul"><button type="button" class="bouton-js chaos-change">⟳ Tonleiter wechseln</button><button type="button" class="interrupteur chaos-logique" role="switch" aria-checked="false"><span class="rail" aria-hidden="true"></span>Logik-Modus</button></div>
+      <p class="chaos-legende js-seul" aria-live="polite"></p>
+      <p class="tr-mention" style="text-align:center">Screenshots der App, so wie sie auf dem Bildschirm erscheint.</p>
     </div>
     <div class="neo-jauge rv" aria-label="Was du von deinem Neotone spielst, ohne Anhaltspunkt und mit der App">
       <div><span>Ohne Anhaltspunkt</span><i style="--p:.14"></i><small>die Tonleitern, die du schon kennst</small></div>
       <div><span>Mit der App</span><i style="--p:1"></i><small>das ganze Instrument, lesbar</small></div>
     </div>
-    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Meinen Neotone in Farbe sehen</a><p class="rassure">Erster Monat gratis. Deinen Neotone zu verbinden bleibt kostenlos.</p></div>
   </div>
 </section>
 
 <section id="neo-repere" class="neo">
   <div class="w">
-    <p class="sur rv">Was ich dir vorschlage</p>
+    <p class="sur rv">Die Lösung, die ich gebaut habe</p>
     <p class="neo-grand rv">Der Logik-Modus</p>
     <h2 class="rv">Eine Spiellogik für Dur- und Molltonleitern.</h2>
     <p class="lead rv">Du musst nichts neu lernen, wenn du die Tonart wechselst.</p>
@@ -942,34 +975,45 @@ html,body{overflow-x:clip}
       </div>
     </div>
     <figure class="neo-capture moyen rv"><img src="/handpan-app/img/c28/neotone-logique-7-degres.webp" alt="Der Logik-Modus auf einem Neotone Mutant: die Reihe der sieben Stufen, jede in ihrer Farbe: Gleichgewicht, Schwung, Abenteuer, Entspannung, Spannung, Nostalgie, Geheimnis." loading="lazy" width="1600" height="990"><figcaption>Gleichgewicht, Schwung, Abenteuer, Entspannung, Spannung, Nostalgie, Geheimnis.</figcaption></figure>
-    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Den Logik-Modus ausprobieren</a><p class="rassure">Erster Monat gratis. Deinen Neotone zu verbinden bleibt kostenlos.</p></div>
-  </div>
-</section>
-
-<section id="neo-constellations" class="neo">
-  <div class="w">
-    <p class="sur rv">Akkorde einprägen</p>
-    <h2 class="rv">Die verschiedenen Arten von Konstellationen.</h2>
-    <p class="lead rv">Jeder Akkord wird als Konstellation gezeichnet: Du siehst die Form, dann den Weg, dann die Hände.</p>
-    <div class="neo-traces">
+    <div class="honnete rv" id="neo-constellations">
+      <h3>Was der Logik-Modus nicht kann</h3>
+      <p>Er deckt <b>alle Dur- und Molltonleitern in allen Tonarten</b> ab. Er ersetzt nicht alle Tonleitern: Pentatoniken, Pygmy und deine eigenen Tonleitern behalten ihre eigenen Stellen.</p>
+      <p>Für diese zeigt dir die App die <b>Konstellationen ihrer Akkorde</b>: Du siehst die Form, dann den Weg, dann die Hände. Du kannst sie ausdrucken, als Notenblatt oder als Karten, und dir einprägen.</p>
+      <div class="neo-traces">
       <figure class="rv" data-a="g"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-fermee.webp" alt="Der Akkord V Spannung (a-Moll) als geschlossene Konstellation auf einem Neotone" loading="lazy"><figcaption><b>Geschlossen</b>Die Form des Akkords, auf einen Blick.</figcaption></figure>
       <figure class="rv"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-ouverte.webp" alt="Derselbe Akkord als offene Konstellation, Neotone" loading="lazy"><figcaption><b>Offen</b>Der Weg der Töne, damit du die Bewegung siehst.</figcaption></figure>
       <figure class="rv" data-a="d"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-mains.webp" alt="Derselbe Akkord, nach Händen gezeichnet, Neotone" loading="lazy"><figcaption><b>Hände</b>Welche Hand, welcher Ton: Du liest dein Spiel.</figcaption></figure>
     </div>
+    </div>
+    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Den Logik-Modus ausprobieren</a><p class="rassure">Erster Monat gratis. Deinen Neotone zu verbinden bleibt kostenlos.</p></div>
   </div>
 </section>
 
-<section id="neo-lien" class="neo">
+<section id="neo-voix" class="neo">
   <div class="w">
-    <p class="sur rv">Die App und dein Neotone</p>
-    <p class="neo-grand rv">Neotone-Verbindung</p>
-    <h2 class="rv">Dein Neotone und die App, in Echtzeit synchronisiert.</h2>
-    <p class="lead rv">Du bereitest deine Tonleitern in der App vor, und sie gehen auf deinen Neotone. Und du siehst immer, was geladen ist.</p>
-        <div class="neo-carrousel rv" data-carrousel aria-roledescription="Karussell" aria-label="Neotone-Verbindung, Tab für Tab">
-      <div class="nc-onglets" role="tablist"><button type="button" role="tab" aria-selected="true" data-i="0">① Status<i></i></button><button type="button" role="tab" aria-selected="false" data-i="1">② Speicher (Quick Load)<i></i></button><button type="button" role="tab" aria-selected="false" data-i="2">③ Tonleitern<i></i></button><button type="button" role="tab" aria-selected="false" data-i="3">③ Tonleitern · Duplikate<i></i></button><button type="button" role="tab" aria-selected="false" data-i="4">④ Aufnahmen<i></i></button></div>
-      <div class="nc-cadre"><img src="/handpan-app/img/neotone-v2/de/connexion-etat.webp" alt="Der Tab Status: die angezeigte Handpan, die zuletzt bekannte Tonleiter, WLAN, USB und der Kammerton." width="1955" height="1222" style="object-position:0% 0" class=on loading="eager"><img src="/handpan-app/img/neotone-v2/de/connexion-quickload-glisser.webp" alt="Die Zeichnung der Handpan mit dem Namen des Speichers jeder Zone: Zieh eine Tonleiter darauf, um den Speicher der Zone zu ersetzen." width="1108" height="779" style="object-fit:contain;background:#1c1f2a" loading="lazy"><img src="/handpan-app/img/neotone-v2/de/connexion-synchro.webp" alt="Der Tab Tonleitern: links die App, rechts das Instrument, die Schaltfläche Synchronisieren in beide Richtungen." width="1916" height="1198" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/de/connexion-doublons.webp" alt="Zwei identische Tonleitern nebeneinander: die Wahl, welche bleibt und wie sie heißt." width="1510" height="944" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/de/connexion-enregistrements.webp" alt="Der Tab Aufnahmen: die Ordner, die Liste der Takes, anhören, herunterladen, einordnen." width="1916" height="1198" style="object-position:0% 0" loading="lazy"></div>
-      <div class="nc-textes" aria-live="polite"><p data-i="0" class=on>Die auf deinem Neotone geladene Tonleiter, ihr Kammerton, die Verbindung: Du weißt, wo du stehst, bevor du spielst.</p><p data-i="1">Visuelles Quick Load: Du greifst eine Tonleiter und legst sie auf eine Zone deiner Handpan. Klicken, ablegen. Bereite ein Quick Load für das Konzert vor, eins für den Unterricht, und wechsle mit einer Geste zwischen beiden.</p><p data-i="2">Deine Tonleitern in der App und in deinem Neotone-Konto, in beide Richtungen synchronisiert. Was auf einer Seite fehlt, kommt von der anderen.</p><p data-i="3">Gleiche Töne, gleiche Oktaven, gleicher Kammerton: Die App findet die Kopien. Du wählst, welche bleibt, die anderen werden mit ihr zusammengeführt.</p><p data-i="4">Was dein Neotone aufgenommen hat: anhören, herunterladen, in Ordnern einordnen. Und eine MIDI-Datei, die dein Neotone abspielt.</p></div>
+    <p class="sur rv">Das Bedürfnis · singen beim Spielen</p>
+    <h2 class="rv">Deine Stimme und deine Handpan kommen sich in die Quere.</h2>
+    <p class="cas-voix rv">„Wenn ich singe, übertönt meine Handpan meine Stimme: Wir sind in denselben Tönen.“</p>
+    <p class="lead rv">Den Logik-Modus gibt es in drei Anordnungen. Die Lage der Töne bleibt gleich: Nur die Oktave ändert sich. Du lässt Platz für deine Stimme oder für ein anderes Instrument.</p>
+    <div class="tess rv" data-tess>
+      <div class="tess-choix" role="group" aria-label="Die drei Anordnungen">
+        <button type="button" data-d="profond" aria-pressed="true" data-texte="&lt;b&gt;🌑 Tief&lt;/b&gt;, von &lt;span class=&quot;note&quot; data-n=&quot;C&quot; data-o=&quot;2&quot;&gt;C2&lt;/span&gt; bis &lt;span class=&quot;note&quot; data-n=&quot;G&quot; data-o=&quot;4&quot;&gt;G4&lt;/span&gt;: Deine Handpan geht in die Tiefe. Sie lässt die Höhe frei, für &lt;b&gt;hohe Stimmen&lt;/b&gt;.">🌑 Tief</button>
+        <button type="button" data-d="brillant" aria-pressed="false" data-texte="&lt;b&gt;☀️ Brillant&lt;/b&gt;, von &lt;span class=&quot;note&quot; data-n=&quot;C&quot; data-o=&quot;3&quot;&gt;C3&lt;/span&gt; bis &lt;span class=&quot;note&quot; data-n=&quot;G&quot; data-o=&quot;5&quot;&gt;G5&lt;/span&gt;: Deine Handpan steigt in die Höhe. Sie lässt die Tiefe frei, für &lt;b&gt;tiefe Stimmen&lt;/b&gt;.">☀️ Brillant</button>
+        <button type="button" data-d="ample" aria-pressed="false" data-texte="&lt;b&gt;🌈 Weit&lt;/b&gt;, von &lt;span class=&quot;note&quot; data-n=&quot;C&quot; data-o=&quot;2&quot;&gt;C2&lt;/span&gt; bis &lt;span class=&quot;note&quot; data-n=&quot;G&quot; data-o=&quot;5&quot;&gt;G5&lt;/span&gt;, mit einer Lücke in der Oktave 4: der Platz für &lt;b&gt;mittlere Stimmen&lt;/b&gt;.">🌈 Weit</button>
+      </div>
+      <div class="tess-schema" aria-hidden="true">
+        <span class="lbl">Deine Handpan</span><div class="tess-piste tess-pan"><i style="left:0;width:72.1%"></i></div>
+        <span class="lbl">Freier Raum für deine Stimme</span><div class="tess-piste tess-voix"><i style="left:72.1%;width:27.9%"></i></div>
+        <div class="tess-axe"><span style="left:0%"><span class="note" data-n="C" data-o="2">C2</span></span><span style="left:27.9%"><span class="note" data-n="C" data-o="3">C3</span></span><span style="left:55.8%"><span class="note" data-n="C" data-o="4">C4</span></span><span style="left:83.7%"><span class="note" data-n="C" data-o="5">C5</span></span><span style="left:100%"><span class="note" data-n="G" data-o="5">G5</span></span></div>
+      </div>
+      <p class="tess-texte" aria-live="polite"><b>🌑 Tief</b>, von <span class="note" data-n="C" data-o="2">C2</span> bis <span class="note" data-n="G" data-o="4">G4</span>: Deine Handpan geht in die Tiefe. Sie lässt die Höhe frei, für <b>hohe Stimmen</b>.</p>
     </div>
+    <div class="voix-usages">
+      <article class="rv" data-a="g"><b>Deine Stimme oder ein anderes Instrument</b><p>Jede Anordnung macht einen Frequenzbereich frei. Deine Stimme, eine Flöte oder eine Geige finden dort Platz, ohne mit deiner Handpan zu kämpfen.</p></article>
+      <article class="rv" data-a="d"><b>Zwei Handpans in derselben Tonleiter</b><p>Wählt jeder eine andere Anordnung: Ihr spielt dieselbe Tonleiter in zwei verschiedenen Oktaven, und eure beiden Handpans ergänzen sich.</p></article>
+    </div>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/dispositions.webp" alt="Die Wahl der Anordnung in der App: Tief, Brillant und Weit." loading="lazy" width="1600" height="1000"></button><figcaption>Die Wahl der Anordnung, in der App.</figcaption></figure>
+    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Den Logik-Modus ausprobieren</a><p class="rassure">Erster Monat gratis. Deinen Neotone zu verbinden bleibt kostenlos.</p></div>
   </div>
 </section>
 
@@ -979,22 +1023,181 @@ html,body{overflow-x:clip}
     <p class="neo-grand rv">Der Klangatlas</p>
     <h2 class="rv">Lern keine Tonleiternamen mehr auswendig. Geh auf Reisen.</h2>
     <p class="lead rv">Amara, Kurd, Hijaz… Diese Namen sagen dir nicht, was du fühlen wirst. Im Atlas startest du bei einer Region der Welt. Jede Tonleiter wird dir in einem Satz erzählt, du hörst sie dir an, und sie liegt auf deiner Handpan, in der Tonart, die du wählst.</p>
-    <figure class="neo-capture at-vue rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/de/vue.webp" alt="Der Klangatlas in der App, klassische Ansicht: die Region Keltisch, die Tonleiter Amara in D, ihr Satz „Der beliebteste Tonleiter. Natürlich, fließend und nostalgisch wie der Regen.“ und die Schaltfläche Musik-Demo; links Amara auf der Handpan mit ihren Akkorden Dm, F, Am." loading="lazy" width="1600" height="730"></button><figcaption>Keltisch, Amara in D: Die Tonleiter liegt schon auf der Handpan, ihre Akkorde direkt darunter.<small class="tr-mention">Klangatlas, klassische Ansicht. Bildschirmfotos der App, so wie sie angezeigt wird.</small></figcaption></figure>
+    <figure class="neo-capture at-vue rv"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/atlas/fr/vue.webp" alt="Der Klangatlas in der App, klassische Ansicht: die Tonleiter Kurd in D, ihr Erklärungssatz und die Schaltfläche Musikalische Demo; links die Tonleiter auf der Handpan, mit ihren Akkorden." loading="lazy" width="1600" height="730"></button><figcaption>Kurd in <span class="note" data-n="D">D</span>, die bekannteste Handpan-Tonleiter: schon auf das Instrument gelegt, ihre Akkorde direkt darunter.<small class="tr-mention">Klangatlas, klassische Ansicht (Entdecken › Klangatlas). Screenshots der App, so wie sie auf dem Bildschirm erscheint.</small></figcaption></figure>
     <div class="at-voyage" data-at-voyage>
       <div class="at-tete rv"><h3>Fünf Stationen, unter acht Regionen der Welt</h3><div class="at-fleches"><button type="button" class="at-fleche" data-at="-1" aria-label="Vorherige Region"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="at-fleche" data-at="1" aria-label="Nächste Region"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
       <ol class="at-rail" tabindex="0" aria-label="Die Regionen des Klangatlas">
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/de/celtique.webp" alt="Der Klangatlas, Region Keltisch: die Tonleiter Amara in D, ihre Töne, ihr Erklärungssatz, ihr Charakter und die Schaltfläche Musik-Demo." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Keltisch<span>Amara in D</span></p><b>Nebelwälder und alte Legenden</b><p>Hier lebt Amara, die Tonleiter, von der alle sprechen. Der Atlas sagt dir einfach, was sie ist: natürlich, fließend, nostalgisch wie der Regen.</p><p class="at-gammes">Amara · Celtic Major · Dorian · Aeolian · B‑Mourn</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/de/orient.webp" alt="Der Klangatlas, Region Orient: die Tonleiter Hijaz in A, ihre Töne, ihr Erklärungssatz, ihr Charakter und die Schaltfläche Musik-Demo." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Orient<span>Hijaz in A</span></p><b>Warme Wüstenwinde</b><p>Hijaz und seine zwei Töne im Halbtonabstand: eine Spannung, die verzaubert, in den Farben des Flamenco und des Orients.</p><p class="at-gammes">Hijaz · Hijaz Kar · Romanian Hijaz · Maqam Rast · Maqam Nahawand</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/de/afrique.webp" alt="Der Klangatlas, Region Afrika: die Tonleiter Pygmy in F, ihre Töne, ihr Erklärungssatz, ihr Charakter und die Schaltfläche Musik-Demo." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Afrika<span>Pygmy in F</span></p><b>Die Rhythmen der Erde</b><p>Pygmy, sanft und erdig, inspiriert von den mehrstimmigen Gesängen der Aka. Fünf Töne, und schon beginnt die Trance.</p><p class="at-gammes">Pygmy · Low Pygmy · Ashakiran · Saladin · Equinox</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/de/japon.webp" alt="Der Klangatlas, Region Japan: die Tonleiter Hirajoshi in E, ihre Töne, ihr Erklärungssatz, ihr Charakter und die Schaltfläche Musik-Demo." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Japan<span>Hirajoshi in E</span></p><b>Zen-Gärten, Koto und Kirschblüten</b><p>Hirajoshi, die klassische Koto-Tonleiter: elegant, zurückhaltend, fünf Töne, die der Stille Raum lassen.</p><p class="at-gammes">Akebono · Kokin‑Joshi · Iwato · Hirajoshi · Sakura</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/de/iles.webp" alt="Der Klangatlas, Region Inseln: die Tonleiter Sabye in G, ihre Töne, ihr Erklärungssatz, ihr Charakter und die Schaltfläche Musik-Demo." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Inseln<span>Sabye in G</span></p><b>Blaue Lagune, weiter Horizont</b><p>Sabye, reine Hoffnung: strahlend, luftig, durch und durch positiv. Gleichmäßige Abstände, keine Reibung.</p><p class="at-gammes">Sabye · Jibuk · Paradise · Voyager · Lydian</p></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/de/celtique.webp" alt="Der Klangatlas, Region Keltisch: die Tonleiter Amara in D, ihre Töne, ihr Erklärungssatz, ihr Charakter und die Schaltfläche Musik-Demo." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Keltisch<span>Amara in <span class="note" data-n="D">D</span></span></p><b>Nebelwälder und alte Legenden</b><p>Hier lebt Amara, die Tonleiter, von der alle sprechen. Der Atlas sagt dir einfach, was sie ist: natürlich, fließend, nostalgisch wie der Regen.</p><p class="at-gammes">Amara · Celtic Major · Dorian · Aeolian · B‑Mourn</p><button type="button" class="bouton-js at-ecoute" data-g="amara" data-k="D" data-stop="■ Stopp" aria-pressed="false" hidden><span class="lib">▶ Ihre Töne anhören</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/de/orient.webp" alt="Der Klangatlas, Region Orient: die Tonleiter Hijaz in A, ihre Töne, ihr Erklärungssatz, ihr Charakter und die Schaltfläche Musik-Demo." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Orient<span>Hijaz in <span class="note" data-n="A">A</span></span></p><b>Warme Wüstenwinde</b><p>Hijaz und seine zwei Töne im Halbtonabstand: eine Spannung, die verzaubert, in den Farben des Flamenco und des Orients.</p><p class="at-gammes">Hijaz · Hijaz Kar · Romanian Hijaz · Maqam Rast · Maqam Nahawand</p><button type="button" class="bouton-js at-ecoute" data-g="hijaz" data-k="A" data-stop="■ Stopp" aria-pressed="false" hidden><span class="lib">▶ Ihre Töne anhören</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/de/afrique.webp" alt="Der Klangatlas, Region Afrika: die Tonleiter Pygmy in F, ihre Töne, ihr Erklärungssatz, ihr Charakter und die Schaltfläche Musik-Demo." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Afrika<span>Pygmy in <span class="note" data-n="F">F</span></span></p><b>Die Rhythmen der Erde</b><p>Pygmy, sanft und erdig, inspiriert von den mehrstimmigen Gesängen der Aka. Fünf Töne, und schon beginnt die Trance.</p><p class="at-gammes">Pygmy · Low Pygmy · Ashakiran · Saladin · Equinox</p><button type="button" class="bouton-js at-ecoute" data-g="pygmy" data-k="F" data-stop="■ Stopp" aria-pressed="false" hidden><span class="lib">▶ Ihre Töne anhören</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/de/japon.webp" alt="Der Klangatlas, Region Japan: die Tonleiter Hirajoshi in E, ihre Töne, ihr Erklärungssatz, ihr Charakter und die Schaltfläche Musik-Demo." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Japan<span>Hirajoshi in <span class="note" data-n="E">E</span></span></p><b>Zen-Gärten, Koto und Kirschblüten</b><p>Hirajoshi, die klassische Koto-Tonleiter: elegant, zurückhaltend, fünf Töne, die der Stille Raum lassen.</p><p class="at-gammes">Akebono · Kokin‑Joshi · Iwato · Hirajoshi · Sakura</p><button type="button" class="bouton-js at-ecoute" data-g="hirajoshi" data-k="E" data-stop="■ Stopp" aria-pressed="false" hidden><span class="lib">▶ Ihre Töne anhören</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/de/iles.webp" alt="Der Klangatlas, Region Inseln: die Tonleiter Sabye in G, ihre Töne, ihr Erklärungssatz, ihr Charakter und die Schaltfläche Musik-Demo." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Inseln<span>Sabye in <span class="note" data-n="G">G</span></span></p><b>Blaue Lagune, weiter Horizont</b><p>Sabye, reine Hoffnung: strahlend, luftig, durch und durch positiv. Gleichmäßige Abstände, keine Reibung.</p><p class="at-gammes">Sabye · Jibuk · Paradise · Voyager · Lydian</p><button type="button" class="bouton-js at-ecoute" data-g="sabye" data-k="G" data-stop="■ Stopp" aria-pressed="false" hidden><span class="lib">▶ Ihre Töne anhören</span></button></div></li>
       </ol>
+    </div>
+    <div class="at-jeu rv" data-atlas-jeu data-titre="{g} in {k}" data-titre-min="0" data-tonalite="Tonart" hidden>
+      <h3>Du bist dran: eine Region, eine Tonleiter, eine Tonart</h3>
+      <p>Tippe auf eine Region, um ihre Tonleitern zu sehen, dann auf einen Ton der Blume, um die Tonart zu wechseln. ▶ spielt die Tonleiter Ton für Ton, vom tiefsten zum höchsten und zurück.</p>
+      <div class="aj-grille">
+        <div class="aj-fleur" role="group" aria-label="Die zwölf Tonarten"><div class="aj-coeur" aria-hidden="true"><b></b><small>der Ton in der Mitte</small></div></div>
+        <div>
+          <p class="aj-titre">Regionen</p><ul class="aj-regions" aria-label="Regionen"><li><button type="button" data-r="celtic" data-k="D" data-gammes="amara,celtic_major,dorian,aeolian,b_mourn" aria-pressed="false">Keltisch</button></li><li><button type="button" data-r="orient" data-k="A" data-gammes="hijaz,hijaz_kar,romanian_hijaz,maqam_rast,maqam_nahawand" aria-pressed="false">Orient</button></li><li><button type="button" data-r="africa" data-k="F" data-gammes="pygmy,low_pygmy,ashakiran,saladin,equinox" aria-pressed="false">Afrika</button></li><li><button type="button" data-r="japan" data-k="E" data-gammes="akebono,kokin_joshi,iwato,hirajoshi,sakura" aria-pressed="false">Japan</button></li><li><button type="button" data-r="islands" data-k="G" data-gammes="sabye,jibuk,paradise,voyager,lydian" aria-pressed="false">Inseln</button></li><li><button type="button" data-r="space" data-k="D" data-gammes="kurd,astral,mystic,cosmos,moon" data-defaut aria-pressed="false">Weltraum</button></li></ul>
+          <p class="aj-titre">Tonleitern</p><ul class="aj-gammes" aria-label="Tonleitern der Region"></ul>
+          <div class="aj-sel"><b aria-live="polite"></b><ol class="aj-notes" aria-label="Die Töne der Tonleiter"></ol>
+            <div class="aj-cmd"><button type="button" class="bouton-js plein aj-jouer" data-play="▶ Tonleiter anhören" data-stop="■ Stopp" aria-pressed="false"><span class="lib">▶ Tonleiter anhören</span></button><button type="button" class="bouton-js aj-lent" aria-pressed="false">🐢 Langsamer</button></div>
+            <p class="aj-mention">Klänge: die Handpan-Samples der App. Die Tonleiter über eine Oktave, so wie sie im Atlas steht.</p></div>
+        </div>
+      </div>
     </div>
     <div class="at-gestes">
       <div class="rv" data-a="g"><h3 class="at-sous">Drei Handgriffe, und die Tonleiter gehört dir</h3><ol class="at-etapes"><li><span class="jam-num" aria-hidden="true">1</span><div><b>Verstehen</b><p>Unter dem Namen beschreibt ein Satz den Charakter der Tonleiter. Dann ihr Wesen, Dur oder Moll, und was sie besonders macht.</p></div></li><li><span class="jam-num" aria-hidden="true">2</span><div><b>Anhören</b><p>„✨ Musik-Demo“ spielt ein kurzes Stück von 15 bis 25 Sekunden, geschrieben im Stil der Tonleiter.</p></div></li><li><span class="jam-num" aria-hidden="true">3</span><div><b>In deiner Tonart spielen</b><p>Tippe auf den Ton in der Mitte: Die zwölf Tonarten öffnen sich wie eine Blüte. Du wählst, und die Tonleiter liegt sofort auf deiner Handpan, mit ihren Akkorden.</p></div></li></ol></div>
       <figure class="neo-capture at-fleur rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/de/tonalite.webp" alt="Die Wahl der Tonart im Klangatlas: die zwölf Töne in Farbe, als Blüte um die aktuelle Tonart D angeordnet." loading="lazy" width="1000" height="464"></button><figcaption>Die zwölf Tonarten, als Blüte um den Ton in der Mitte.</figcaption></figure>
     </div>
-    <div class="at-neotone rv"><b>Und auf deinem Neotone?</b><p>Mit der Neotone-Verbindung in Studio schickt „⚡ Tonleiter auf meinen Neotone laden“ sie auf dein Instrument: Rechne mit ein bis zwei Minuten. Willst du sie vorher hören? „Mit dem Klang der App ausprobieren“: Dein per USB angeschlossener Neotone dient als Auslöser, und die App spielt die Tonleiter.</p><a class="tr-lien" href="#neo-lien">Zur Neotone-Verbindung</a></div>
+    <div class="at-neotone rv"><b>Und auf deinem Neotone?</b><p>Im Atlas, im elektronischen Modus, gibt es zwei Wege. Um sie sofort zu hören: „🎧 Mit dem Klang der App ausprobieren“ – dein Neotone behält seine Tonleiter, und die App spielt die, die du ausprobierst. Um sie zu übernehmen: „⚡ Tonleiter auf meinen Neotone laden“, mit einem Klick, rechne mit etwa einer Minute. Beides läuft über die Neotone-Verbindung, in Studio.</p><a class="tr-lien" href="#neo-essayer">Eine Tonleiter ausprobieren, ohne sie zu laden</a></div>
+  </div>
+</section>
+
+<section id="neo-essayer" class="neo">
+  <div class="w">
+    <p class="sur rv">Das Bedürfnis · eine Tonleiter ausprobieren</p>
+    <h2 class="rv">Eine Tonleiter laden, nur um sie auszuprobieren? Eine Minute Warten, jedes Mal.</h2>
+    <p class="cas-voix rv">„Ich lade sie, ich warte, ich spiele dreißig Sekunden … sie gefällt mir nicht. Und alles von vorn.“</p>
+    <p class="lead rv">Mit „🎧 Mit dem Klang der App ausprobieren“ hörst du sie sofort. Dein Neotone behält seine Tonleiter: Er dient als Auslöser, und die App spielt mit ihrem eigenen Klang die Tonleiter, die du ausprobierst.</p>
+    <div class="gain rv"><div><span>⚡ Laden zum Ausprobieren</span><b>≈ 1 Minute</b><small>pro Tonleiter. Zehn Tonleitern: etwa zehn Minuten Warten.</small></div><div class="vite"><span>🎧 Mit dem Klang der App ausprobieren</span><b>Sofort</b><small>Du wechselst ohne Warten von einer Tonleiter zur nächsten.</small></div></div>
+    <ol class="cas-etapes">
+      <li class="rv" data-a="g"><span class="num" aria-hidden="true">1</span><b>Schließ deinen Neotone an</b><p>Per USB. Er behält die geladene Tonleiter, es wird nichts gesendet.</p></li>
+      <li class="rv"><span class="num" aria-hidden="true">2</span><b>Wähl eine Tonleiter im Atlas</b><p>Im elektronischen Modus tippst du auf „🎧 Mit dem Klang der App ausprobieren“.</p></li>
+      <li class="rv" data-a="d"><span class="num" aria-hidden="true">3</span><b>Schlag an</b><p>Für jede angeschlagene Stelle spielt die App den Ton der ausprobierten Tonleiter, der an dieser Stelle liegt. Eine Stelle ohne Entsprechung bleibt stumm.</p></li>
+    </ol>
+    <div class="cas-alerte rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v5M12 18v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><p><b>Schalte deinen Neotone stumm.</b> Hat er einen Lautsprecher, spielt er auch seinen eigenen Klang: Dreh seine Lautstärke herunter oder zieh den Klinkenstecker, damit du nur die ausprobierte Tonleiter hörst.</p></div>
+    <div class="essai-demo rv" data-essai data-pad="Stelle" hidden>
+      <b>Das Prinzip, auf acht Stellen</b>
+      <p>Dieselben Stellen, zwei Tonleitern. Tippe auf eine Stelle und wechsle dann die Tonleiter.</p>
+      <div class="ed-mode" role="group" aria-label="Gespielte Tonleiter"><button type="button" class="bouton-js" data-g="kurd" data-k="D" aria-pressed="true">Auf dem Neotone geladen: Kurd in <span class="note" data-n="D">D</span></button><button type="button" class="bouton-js" data-g="hijaz" data-k="A" aria-pressed="false">🎧 Ausprobiert: Hijaz in <span class="note" data-n="A">A</span></button></div>
+      <ul class="ed-pads" aria-label="Stellen"></ul>
+      <p class="aj-mention">Eine Illustration des Prinzips, kein Screenshot der App: Hier sind die Stellen von tief nach hoch geordnet. Auf deinem Neotone zählt seine eigene Anordnung.</p>
+    </div>
+    <p class="note-studio rv">Du brauchst dein mit der App verbundenes Neotone-Konto und Studio (oder den Zugang für Käufer eines Neotone).</p>
+  </div>
+</section>
+
+<section id="neo-lien" class="neo">
+  <div class="w">
+    <p class="sur rv">Die App und dein Neotone</p>
+    <p class="neo-grand rv">Neotone-Verbindung</p>
+    <h2 class="rv">Dein Neotone und die App, in Echtzeit synchronisiert.</h2>
+    <p class="lead rv">Du bereitest deine Tonleitern in der App vor, und sie gehen auf deinen Neotone. Und du siehst immer, was geladen ist.</p>
+        <div class="cas-bloc">
+      <h3 class="rv">Deine Speicher, endlich sichtbar</h3>
+      <div class="cas-pb rv"><span class="cas-etiq">Das Problem</span><p>Auf der offiziellen Website ist jeder Speicherplatz eine riesige Dropdown-Liste. Nichts Visuelles: Man sieht nicht auf einen Blick, was wo liegt.</p></div>
+      <div class="cas-sol rv"><span class="cas-etiq">Die Lösung</span><p>Der <b>visuelle Quick Load</b>: Du ziehst deine Tonleitern auf die Zeichnung deines Instruments und lässt sie dort fallen. 18 Speicher (1 bis 9 auf dem äußeren Kranz, 11 bis 19 innen) und mehrere Sets: eins fürs Konzert, eins für den Unterricht. Der Name jeder Tonleiter steht auf der Zeichnung, ringsum ausgeschrieben oder abgekürzt.</p></div>
+      <div class="cas-cote">
+        <figure class="moins rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/dh-officiel-liste.webp" alt="Die offizielle Neotone-Website: für einen Speicherplatz eine lange Dropdown-Liste von Tonleitern." loading="lazy" width="1200" height="1012"></button><figcaption><b>Die offizielle Website</b>Eine Dropdown-Liste pro Platz.</figcaption></figure>
+        <figure class="rv" data-a="d"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/quickload-noms.webp" alt="Der visuelle Quick Load in der App: der Name jeder Tonleiter rund um die Zeichnung des Instruments, Platz für Platz." loading="lazy" width="1600" height="1000"></button><figcaption><b>Der visuelle Quick Load</b>Alle deine Speicher auf einen Blick.</figcaption></figure>
+      </div>
+      <div class="cas-cote">
+        <figure class="rv" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/quickload-glisser-avant.webp" alt="Der visuelle Quick Load, bereit zum Ziehen und Ablegen: links die Zeichnung des Instruments mit dem Namen des Speichers jeder Zone, rechts die Liste der Tonleitern; ein Hinweis zeigt, dass sich diese Tonleiter auf einen Speicher ziehen lässt." loading="lazy" width="1600" height="446"></button><figcaption><b>Ziehen und ablegen</b>Du nimmst eine Tonleiter und legst sie auf einen Platz.</figcaption></figure>
+        <figure class="rv" data-a="d"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/quickload-abrege.webp" alt="Die Namen der Tonleitern abgekürzt direkt auf den Plätzen der Zeichnung." loading="lazy" width="1110" height="1116"></button><figcaption><b>Abgekürzte Namen</b>Die Zeichnung bleibt lesbar, auch wenn sie voll ist.</figcaption></figure>
+      </div>
+      <p class="cas-note rv">Um einen Speicher zu spielen, rufst du ihn am Neotone selbst auf: die Kuppel, dann der Ton. Rechne mit etwa 25 Sekunden.</p>
+    </div>
+    <div class="cas-bloc">
+      <h3 class="rv">Dein Neotone und die App, immer einig</h3>
+      <div class="cas-pb rv"><span class="cas-etiq">Das Problem</span><p>Eine Tonleiter in der App erstellt, eine andere am Instrument eingestellt: Sehr bald weißt du nicht mehr, welche wo ist.</p></div>
+      <div class="cas-sol rv"><span class="cas-etiq">Die Lösung</span><p>Die Synchronisierung funktioniert <b>in beide Richtungen</b>: Was auf einer Seite fehlt, geht auf die andere. Und um eine Tonleiter aus der App auf deinen Neotone zu laden: ein Klick, etwa eine Minute.</p></div>
+      <div class="cas-cote">
+        <figure class="rv" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/synchro-vers-app.webp" alt="Laufende Synchronisierung, Tonleitern vom Neotone zur App." loading="lazy" width="1600" height="1000"></button><figcaption><b>Vom Neotone zur App</b>Die Tonleitern des Instruments kommen in der App an.</figcaption></figure>
+        <figure class="rv" data-a="d"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/synchro-vers-neotone.webp" alt="Laufende Synchronisierung, Tonleitern von der App zum Neotone." loading="lazy" width="1600" height="1000"></button><figcaption><b>Von der App zum Neotone</b>Die Tonleitern der App gehen aufs Instrument.</figcaption></figure>
+      </div>
+    </div>
+    <h3 class="cas-bloc rv" style="font:600 22px/1.25 var(--serif);color:var(--creme);text-align:center">Die ganze Neotone-Verbindung, Tab für Tab</h3>
+    <div class="neo-carrousel rv" data-carrousel aria-roledescription="Karussell" aria-label="Neotone-Verbindung, Tab für Tab">
+      <div class="nc-onglets" role="tablist"><button type="button" role="tab" aria-selected="true" data-i="0">① Status<i></i></button><button type="button" role="tab" aria-selected="false" data-i="1">② Speicher (Quick Load)<i></i></button><button type="button" role="tab" aria-selected="false" data-i="2">③ Tonleitern<i></i></button><button type="button" role="tab" aria-selected="false" data-i="3">③ Tonleitern · Duplikate<i></i></button><button type="button" role="tab" aria-selected="false" data-i="4">④ Aufnahmen<i></i></button></div>
+      <div class="nc-cadre"><img src="/handpan-app/img/neotone-v2/de/connexion-etat.webp" alt="Der Tab Status: die angezeigte Handpan, die zuletzt bekannte Tonleiter, WLAN, USB und der Kammerton." width="1955" height="1222" style="object-position:0% 0" class=on loading="eager"><img src="/handpan-app/img/neotone-v2/de/connexion-quickload-glisser.webp" alt="Die Zeichnung der Handpan mit dem Namen des Speichers jeder Zone: Zieh eine Tonleiter darauf, um den Speicher der Zone zu ersetzen." width="1108" height="779" style="object-fit:contain;background:#1c1f2a" loading="lazy"><img src="/handpan-app/img/neotone-v2/de/connexion-synchro.webp" alt="Der Tab Tonleitern: links die App, rechts das Instrument, die Schaltfläche Synchronisieren in beide Richtungen." width="1916" height="1198" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/de/connexion-doublons.webp" alt="Zwei identische Tonleitern nebeneinander: die Wahl, welche bleibt und wie sie heißt." width="1510" height="944" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/de/connexion-enregistrements.webp" alt="Der Tab Aufnahmen: die Ordner, die Liste der Takes, anhören, herunterladen, einordnen." width="1916" height="1198" style="object-position:0% 0" loading="lazy"></div>
+      <div class="nc-textes" aria-live="polite"><p data-i="0" class=on>Die auf deinem Neotone geladene Tonleiter, ihr Kammerton, die Verbindung: Du weißt, wo du stehst, bevor du spielst.</p><p data-i="1">Visuelles Quick Load: Du greifst eine Tonleiter und legst sie auf eine Zone deiner Handpan. Klicken, ablegen. Bereite ein Quick Load für das Konzert vor, eins für den Unterricht, und wechsle mit einer Geste zwischen beiden.</p><p data-i="2">Deine Tonleitern in der App und in deinem Neotone-Konto, in beide Richtungen synchronisiert. Was auf einer Seite fehlt, kommt von der anderen.</p><p data-i="3">Gleiche Töne, gleiche Oktaven, gleicher Kammerton: Die App findet die Kopien. Du wählst, welche bleibt, die anderen werden mit ihr zusammengeführt.</p><p data-i="4">Was dein Neotone aufgenommen hat: anhören, herunterladen, in Ordnern einordnen. Und eine MIDI-Datei, die dein Neotone abspielt.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="neo-jam" class="neo">
+  <div class="w">
+    <p class="sur rv">Bei der Jam</p>
+    <h2 class="rv">Eine Jam beginnt. Du kennst die Akkorde nicht.</h2>
+    <p class="lead rv">Du kommst zu einer Jam. Die Musiker legen mit einem Stück los, und du bekommst nur seine Akkorde: <span class="note" data-n="B" data-s="m">Bm</span>, <span class="note" data-n="G">G</span>, <span class="note" data-n="D">D</span>, <span class="note" data-n="A">A</span>. Du weißt nicht, in welcher Tonart sie spielen. Öffne Schnelle Jam (Spielen › Improvisieren): mit wenigen Klicks weißt du, welche Tonleiter du spielst, und dein Neotone kann mitgehen.</p>
+    <div class="jam-etapes">
+      <article class="tr-carte jam-etape rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/de/jam-accords.webp" alt="Schnelle Jam, „Ich kenne sie nicht.“: die Akkorde Bm, G, D, A der Reihe nach notiert, über dem Raster der Dur- und Mollakkorde, und der Knopf „Die Tonart finden“." loading="lazy" width="1600" height="1002"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">1</span><p class="tr-outil">Schnelle Jam · Ich kenne sie nicht.</p><b>Du notierst die Akkorde</b><p>So, wie man sie dir sagt, in der richtigen Reihenfolge: im Raster antippen oder eintippen. Keine Theorie nötig.</p></div></article>
+      <article class="tr-carte jam-etape rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/de/jam-tonalite.webp" alt="Das Ergebnis: „Diese Akkorde gelten in B natürlicher Moll“, „Alle deine Akkorde sind Teil dieser Tonleiter“, jeder Akkord mit seiner Stufe, und die anderen möglichen Lesarten, D-Dur und A-Dur." loading="lazy" width="1600" height="554"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">2</span><p class="tr-outil">🔎 Die Tonart finden</p><b>Die App findet die Tonart</b><p>Hier h-Moll („B natürlicher Moll“ in der App): alle vier Akkorde gehören zur Tonleiter. Sie zeigt dir auch die anderen möglichen Lesarten.</p></div></article>
+      <article class="tr-carte jam-etape sans-image rv" data-a="g"><div class="tr-texte"><span class="jam-num" aria-hidden="true">3</span><p class="tr-outil">⚡ Los geht’s</p><b>Dein Neotone in der richtigen Tonleiter</b><p>Die App legt die Akkorde auf dein Instrument und speichert das Stück bei deinen Stücken. Fehlen deinem Neotone Töne, schlägt sie eine individuelle Tonleiter für dieses Stück vor, in seiner Tonart, ohne deine eigene Tonleiter anzufassen. Du schickst sie mit der Neotone-Verbindung auf deinen Neotone.</p><a class="tr-lien" href="#neo-lien">Zur Neotone-Verbindung</a></div></article>
+    </div>
+    <figure class="neo-capture jam-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/de/jam-tonalites.webp" alt="Schnelle Jam, „Ich kenne die Tonart“: die 12 Tonarten in Farbe und die Tonleiter-Typen Dur, Natürlicher Moll, Harmonische Molltonart und Melodische Molltonart." loading="lazy" width="1600" height="730"></button><figcaption>Man gibt dir die Tonart vor? Wähl sie aus: 12 Tonarten, in Dur oder in drei Moll-Varianten.<small class="tr-mention">Bildschirmfotos der App, so wie sie angezeigt wird.</small></figcaption></figure>
+  </div>
+</section>
+
+<section id="neo-chanson" class="neo">
+  <div class="w">
+    <p class="sur rv">Das Bedürfnis · dein Lied spielen</p>
+    <h2 class="rv">Du hast die Akkorde und den Text. Dir fehlt ein lesbares Notenblatt.</h2>
+    <p class="cas-voix rv">„Ich finde die Akkorde eines Lieds im Internet. Aber auf meiner Handpan weiß ich weder, wo ich sie spiele, noch bei welchem Wort ich wechsle.“</p>
+    <p class="lead rv">In „MEIN Lied spielen“ fügst du Akkorde und Text ein. Die App setzt die Akkorddiagramme auf die richtigen Wörter, findet Strophen und Refrains und öffnet dir das Notenpult zum Spielen. Auf einem Neotone folgen die Diagramme der Logik-Anordnung.</p>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/chanson-formulaire.webp" alt="„Mein Lied auf meiner Handpan spielen“, Schritt Mein Stück: das Feld, in das du die Akkorde über dem Text einfügst, mit einem Beispiel für Strophe und Refrain; daneben Datei ablegen und Quick Jam." loading="lazy" width="1600" height="1098"></button><figcaption>Das Formular der App: Du fügst die Akkorde über dem Text ein und kennzeichnest Strophen und Refrains, wie im Beispiel.<small class="tr-mention">Screenshot der App, wie sie erscheint (hier auf Französisch).</small></figcaption></figure>
+    <ol class="cas-etapes">
+      <li class="rv" data-a="g"><span class="num" aria-hidden="true">1</span><b>Du fügst ein</b><p>Akkorde und Text, egal woher sie kommen.</p></li>
+      <li class="rv"><span class="num" aria-hidden="true">2</span><b>Die App ordnet</b><p>Die Diagramme auf den richtigen Wörtern, Strophen und Refrains gefunden.</p></li>
+      <li class="rv" data-a="d"><span class="num" aria-hidden="true">3</span><b>Du spielst</b><p>Am Notenpult: Das Lied läuft, du singst und spielst.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="neo-partition" class="neo">
+  <div class="w">
+    <p class="sur rv">Das Bedürfnis · etwas festhalten, sich die Akkorde merken</p>
+    <h2 class="rv">Ein Stück, das man nicht sieht, ist schnell vergessen.</h2>
+    <p class="lead rv">Der Notenblatt-Editor schreibt dein Stück in Bildern. Fünf Ansichten: die Akkordfolge, das Instrument allein, das vollständige Notenblatt, das Lied mit Text und Diagrammen oder das Raster. Du exportierst es als PDF oder PNG, mit einer Tintenspar-Option.</p>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/partition-editeur.webp" alt="Der Notenblatt-Editor der App: ein Stück mit seinen Akkorddiagrammen." loading="lazy" width="1600" height="1000"></button><figcaption>Der Notenblatt-Editor.</figcaption></figure>
+    <div class="cas-bloc">
+      <h3 class="rv">Die Akkordkarten</h3>
+      <p class="rv">Zum Ausdrucken oder am Bildschirm: Karte für Karte auf dem Handy, ausgelegt auf dem iPad oder Computer. Du siehst den Akkord, spielst ihn, drehst die Karte um.</p>
+      <div class="neo-deux" style="margin-top:22px;align-items:start">
+        <figure class="cas-un rv" style="margin:0" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/cartes.webp" alt="Die Akkordkarten der App, ausgelegt wie auf einem Tisch." loading="lazy" width="1600" height="1000"></button><figcaption>Die Akkordkarten, in der App.</figcaption></figure>
+        <div class="rv" data-a="d"><p style="color:var(--creme);font-weight:700">Probier es: Dreh die Karten um</p><p style="color:var(--creme2);font-size:15px">Beispiel: die Akkorde von Kurd in <span class="note" data-n="D">D</span>. Auf der Rückseite die Töne des Akkords.</p><ul class="cartes-jeu"><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="Karte umdrehen"><span class="face recto"><span class="note" data-n="D" data-s="m">Dm</span><small>↻</small></span><span class="face verso"><span class="note" data-n="D">D</span> · <span class="note" data-n="F">F</span> · <span class="note" data-n="A">A</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="Karte umdrehen"><span class="face recto"><span class="note" data-n="F">F</span><small>↻</small></span><span class="face verso"><span class="note" data-n="F">F</span> · <span class="note" data-n="A">A</span> · <span class="note" data-n="C">C</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="Karte umdrehen"><span class="face recto"><span class="note" data-n="G" data-s="m">Gm</span><small>↻</small></span><span class="face verso"><span class="note" data-n="G">G</span> · <span class="note" data-n="Bb">Bb</span> · <span class="note" data-n="D">D</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="Karte umdrehen"><span class="face recto"><span class="note" data-n="A" data-s="m">Am</span><small>↻</small></span><span class="face verso"><span class="note" data-n="A">A</span> · <span class="note" data-n="C">C</span> · <span class="note" data-n="E">E</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="Karte umdrehen"><span class="face recto"><span class="note" data-n="Bb">Bb</span><small>↻</small></span><span class="face verso"><span class="note" data-n="Bb">Bb</span> · <span class="note" data-n="D">D</span> · <span class="note" data-n="F">F</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="Karte umdrehen"><span class="face recto"><span class="note" data-n="C">C</span><small>↻</small></span><span class="face verso"><span class="note" data-n="C">C</span> · <span class="note" data-n="E">E</span> · <span class="note" data-n="G">G</span></span></button></li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="neo-entrainer" class="neo">
+  <div class="w">
+    <p class="sur rv">Das Bedürfnis · allein vorankommen</p>
+    <h2 class="rv">Allein sagt dir niemand, ob es der richtige Ton war. Oder ob du im Takt warst.</h2>
+    <p class="lead rv">Mit angeschlossenem Neotone hört „Üben“ jeden Schlag per MIDI. Kein Ungefähr: Der Ton ist richtig, oder die App sagt dir, welchen sie erwartet hat.</p>
+    <div class="cas-cote">
+      <figure class="rv" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/entrainer.webp" alt="Üben: die Folge der sieben Stufen auf der Handpan, mit den 3D-Händen; unten Hören, Wiederholen und Im Takt spielen, das Tempo bei 85 BPM zwischen − und +." loading="lazy" width="1600" height="950"></button><figcaption><b>Hören, wiederholen, im Takt spielen</b>Die drei Schritte, und das Tempo griffbereit.</figcaption></figure>
+      <figure class="rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/m-entrainer-juste-ou-faux.webp" alt="Üben mit angeschlossenem Neotone: Die App hört den Neotone per USB, die zu spielenden Töne sind auf der Handpan nummeriert, und nach einem falschen Ton erscheint „Erwartet: F#3“." loading="lazy" width="1600" height="1000"></button><figcaption><b>Richtig oder falsch, die App weiß es</b>Ein falscher Ton? Sie sagt dir, welcher richtig gewesen wäre.</figcaption></figure>
+    </div>
+    <ul class="cas-liste rv">
+      <li><b>Hören → Wiederholen → Im Takt spielen</b>: drei Schritte für jede Übung.</li>
+      <li><b>Ein Einzählen</b> vor dem Start, <b>ein Schlagzeuger oder ein Metronom</b>, das dich trägt.</li>
+      <li><b>Das Tempo</b> stellst du mit einer Geste ein, mit − und +.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="neo-rythmes" class="neo">
+  <div class="w">
+    <p class="sur rv">Das Bedürfnis · der Rhythmus</p>
+    <h2 class="rv">Du kennst deine Tonleitern. Aber deine Rhythmen drehen sich im Kreis.</h2>
+    <p class="lead rv">Mit Rhythmus & Polyrhythmik (in Beta) und dem Rhythmus-Atlas lernst du Rhythmen aus der ganzen Welt, direkt auf deiner Handpan, mit ihren eigenen Tönen.</p>
+    <div class="compteurs rv"><div><b data-compte="165">165</b><span>Rhythmen</span></div><div><b data-compte="22">22</b><span>Regionen der Welt</span></div></div>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/rythme-atlas.webp" alt="Der Rhythmus-Atlas der App: die Rhythmen nach Weltregionen geordnet." loading="lazy" width="1600" height="1000"></button><figcaption>Der Rhythmus-Atlas: ein Rhythmus, seine Region, und du spielst ihn mit den Tönen deiner Handpan.</figcaption></figure>
+    <div class="cas-bloc">
+      <h3 class="rv">Automatisch beschleunigen</h3>
+      <p class="rv">In Rhythmus & Polyrhythmik erhöht <b>⏩ Automatisch beschleunigen</b> das Tempo, während du spielst: standardmäßig +5 BPM alle 4 Takte, bis 160 BPM. Alle drei Werte sind einstellbar. Du findest es auch im Rhythmus-Editor und im Übungs-Editor.</p>
+      <div class="accel rv" data-accel data-depart="80" data-plafond="100" hidden>
+        <div class="accel-bpm" aria-live="off"><b>80</b><small>BPM</small></div>
+        <div class="accel-mesures" aria-hidden="true"></div>
+        <div class="chaos-cmd"><button type="button" class="bouton-js accel-go" data-play="▶ Beschleunigung ansehen" data-stop="■ Stopp" aria-pressed="false"><span class="lib">▶ Beschleunigung ansehen</span></button></div>
+        <p>Illustration: von 80 auf 100 BPM, +5 alle 4 Takte. In der App sind Schritt, Taktanzahl und Obergrenze einstellbar.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1025,16 +1228,20 @@ html,body{overflow-x:clip}
   <div class="w">
     <div class="neo-deux">
       <div>
-        <p class="sur rv">Mehrere Neotone</p>
-        <h2 class="rv">Alle deine Neotone in einem einzigen Konto.</h2>
-        <p class="lead rv">Jeder mit seinen Tonleitern. Und zwei Instrumente zusammen spielen Akkorde, die keines von beiden allein spielt.</p>
+        <p class="sur rv">Das Bedürfnis · zu zweit spielen</p>
+        <h2 class="rv">Mit zwei Handpans tritt man sich schnell auf die Töne.</h2>
+        <p class="lead rv">Die App zeigt dir, wie sich zwei Instrumente ergänzen. Und alle deine Neotone passen in ein einziges Konto, jeder mit seinen Tonleitern.</p>
       </div>
       <div class="media rv" data-a="d"><video src="/handpan-app/img/v/duo-acoustique-neotone.mp4" poster="/handpan-app/img/v/duo-acoustique-neotone.webp" muted loop playsinline preload="none" data-auto aria-label="Ein Neotone neben einer akustischen Handpan in der App"></video></div>
     </div>
     <div class="neo-cartes trois">
-      <article class="rv" data-a="g"><b>Zwei Neotone</b><p>An denselben Stellen, im Halbton- oder Terzabstand. Deine Duo-Speicher werden gesichert.</p></article>
-      <article class="rv"><b>Deine akustische Handpan und dein Neotone</b><p>Die App schreibt auf den Neotone die Tonleiter, die der akustischen fehlt. Er wird ihr Joker.</p></article>
-      <article class="rv" data-a="d"><b>Mehrere Handpans um dich herum</b><p>Die App berechnet die Anordnung, den Fingersatz und die Arpeggios.</p></article>
+      <article class="rv" data-a="g"><b>Zwei Neotone</b><p>Dieselben Stellen, um einen Halbton, einen Ganzton oder eine Terz versetzt: für Frage-Antwort-Spiel. „Auf meine zwei Neotone laden“ schickt beide Tonleitern.</p></article>
+      <article class="rv"><b>Deine akustische Handpan und dein Neotone</b><p>Der Kompass für das gemischte Duo geht von deiner akustischen Handpan aus: Die App schreibt auf den Neotone die Tonleiter, die sie ergänzt. Er wird ihr Joker.</p></article>
+      <article class="rv" data-a="d"><b>Die Akkorde des Duos</b><p>„Akkorde des Duos aufdecken“ zeigt dir die, die keines der beiden Instrumente allein spielt.</p></article>
+    </div>
+    <div class="cas-cote">
+      <figure class="rv" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/duo-neotone.webp" alt="Zwei Neotone in der App, nebeneinander, mit ihren sich ergänzenden Tonleitern." loading="lazy" width="1600" height="1000"></button><figcaption><b>Zwei Neotone</b>Nebeneinander, ihre sich ergänzenden Tonleitern.</figcaption></figure>
+      <figure class="rv" data-a="d"><button type="button" class="zoom-img"><!-- TODO captures de --><img src="/handpan-app/img/neotone-v2/cas/fr/reveler-duo.webp" alt="„Akkorde des Duos aufdecken“: die Akkorde, die beide Instrumente zusammen spielen." loading="lazy" width="1600" height="1000"></button><figcaption><b>Akkorde des Duos aufdecken</b>Was ihr zusammen spielt, und nicht allein.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -1089,6 +1296,7 @@ html,body{overflow-x:clip}
         </ul>
         <p class="st-groupe">Neotone-Verbindung</p>
         <ul class="neo-liste">
+          <li>🎧 Eine Tonleiter aus dem Atlas mit dem Klang der App ausprobieren, ohne sie zu laden</li>
           <li>Die geladene Tonleiter, ihr Kammerton, die Verbindung: Du weißt, wo du stehst, bevor du spielst</li>
           <li>Das visuelle Quick Load: Du greifst eine Tonleiter und legst sie auf deine Handpan</li>
           <li>Deine Tonleitern in beide Richtungen synchronisiert, Duplikate gefunden</li>

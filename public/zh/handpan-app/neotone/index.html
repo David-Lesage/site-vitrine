@@ -843,10 +843,13 @@ html,body{overflow-x:clip}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh","mainEntity":[{"@type":"Question","name":"支持哪些 Neotone？","acceptedAnswer":{"@type":"Answer","text":"Neotone¹ 和 Neotone Mutant，以及任何 MIDI 乐器。"}},{"@type":"Question","name":"连接我的 Neotone 需要 Studio 吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。通过 USB 或 MIDI 连接是免费的，包括实时显示你的演奏和学习音阶的练习。Studio 解锁 Neotone 连接、逻辑模式和二重奏。"}},{"@type":"Question","name":"在哪种设备上？","acceptedAnswer":{"@type":"Answer","text":"在电脑或平板上，通过浏览器。在手机上，屏幕太小，无法清楚看到你的手碟和它的和弦。在 iPhone 和 iPad 上，Apple 不允许浏览器接收通过 USB 连接的乐器：要连接数字手碟，请在 Web MIDI Browser 中打开应用（App Store 免费下载）。"}},{"@type":"Question","name":"我还有一个原声手碟。","acceptedAnswer":{"@type":"Answer","text":"应用会把它们放在一起看：这就是 Studio 中的混合双琴。你的原声手碟也能使用应用的全部免费功能。"}},{"@type":"Question","name":"如果我想停止呢？","acceptedAnswer":{"@type":"Answer","text":"注册时需要填写银行卡，但免费月结束前不会扣任何费用。之后你随时可以停止，从下个月起生效。"}},{"@type":"Question","name":"我从没学过乐理。","acceptedAnswer":{"@type":"Answer","text":"你从颜色和情绪开始。乐理在你需要时才出现。"}}]}</script>
 <script src="/rv.js" defer></script>
 <style>/* drapeaux de langue (repris de /handpan-app/ le 08/12/2026 ; cible de 44 px au doigt) */.drapeaux{display:flex;align-items:center;margin:-12px -7px -12px auto;flex:none}.drapeaux a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:8px;opacity:.7;transition:opacity .2s,transform .2s}.drapeaux a:hover,.drapeaux a:focus-visible{opacity:1;transform:translateY(-1px)}.drapeaux a:focus-visible{outline:2px solid var(--creme);outline-offset:-2px}.drapeaux svg{display:block;width:30px;height:20px;border-radius:4px;overflow:hidden;outline:1px solid rgba(244,235,217,.25)}.drapeaux a[aria-current]{opacity:1}.drapeaux a[aria-current] svg{outline:2px solid var(--or);outline-offset:2px}@media(max-width:860px){.site-menu .drapeaux{margin:-6px 0 -8px -7px}}@media(max-width:420px){.drapeaux svg{width:24px;height:16px}}</style>
+<script>document.documentElement.classList.add('avec-js')</script>
+<link rel="stylesheet" href="/handpan-app/neotone-assets/neotone-cas.css">
+<script src="/handpan-app/neotone-assets/neotone-cas.js" defer></script>
 </head>
 <body>
 <canvas id="ciel"></canvas>
-<header class="site-menu"><a class="site-nom" href="/en/">David Lesage</a><nav aria-label="网站菜单"><a href="/en/">首页</a><a href="/en/neotone/">Neotone</a><a href="/en/yishama/">Yishama</a><a href="/en/boutique/">商店</a><a href="/en/cours/">课程</a><a href="/zh/handpan-app/" aria-current="page">Handpan Constellation Studio</a><a href="/en/blog/">Blog</a><a href="/en/showroom/">Showroom</a><a href="/en/a-propos/">关于</a><a href="/en/contact/">联系</a></nav><div class="drapeaux" role="navigation" aria-label="语言"><a href="/handpan-app/neotone/" hreflang="fr" lang="fr" data-lang-pick="fr" title="Français" aria-label="Français"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg></a><a href="/en/handpan-app/neotone/" hreflang="en" lang="en" data-lang-pick="en" title="English" aria-label="English"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg></a><a href="/es/handpan-app/neotone/" hreflang="es" lang="es" data-lang-pick="es" title="Español" aria-label="Español"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#aa151b"/><rect y=".5" width="3" height="1" fill="#f1bf00"/></svg></a><a href="/de/handpan-app/neotone/" hreflang="de" lang="de" data-lang-pick="de" title="Deutsch" aria-label="Deutsch"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#000"/><rect y=".667" width="3" height=".667" fill="#dd0000"/><rect y="1.333" width="3" height=".667" fill="#ffce00"/></svg></a><a href="/hu/handpan-app/neotone/" hreflang="hu" lang="hu" data-lang-pick="hu" title="Magyar" aria-label="Magyar"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#477050"/><rect width="3" height="1.333" fill="#fff"/><rect width="3" height=".667" fill="#ce2939"/></svg></a><a href="/zh/handpan-app/neotone/" hreflang="zh" lang="zh" data-lang-pick="zh" title="中文" aria-label="中文" aria-current="true"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#de2910"/><polygon points="5,2 5.9,4.8 8.9,4.8 6.5,6.5 7.4,9.3 5,7.6 2.6,9.3 3.5,6.5 1.1,4.8 4.1,4.8" fill="#ffde00"/><polygon points="11,1 11.4,2.2 12.7,2.2 11.7,2.9 12.1,4.1 11,3.4 9.9,4.1 10.3,2.9 9.3,2.2 10.6,2.2" fill="#ffde00"/><polygon points="13,4 13.4,5.2 14.7,5.2 13.7,5.9 14.1,7.1 13,6.4 11.9,7.1 12.3,5.9 11.3,5.2 12.6,5.2" fill="#ffde00"/><polygon points="13,8 13.4,9.2 14.7,9.2 13.7,9.9 14.1,11.1 13,10.4 11.9,11.1 12.3,9.9 11.3,9.2 12.6,9.2" fill="#ffde00"/><polygon points="11,11 11.4,12.2 12.7,12.2 11.7,12.9 12.1,14.1 11,13.4 9.9,14.1 10.3,12.9 9.3,12.2 10.6,12.2" fill="#ffde00"/></svg></a></div></header>
+<header class="site-menu"><a class="site-nom" href="/en/">David Lesage</a><nav aria-label="网站菜单"><a href="/en/">首页</a><a href="/en/neotone/">Neotone</a><a href="/en/yishama/">Yishama</a><a href="/en/boutique/">商店</a><a href="/en/cours/">课程</a><a href="/zh/handpan-app/" aria-current="page">Handpan Constellation Studio</a><a href="/en/blog/">Blog</a><a href="/en/showroom/">Showroom</a><a href="/en/a-propos/">关于</a><a href="/en/contact/">联系</a></nav><button type="button" class="notation-bascule" data-notation hidden aria-pressed="false" aria-label="以 Do Re Mi 或 A B C 显示音名"><span data-v="s">Do Ré Mi</span><span data-v="l">A B C</span></button><div class="drapeaux" role="navigation" aria-label="语言"><a href="/handpan-app/neotone/" hreflang="fr" lang="fr" data-lang-pick="fr" title="Français" aria-label="Français"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg></a><a href="/en/handpan-app/neotone/" hreflang="en" lang="en" data-lang-pick="en" title="English" aria-label="English"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg></a><a href="/es/handpan-app/neotone/" hreflang="es" lang="es" data-lang-pick="es" title="Español" aria-label="Español"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#aa151b"/><rect y=".5" width="3" height="1" fill="#f1bf00"/></svg></a><a href="/de/handpan-app/neotone/" hreflang="de" lang="de" data-lang-pick="de" title="Deutsch" aria-label="Deutsch"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#000"/><rect y=".667" width="3" height=".667" fill="#dd0000"/><rect y="1.333" width="3" height=".667" fill="#ffce00"/></svg></a><a href="/hu/handpan-app/neotone/" hreflang="hu" lang="hu" data-lang-pick="hu" title="Magyar" aria-label="Magyar"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#477050"/><rect width="3" height="1.333" fill="#fff"/><rect width="3" height=".667" fill="#ce2939"/></svg></a><a href="/zh/handpan-app/neotone/" hreflang="zh" lang="zh" data-lang-pick="zh" title="中文" aria-label="中文" aria-current="true"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#de2910"/><polygon points="5,2 5.9,4.8 8.9,4.8 6.5,6.5 7.4,9.3 5,7.6 2.6,9.3 3.5,6.5 1.1,4.8 4.1,4.8" fill="#ffde00"/><polygon points="11,1 11.4,2.2 12.7,2.2 11.7,2.9 12.1,4.1 11,3.4 9.9,4.1 10.3,2.9 9.3,2.2 10.6,2.2" fill="#ffde00"/><polygon points="13,4 13.4,5.2 14.7,5.2 13.7,5.9 14.1,7.1 13,6.4 11.9,7.1 12.3,5.9 11.3,5.2 12.6,5.2" fill="#ffde00"/><polygon points="13,8 13.4,9.2 14.7,9.2 13.7,9.9 14.1,11.1 13,10.4 11.9,11.1 12.3,9.9 11.3,9.2 12.6,9.2" fill="#ffde00"/><polygon points="11,11 11.4,12.2 12.7,12.2 11.7,12.9 12.1,14.1 11,13.4 9.9,14.1 10.3,12.9 9.3,12.2 10.6,12.2" fill="#ffde00"/></svg></a></div></header>
 <main>
 
 <section id="hero" class="scene anim">
@@ -866,6 +869,26 @@ html,body{overflow-x:clip}
   </div>
 </section>
 
+<section id="neo-besoins" class="neo">
+  <div class="w">
+    <p class="sur rv">每个工具都回应一个需求</p>
+    <h2 class="rv">哪一个是你的？</h2>
+    <ul class="besoins rv">
+      <li><a href="#neo-part"><span>✦</span>每换一个音阶，我就失去方向</a></li>
+      <li><a href="#neo-voix"><span>✦</span>我边弹边唱</a></li>
+      <li><a href="#neo-atlas"><span>✦</span>我想发现新的音阶</a></li>
+      <li><a href="#neo-essayer"><span>✦</span>为了试一个音阶而加载，太慢了</a></li>
+      <li><a href="#neo-lien"><span>✦</span>我看不到我的记忆位</a></li>
+      <li><a href="#neo-jam"><span>✦</span>即兴合奏时，我不知道和弦</a></li>
+      <li><a href="#neo-chanson"><span>✦</span>我想弹我自己的歌</a></li>
+      <li><a href="#neo-partition"><span>✦</span>我想记住我的和弦</a></li>
+      <li><a href="#neo-entrainer"><span>✦</span>我一个人练习</a></li>
+      <li><a href="#neo-rythmes"><span>✦</span>我的节奏总在原地打转</a></li>
+      <li><a href="#neo-plusieurs"><span>✦</span>我和别人一起弹</a></li>
+    </ul>
+  </div>
+</section>
+
 <section id="neo-temps-reel" class="neo">
   <div class="w">
     <p class="sur rv">USB 连接</p>
@@ -873,7 +896,7 @@ html,body{overflow-x:clip}
     <p class="lead rv">用 USB 连接你的 Neotone：你每敲一下，应用都在同一瞬间收到。无需麦克风，没有误判，没有延迟。</p>
     <figure class="neo-capture tr-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/tu-frappes-la-main-3d-frappe.webp" alt="左边是一台木质 Neotone 的示意图，其中一个音区正被敲击；右边是实时运行的应用：同一个音亮起，3D 手正在敲击它。" loading="lazy" width="1600" height="660"></button><figcaption>你敲一个音：同一瞬间，应用里的 3D 手也敲响同一个音。<small class="tr-mention">左半边标有“Ton Neotone”的部分是示意图。右半边是应用在屏幕上的真实样子（此处为法语界面）。</small></figcaption></figure>
     <div class="tr-duo">
-      <article class="tr-carte rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/m-entrainer-juste-ou-faux.webp" alt="连接 Neotone 进行练习：应用通过 USB 聆听 Neotone，要演奏的音在手碟上编了号，敲错后显示“应该是：F#3”。" loading="lazy" width="1600" height="1000"></button><div class="tr-texte"><p class="tr-outil">练习</p><b>对还是错，应用都知道</b><p>敲对了，这个音通过，进入下一个音。敲错了：应用会告诉你应该是哪个音，并等你。</p></div></article>
+      <article class="tr-carte rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/mains-3d.webp" alt="应用中的 3D 双手在手碟上敲出刚刚在 Neotone 上演奏的那个音。" loading="lazy" width="1600" height="660"></button><div class="tr-texte"><p class="tr-outil">3D 双手</p><b>你的动作，出现在屏幕上</b><p>每敲一下，应用中的 3D 双手就在同一瞬间敲出同一个音。你看到的不只是音，还有动作。</p></div></article>
       <article class="tr-carte portrait rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/pluie-de-notes-handpan-hero.webp" alt="音符雨：音符朝手碟落下，直到“现在”线；“完美！”表示一个音准时敲响。" loading="lazy" width="1080" height="1520"></button><div class="tr-texte"><p class="tr-outil">音符雨 / Handpan Hero</p><b>像 Guitar Hero 一样</b><p>音符落下，你在正确的时刻敲响它们。每一下都会被评判：正确、太早、太晚或敲错音。</p></div></article>
     </div>
     <div class="neo-cartes tr-cartes">
@@ -883,42 +906,52 @@ html,body{overflow-x:clip}
     <p class="tr-rassure rv">使用 Chrome、Edge 或 Firefox，支持电脑、平板和 Android 手机。暂不支持 iPhone 和 iPad。</p>
   </div>
 </section>
-<section id="neo-jam" class="neo">
-  <div class="w">
-    <p class="sur rv">即兴合奏现场</p>
-    <h2 class="rv">合奏开始了，你却不知道和弦。</h2>
-    <p class="lead rv">你来到一场即兴合奏。乐手们开始演奏一首曲子，只告诉你和弦：Bm、G、D、A。你不知道他们在什么调上。打开快速 Jam（播放 › 即兴演奏）：点几下，你就知道该弹哪个音阶，你的 Neotone 也能跟上。</p>
-    <div class="jam-etapes">
-      <article class="tr-carte jam-etape rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/zh/jam-accords.webp" alt="快速 Jam“我不知道”：按顺序记下的和弦 Bm、G、D、A，下方是大调与小调和弦网格，以及“查找调性”按钮。" loading="lazy" width="1600" height="1012"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">1</span><p class="tr-outil">快速 Jam · 我不知道</p><b>记下和弦</b><p>按别人告诉你的顺序：在网格里点选，或直接输入。不需要乐理。</p></div></article>
-      <article class="tr-carte jam-etape rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/zh/jam-tonalite.webp" alt="结果：“这些和弦存在于 B 天然小调”“你所有的和弦都属于这个音阶”，每个和弦标出级数，以及其他可能的解读：D 大调和 A 大调。" loading="lazy" width="1600" height="556"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">2</span><p class="tr-outil">🔎 查找调性</p><b>应用找出调性</b><p>这里是 B 天然小调（b 小调）：四个和弦都在这个音阶里。它也会列出其他可能的解读。</p></div></article>
-      <article class="tr-carte jam-etape sans-image rv" data-a="g"><div class="tr-texte"><span class="jam-num" aria-hidden="true">3</span><p class="tr-outil">⚡ 开始吧</p><b>你的 Neotone，用上对的音阶</b><p>应用把和弦排布到你的乐器上，并把这首曲子存进你的曲目。如果你的 Neotone 缺少某些音，它会为这首曲子按其调性定制一个音阶，不改动你自己的音阶。再通过 Neotone 连接把它发送到你的 Neotone。</p><a class="tr-lien" href="#neo-lien">查看 Neotone 连接</a></div></article>
-    </div>
-    <figure class="neo-capture jam-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/zh/jam-tonalites.webp" alt="快速 Jam“我知道调”：彩色的 12 个调，以及音阶类型：大调、天然小调、和声小调、小调旋律。" loading="lazy" width="1600" height="739"></button><figcaption>别人告诉你调了？直接选：12 个调，大调或三种小调。<small class="tr-mention">应用截图，与实际显示一致。</small></figcaption></figure>
-  </div>
-</section>
 
 <section id="neo-part" class="neo">
   <div class="w">
     <div class="neo-deux">
       <div>
-        <p class="sur rv">你真正会弹的音阶有几个？</p>
-        <h2 class="rv">当音的位置变来变去，你不会迷失吗？</h2>
-        <p class="lead rv">我曾经就是这样。在 Neotone 上，你换了音阶，熟悉的路径就不见了：手在摸索，脑子超载。这就是认知混乱。于是我们又回到熟悉的音阶，原本什么都能演奏的乐器，只发挥了它的一小部分。</p>
+        <p class="sur rv">电子手碟的难题</p>
+        <h2 class="rv">每加载一个音阶，我就失去了方向。</h2>
+        <p class="lead rv">收到 Neotone 的时候，我很惊喜：所有音阶，所有调性。然后我加载了第二个音阶。我的手伸向之前那个音的位置……可那个音已经不在那里了。</p>
+        <p class="lead rv">每个新音阶都会移动音的位置。你的手学会的东西不再有效：你寻找、犹豫，脑子超载。我把它叫作<b>认知混乱</b>。于是我们像所有人一样：回到自己熟悉的两三个音阶，而这件本可以演奏一切的乐器，只用上了一小部分。</p>
         <blockquote class="rv">“你指下的音，从来不会两次相同。”</blockquote>
       </div>
-      <figure class="neo-capture rv" data-a="d"><img src="/handpan-app/img/c28/neotone-logique-mains.webp" alt="应用中的 Neotone Mutant 处于逻辑模式：双手演奏和弦，下方是七个彩色音级。" loading="lazy" width="1600" height="990"><figcaption>和弦响起：双手展示动作。</figcaption></figure>
+      <figure class="bonhomme perdu rv" data-a="d"><svg viewBox="0 0 300 260" role="img" aria-labelledby="bh-t"><title id="bh-t">一个小人四处张望：彩色的音符散落各处。</title>
+<line class="bh-chemin" x1="52" y1="232" x2="248" y2="232" stroke="#c8a866" stroke-width="2" stroke-dasharray="4 6"/>
+<g fill="none" stroke="#f4ebd9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150 116v58"/><path d="M150 174l-22 46M150 174l22 46"/><path d="M150 132l-34-28M150 132l34-28"/>
+</g>
+<g class="bh-tete"><circle cx="150" cy="92" r="23" fill="#0b0d17" stroke="#f4ebd9" stroke-width="5"/>
+<circle cx="142" cy="88" r="3" fill="#f4ebd9"/><circle cx="158" cy="88" r="3" fill="#f4ebd9"/>
+<path class="bh-moue" d="M140 103q5-5 10 0t10 0" fill="none" stroke="#f4ebd9" stroke-width="3" stroke-linecap="round"/>
+<path class="bh-sourire" d="M140 100q10 9 20 0" fill="none" stroke="#f4ebd9" stroke-width="3" stroke-linecap="round"/></g>
+<g class="bh-q" fill="#c8a866" font-family="Fraunces,Georgia,serif" font-weight="700"><text x="100" y="62" font-size="30">?</text><text x="186" y="48" font-size="24">?</text><text x="206" y="86" font-size="20">?</text></g>
+<g><circle class="bh-point" r="9" fill="#EF4444" transform="translate(40 40)"/><circle class="bh-point" r="9" fill="#F97316" transform="translate(250 60)"/><circle class="bh-point" r="9" fill="#EAB308" transform="translate(60 190)"/><circle class="bh-point" r="9" fill="#22C55E" transform="translate(262 182)"/><circle class="bh-point" r="9" fill="#38BDF8" transform="translate(150 24)"/><circle class="bh-point" r="9" fill="#5050FF" transform="translate(22 118)"/><circle class="bh-point" r="9" fill="#EB00FF" transform="translate(280 122)"/></g>
+</svg><figcaption>每换一个新音阶时的我。</figcaption></figure>
+    </div>
+    <div class="chaos rv" data-chaos data-compteur="{i} / {n}" data-legende-c="没有参照：音阶变了，音的位置也变了。你的和弦去哪儿了？" data-legende-l="逻辑模式：你换了音阶，你的参照留在原位。">
+      <div class="chaos-cadre">
+        <figure data-etat="c" data-premier><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/chaos-1.webp" alt="应用中，一台 Neotone 加载了第一个音阶：各个音在各自的位置上。" loading="lazy" width="1600" height="1000"></button><figcaption>没有参照：一个音阶……</figcaption></figure>
+        <figure data-etat="c"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/chaos-2.webp" alt="同一台 Neotone 换音阶之后：音的位置变了。" loading="lazy" width="1600" height="1000"></button><figcaption>另一个音阶：一切都移动了。</figcaption></figure>
+        <figure data-etat="c"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/chaos-3.webp" alt="第三个音阶：音的位置又变了。" loading="lazy" width="1600" height="1000"></button><figcaption>再换一个。</figcaption></figure>
+        <figure data-etat="l" data-premier><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/logique-1.webp" alt="逻辑模式下的 Neotone：各级音用颜色标出，各在其位。" loading="lazy" width="1600" height="1000"></button><figcaption>逻辑模式：参照保持不变。</figcaption></figure>
+        <figure data-etat="l"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/logique-2.webp" alt="逻辑模式下换到另一个调的 Neotone：颜色和位置都一样。" loading="lazy" width="1600" height="1000"></button><figcaption>换了调，位置不变。</figcaption></figure>
+      </div>
+      <div class="chaos-cmd js-seul"><button type="button" class="bouton-js chaos-change">⟳ 换一个音阶</button><button type="button" class="interrupteur chaos-logique" role="switch" aria-checked="false"><span class="rail" aria-hidden="true"></span>逻辑模式</button></div>
+      <p class="chaos-legende js-seul" aria-live="polite"></p>
+      <p class="tr-mention" style="text-align:center">应用截图，与屏幕显示一致。</p>
     </div>
     <div class="neo-jauge rv" aria-label="你在 Neotone 上能演奏的范围：没有参照时与使用应用时">
       <div><span>没有参照</span><i style="--p:.14"></i><small>你已经熟悉的音阶</small></div>
       <div><span>使用应用</span><i style="--p:1"></i><small>整个乐器，一目了然</small></div>
     </div>
-    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">用颜色看我的 Neotone</a><p class="rassure">首月免费。连接你的 Neotone 始终免费。</p></div>
   </div>
 </section>
 
 <section id="neo-repere" class="neo">
   <div class="w">
-    <p class="sur rv">我为你准备的</p>
+    <p class="sur rv">我打造的解决方案</p>
     <p class="neo-grand rv">逻辑模式</p>
     <h2 class="rv">一套适用于大调和小调音阶的演奏逻辑。</h2>
     <p class="lead rv">换调时，你什么都不用重新学。</p>
@@ -942,34 +975,45 @@ html,body{overflow-x:clip}
       </div>
     </div>
     <figure class="neo-capture moyen rv"><img src="/handpan-app/img/c28/neotone-logique-7-degres.webp" alt="Neotone Mutant 上的逻辑模式：七个音级排成一行，各有其颜色：平衡、冲劲、冒险、放松、紧张、怀旧、神秘。" loading="lazy" width="1600" height="990"><figcaption>平衡、冲劲、冒险、放松、紧张、怀旧、神秘。</figcaption></figure>
-    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">试试逻辑模式</a><p class="rassure">首月免费。连接你的 Neotone 始终免费。</p></div>
-  </div>
-</section>
-
-<section id="neo-constellations" class="neo">
-  <div class="w">
-    <p class="sur rv">记住和弦</p>
-    <h2 class="rv">不同类型的星座。</h2>
-    <p class="lead rv">每个和弦都画成一个星座：你先看到形状，再看到路径，然后是双手。</p>
-    <div class="neo-traces">
+    <div class="honnete rv" id="neo-constellations">
+      <h3>逻辑模式做不到的事</h3>
+      <p>它涵盖<b>所有调性下的所有大调和小调音阶</b>。它不能取代所有音阶：五声音阶、Pygmy 以及你的自定义音阶保留各自的位置。</p>
+      <p>对这些音阶，应用会向你展示<b>它们和弦的星座图</b>：先看形状，再看路径，再看双手。你可以把它们打印成乐谱或卡片，并记住它们。</p>
+      <div class="neo-traces">
       <figure class="rv" data-a="g"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-fermee.webp" alt="V 级“紧张”和弦（A 小三和弦）在 Neotone 上以闭合星座显示" loading="lazy"><figcaption><b>闭合</b>一眼看清和弦的形状。</figcaption></figure>
       <figure class="rv"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-ouverte.webp" alt="同一和弦的开放星座，Neotone" loading="lazy"><figcaption><b>开放</b>音的路径，让你看到移动。</figcaption></figure>
       <figure class="rv" data-a="d"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-mains.webp" alt="同一和弦的双手路径，Neotone" loading="lazy"><figcaption><b>双手</b>哪只手、哪个音：读懂你的演奏。</figcaption></figure>
     </div>
+    </div>
+    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">试试逻辑模式</a><p class="rassure">首月免费。连接你的 Neotone 始终免费。</p></div>
   </div>
 </section>
 
-<section id="neo-lien" class="neo">
+<section id="neo-voix" class="neo">
   <div class="w">
-    <p class="sur rv">应用与你的 Neotone</p>
-    <p class="neo-grand rv">Neotone 连接</p>
-    <h2 class="rv">你的 Neotone 与应用实时同步。</h2>
-    <p class="lead rv">你在应用里准备好音阶，它们就会传到你的 Neotone 上。而且你随时都能看到加载了什么。</p>
-        <div class="neo-carrousel rv" data-carrousel aria-roledescription="轮播" aria-label="Neotone 连接，逐个选项卡">
-      <div class="nc-onglets" role="tablist"><button type="button" role="tab" aria-selected="true" data-i="0">① 状态<i></i></button><button type="button" role="tab" aria-selected="false" data-i="1">② 记忆（Quick Load）<i></i></button><button type="button" role="tab" aria-selected="false" data-i="2">③ 音阶<i></i></button><button type="button" role="tab" aria-selected="false" data-i="3">③ 音阶 · 重复项<i></i></button><button type="button" role="tab" aria-selected="false" data-i="4">④ 录音<i></i></button></div>
-      <div class="nc-cadre"><img src="/handpan-app/img/neotone-v2/zh/connexion-etat.webp" alt="“状态”选项卡：显示的手碟、最后已知的音阶、wifi、USB 和标准音。" width="1955" height="1222" style="object-position:0% 0" class=on loading="eager"><img src="/handpan-app/img/neotone-v2/zh/connexion-quickload-glisser.webp" alt="手碟示意图，每个区域标有其记忆名称：把音阶拖上去即可替换该区域的记忆。" width="1108" height="779" style="object-fit:contain;background:#1c1f2a" loading="lazy"><img src="/handpan-app/img/neotone-v2/zh/connexion-synchro.webp" alt="“音阶”选项卡：左边是应用，右边是乐器，“同步”按钮双向同步。" width="1916" height="1198" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/zh/connexion-doublons.webp" alt="两个相同的音阶并排显示，选择保留哪一个及其名称。" width="1510" height="944" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/zh/connexion-enregistrements.webp" alt="“录音”选项卡：文件夹、录音列表，试听、下载、整理。" width="1916" height="1198" style="object-position:0% 0" loading="lazy"></div>
-      <div class="nc-textes" aria-live="polite"><p data-i="0" class=on>你的 Neotone 上加载的音阶、它的标准音、连接状态：演奏前你就清楚自己的状况。</p><p data-i="1">可视化 Quick Load：抓起一个音阶，放到你手碟的某个区域上。点击，放下。为演出准备一套 Quick Load，为上课准备另一套，一个动作就能切换。</p><p data-i="2">你在应用和 Neotone 账户中的音阶，双向同步。一边缺少的，就从另一边补过来。</p><p data-i="3">同样的音、同样的八度、同样的标准音：应用会找出副本。你选择保留哪一个，其余的会合并进去。</p><p data-i="4">你的 Neotone 录下的内容：试听、下载、分文件夹整理。还能让你的 Neotone 播放 MIDI 文件。</p></div>
+    <p class="sur rv">需求 · 边弹边唱</p>
+    <h2 class="rv">你的声音和手碟互相打架。</h2>
+    <p class="cas-voix rv">“我一唱歌，手碟就盖过了我的声音：我们挤在同样的音里。”</p>
+    <p class="lead rv">逻辑模式有三种排列。音的位置不变，只有八度改变。你为自己的声音或另一件乐器留出空间。</p>
+    <div class="tess rv" data-tess>
+      <div class="tess-choix" role="group" aria-label="三种排列">
+        <button type="button" data-d="profond" aria-pressed="true" data-texte="&lt;b&gt;🌑 深沉&lt;/b&gt;，从 &lt;span class=&quot;note&quot; data-n=&quot;C&quot; data-o=&quot;2&quot;&gt;C2&lt;/span&gt; 到 &lt;span class=&quot;note&quot; data-n=&quot;G&quot; data-o=&quot;4&quot;&gt;G4&lt;/span&gt;：手碟下沉到低音区，把高音区留给&lt;b&gt;高音嗓音&lt;/b&gt;。">🌑 深沉</button>
+        <button type="button" data-d="brillant" aria-pressed="false" data-texte="&lt;b&gt;☀️ 明亮&lt;/b&gt;，从 &lt;span class=&quot;note&quot; data-n=&quot;C&quot; data-o=&quot;3&quot;&gt;C3&lt;/span&gt; 到 &lt;span class=&quot;note&quot; data-n=&quot;G&quot; data-o=&quot;5&quot;&gt;G5&lt;/span&gt;：手碟上升到高音区，把低音区留给&lt;b&gt;低音嗓音&lt;/b&gt;。">☀️ 明亮</button>
+        <button type="button" data-d="ample" aria-pressed="false" data-texte="&lt;b&gt;🌈 宽广&lt;/b&gt;，从 &lt;span class=&quot;note&quot; data-n=&quot;C&quot; data-o=&quot;2&quot;&gt;C2&lt;/span&gt; 到 &lt;span class=&quot;note&quot; data-n=&quot;G&quot; data-o=&quot;5&quot;&gt;G5&lt;/span&gt;，在第 4 个八度留出空档：那是&lt;b&gt;中音嗓音&lt;/b&gt;的位置。">🌈 宽广</button>
+      </div>
+      <div class="tess-schema" aria-hidden="true">
+        <span class="lbl">你的手碟</span><div class="tess-piste tess-pan"><i style="left:0;width:72.1%"></i></div>
+        <span class="lbl">留给你声音的空间</span><div class="tess-piste tess-voix"><i style="left:72.1%;width:27.9%"></i></div>
+        <div class="tess-axe"><span style="left:0%"><span class="note" data-n="C" data-o="2">C2</span></span><span style="left:27.9%"><span class="note" data-n="C" data-o="3">C3</span></span><span style="left:55.8%"><span class="note" data-n="C" data-o="4">C4</span></span><span style="left:83.7%"><span class="note" data-n="C" data-o="5">C5</span></span><span style="left:100%"><span class="note" data-n="G" data-o="5">G5</span></span></div>
+      </div>
+      <p class="tess-texte" aria-live="polite"><b>🌑 深沉</b>，从 <span class="note" data-n="C" data-o="2">C2</span> 到 <span class="note" data-n="G" data-o="4">G4</span>：手碟下沉到低音区，把高音区留给<b>高音嗓音</b>。</p>
     </div>
+    <div class="voix-usages">
+      <article class="rv" data-a="g"><b>你的声音，或另一件乐器</b><p>每种排列都会空出一段频率范围。你的声音、长笛或小提琴都能在那里安放，不必和手碟争抢。</p></article>
+      <article class="rv" data-a="d"><b>两台手碟，同一个音阶</b><p>你们各选一种不同的排列：演奏同一个音阶，却在两个不同的八度，两台手碟彼此互补。</p></article>
+    </div>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/dispositions.webp" alt="在应用中选择排列：深沉、明亮、宽广。" loading="lazy" width="1600" height="1000"></button><figcaption>在应用中选择排列。</figcaption></figure>
+    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">试试逻辑模式</a><p class="rassure">首月免费。连接你的 Neotone 始终免费。</p></div>
   </div>
 </section>
 
@@ -979,22 +1023,181 @@ html,body{overflow-x:clip}
     <p class="neo-grand rv">声音图集</p>
     <h2 class="rv">不必再背音阶名称。去旅行吧。</h2>
     <p class="lead rv">Amara、Kurd、Hijaz……这些名字不会告诉你将感受到什么。在声音图集里，你从世界上的一个地区出发。每个音阶都用一句话讲给你听，你听一听，它就落在你的手碟上，用你选择的调。</p>
-    <figure class="neo-capture at-vue rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/vue.webp" alt="应用中的声音图集，经典视图：凯尔特地区、D 调的 Amara 音阶、它的一句话介绍“最受欢迎的音阶。自然、流畅，如雨般令人怀念。”以及音乐演示按钮；左侧是放在手碟上的 Amara 和它的和弦 Dm、F、Am。" loading="lazy" width="1600" height="730"></button><figcaption>凯尔特，D 调 Amara：音阶已经在手碟上，和弦就在下方。<small class="tr-mention">声音图集，经典视图。应用截图，与实际显示一致。</small></figcaption></figure>
+    <figure class="neo-capture at-vue rv"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/atlas/fr/vue.webp" alt="应用中的声音图集，经典视图：D 调 Kurd 音阶、它的一句话介绍和“音乐演示”按钮；左侧是摆放在手碟上的音阶及其和弦。" loading="lazy" width="1600" height="730"></button><figcaption><span class="note" data-n="D">D</span> 调 Kurd，最知名的手碟音阶：已经摆放在乐器上，和弦就在下方。<small class="tr-mention">声音图集，经典视图（发现 › 声音图集）。应用截图，与屏幕显示一致。</small></figcaption></figure>
     <div class="at-voyage" data-at-voyage>
       <div class="at-tete rv"><h3>五个停靠站，来自世界八个地区</h3><div class="at-fleches"><button type="button" class="at-fleche" data-at="-1" aria-label="上一个地区"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="at-fleche" data-at="1" aria-label="下一个地区"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
       <ol class="at-rail" tabindex="0" aria-label="声音图集的地区">
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/celtique.webp" alt="声音图集，凯尔特地区：D 调 Amara 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">凯尔特<span>D 调 Amara</span></p><b>雾中的森林与古老传说</b><p>这里是 Amara 的家，人人都提到的那个音阶。图集只是简单地告诉你它是什么：自然、流畅，如雨般令人怀念。</p><p class="at-gammes">Amara · Celtic Major · Dorian · Aeolian · B‑Mourn</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/orient.webp" alt="声音图集，东方地区：A 调 Hijaz 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">东方<span>A 调 Hijaz</span></p><b>沙漠的暖风</b><p>Hijaz 和它相隔半音的两个音：一种令人着迷的张力，带着弗拉门戈与东方的色彩。</p><p class="at-gammes">Hijaz · Hijaz Kar · Romanian Hijaz · Maqam Rast · Maqam Nahawand</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/afrique.webp" alt="声音图集，非洲地区：F 调 Pygmy 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">非洲<span>F 调 Pygmy</span></p><b>大地的节奏</b><p>Pygmy，柔和而质朴，灵感来自阿卡族的多声部合唱。五个音，恍惚感随即而来。</p><p class="at-gammes">Pygmy · Low Pygmy · Ashakiran · Saladin · Equinox</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/japon.webp" alt="声音图集，日本地区：E 调 Hirajoshi 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">日本<span>E 调 Hirajoshi</span></p><b>禅意庭园、筝与樱花</b><p>Hirajoshi，筝的经典音阶：优雅、内敛，五个音为寂静留出空间。</p><p class="at-gammes">Akebono · Kokin‑Joshi · Iwato · Hirajoshi · Sakura</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/iles.webp" alt="声音图集，岛屿地区：G 调 Sabye 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">岛屿<span>G 调 Sabye</span></p><b>蓝色泻湖，开阔的地平线</b><p>Sabye，纯粹的希望：明亮、轻盈，坚定地积极。音程均匀，毫无摩擦。</p><p class="at-gammes">Sabye · Jibuk · Paradise · Voyager · Lydian</p></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/celtique.webp" alt="声音图集，凯尔特地区：D 调 Amara 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">凯尔特<span><span class="note" data-n="D">D</span> 调 Amara</span></p><b>雾中的森林与古老传说</b><p>这里是 Amara 的家，人人都提到的那个音阶。图集只是简单地告诉你它是什么：自然、流畅，如雨般令人怀念。</p><p class="at-gammes">Amara · Celtic Major · Dorian · Aeolian · B‑Mourn</p><button type="button" class="bouton-js at-ecoute" data-g="amara" data-k="D" data-stop="■ 停止" aria-pressed="false" hidden><span class="lib">▶ 听它的音</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/orient.webp" alt="声音图集，东方地区：A 调 Hijaz 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">东方<span><span class="note" data-n="A">A</span> 调 Hijaz</span></p><b>沙漠的暖风</b><p>Hijaz 和它相隔半音的两个音：一种令人着迷的张力，带着弗拉门戈与东方的色彩。</p><p class="at-gammes">Hijaz · Hijaz Kar · Romanian Hijaz · Maqam Rast · Maqam Nahawand</p><button type="button" class="bouton-js at-ecoute" data-g="hijaz" data-k="A" data-stop="■ 停止" aria-pressed="false" hidden><span class="lib">▶ 听它的音</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/afrique.webp" alt="声音图集，非洲地区：F 调 Pygmy 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">非洲<span><span class="note" data-n="F">F</span> 调 Pygmy</span></p><b>大地的节奏</b><p>Pygmy，柔和而质朴，灵感来自阿卡族的多声部合唱。五个音，恍惚感随即而来。</p><p class="at-gammes">Pygmy · Low Pygmy · Ashakiran · Saladin · Equinox</p><button type="button" class="bouton-js at-ecoute" data-g="pygmy" data-k="F" data-stop="■ 停止" aria-pressed="false" hidden><span class="lib">▶ 听它的音</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/japon.webp" alt="声音图集，日本地区：E 调 Hirajoshi 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">日本<span><span class="note" data-n="E">E</span> 调 Hirajoshi</span></p><b>禅意庭园、筝与樱花</b><p>Hirajoshi，筝的经典音阶：优雅、内敛，五个音为寂静留出空间。</p><p class="at-gammes">Akebono · Kokin‑Joshi · Iwato · Hirajoshi · Sakura</p><button type="button" class="bouton-js at-ecoute" data-g="hirajoshi" data-k="E" data-stop="■ 停止" aria-pressed="false" hidden><span class="lib">▶ 听它的音</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/iles.webp" alt="声音图集，岛屿地区：G 调 Sabye 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">岛屿<span><span class="note" data-n="G">G</span> 调 Sabye</span></p><b>蓝色泻湖，开阔的地平线</b><p>Sabye，纯粹的希望：明亮、轻盈，坚定地积极。音程均匀，毫无摩擦。</p><p class="at-gammes">Sabye · Jibuk · Paradise · Voyager · Lydian</p><button type="button" class="bouton-js at-ecoute" data-g="sabye" data-k="G" data-stop="■ 停止" aria-pressed="false" hidden><span class="lib">▶ 听它的音</span></button></div></li>
       </ol>
+    </div>
+    <div class="at-jeu rv" data-atlas-jeu data-titre="{k} 调 {g}" data-titre-min="0" data-tonalite="调" hidden>
+      <h3>轮到你了：一个地区，一个音阶，一个调</h3>
+      <p>点一个地区查看它的音阶，再点花朵上的一个音来换调。▶ 会逐个音演奏这个音阶，从最低到最高，再回来。</p>
+      <div class="aj-grille">
+        <div class="aj-fleur" role="group" aria-label="十二个调"><div class="aj-coeur" aria-hidden="true"><b></b><small>中心音</small></div></div>
+        <div>
+          <p class="aj-titre">地区</p><ul class="aj-regions" aria-label="地区"><li><button type="button" data-r="celtic" data-k="D" data-gammes="amara,celtic_major,dorian,aeolian,b_mourn" aria-pressed="false">凯尔特</button></li><li><button type="button" data-r="orient" data-k="A" data-gammes="hijaz,hijaz_kar,romanian_hijaz,maqam_rast,maqam_nahawand" aria-pressed="false">东方</button></li><li><button type="button" data-r="africa" data-k="F" data-gammes="pygmy,low_pygmy,ashakiran,saladin,equinox" aria-pressed="false">非洲</button></li><li><button type="button" data-r="japan" data-k="E" data-gammes="akebono,kokin_joshi,iwato,hirajoshi,sakura" aria-pressed="false">日本</button></li><li><button type="button" data-r="islands" data-k="G" data-gammes="sabye,jibuk,paradise,voyager,lydian" aria-pressed="false">岛屿</button></li><li><button type="button" data-r="space" data-k="D" data-gammes="kurd,astral,mystic,cosmos,moon" data-defaut aria-pressed="false">太空</button></li></ul>
+          <p class="aj-titre">音阶</p><ul class="aj-gammes" aria-label="该地区的音阶"></ul>
+          <div class="aj-sel"><b aria-live="polite"></b><ol class="aj-notes" aria-label="音阶中的音"></ol>
+            <div class="aj-cmd"><button type="button" class="bouton-js plein aj-jouer" data-play="▶ 听这个音阶" data-stop="■ 停止" aria-pressed="false"><span class="lib">▶ 听这个音阶</span></button><button type="button" class="bouton-js aj-lent" aria-pressed="false">🐢 放慢</button></div>
+            <p class="aj-mention">声音：应用中的手碟采样。音阶在一个八度内，与图集中的排列一致。</p></div>
+        </div>
+      </div>
     </div>
     <div class="at-gestes">
       <div class="rv" data-a="g"><h3 class="at-sous">三个动作，音阶就属于你</h3><ol class="at-etapes"><li><span class="jam-num" aria-hidden="true">1</span><div><b>理解</b><p>名字下方，一句话说出音阶的性格。接着是它的性质，大调或小调，以及它的独特之处。</p></div></li><li><span class="jam-num" aria-hidden="true">2</span><div><b>聆听</b><p>“✨ 音乐演示”会播放一段 15 到 25 秒的短曲，按这个音阶的风格写成。</p></div></li><li><span class="jam-num" aria-hidden="true">3</span><div><b>用你的调来弹</b><p>点一下中央的音：十二个调像花一样展开。你选好，音阶立刻落在你的手碟上，和弦也一起。</p></div></li></ol></div>
       <figure class="neo-capture at-fleur rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/tonalite.webp" alt="在声音图集中选择调：十二个彩色的音像花一样排列在当前的调 D 周围。" loading="lazy" width="1000" height="464"></button><figcaption>十二个调，像花一样围绕着中央的音。</figcaption></figure>
     </div>
-    <div class="at-neotone rv"><b>那在你的 Neotone 上呢？</b><p>在 Studio 中使用 Neotone 连接，“⚡ 将音阶加载到我的 Neotone”会把它发送到你的乐器上：大约需要一到两分钟。想先听听？“用应用的声音试试”：通过 USB 连接的 Neotone 充当触发器，由应用来演奏这个音阶。</p><a class="tr-lien" href="#neo-lien">查看 Neotone 连接</a></div>
+    <div class="at-neotone rv"><b>那在你的 Neotone 上呢？</b><p>在图集的电子模式下，有两条路。想马上听到：“🎧 用应用的声音试试”，你的 Neotone 保留自己的音阶，由应用演奏你正在试的音阶。想用它：“⚡ 将音阶加载到我的 Neotone”，一键完成，大约需要一分钟。两者都通过 Studio 中的 Neotone 连接。</p><a class="tr-lien" href="#neo-essayer">不加载就试一个音阶</a></div>
+  </div>
+</section>
+
+<section id="neo-essayer" class="neo">
+  <div class="w">
+    <p class="sur rv">需求 · 试一个音阶</p>
+    <h2 class="rv">为了试一个音阶而加载它？每次都要等一分钟。</h2>
+    <p class="cas-voix rv">“我加载它，等待，弹了三十秒……不喜欢。然后再来一遍。”</p>
+    <p class="lead rv">有了“🎧 用应用的声音试试”，你立刻就能听到。你的 Neotone 保留自己的音阶：它充当触发器，由应用用自己的声音演奏你正在试的音阶。</p>
+    <div class="gain rv"><div><span>⚡ 加载后再试</span><b>≈ 1 分钟</b><small>每个音阶。十个音阶：大约十分钟的等待。</small></div><div class="vite"><span>🎧 用应用的声音试试</span><b>即时</b><small>从一个音阶切到另一个，无需等待。</small></div></div>
+    <ol class="cas-etapes">
+      <li class="rv" data-a="g"><span class="num" aria-hidden="true">1</span><b>连接你的 Neotone</b><p>通过 USB。它保留已加载的音阶，不会发送任何东西。</p></li>
+      <li class="rv"><span class="num" aria-hidden="true">2</span><b>在图集中选一个音阶</b><p>在电子模式下，点“🎧 用应用的声音试试”。</p></li>
+      <li class="rv" data-a="d"><span class="num" aria-hidden="true">3</span><b>敲击</b><p>你敲到哪个位置，应用就演奏所试音阶在这个位置上的音。没有对应音的位置保持静音。</p></li>
+    </ol>
+    <div class="cas-alerte rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v5M12 18v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><p><b>把你的 Neotone 静音。</b>如果它有扬声器，也会发出自己的声音：调低它的音量或拔掉耳机插头，这样你只会听到正在试的音阶。</p></div>
+    <div class="essai-demo rv" data-essai data-pad="位置" hidden>
+      <b>原理演示：八个位置</b>
+      <p>同样的位置，两个音阶。点一个位置，再切换音阶。</p>
+      <div class="ed-mode" role="group" aria-label="正在演奏的音阶"><button type="button" class="bouton-js" data-g="kurd" data-k="D" aria-pressed="true">Neotone 上已加载：<span class="note" data-n="D">D</span> 调 Kurd</button><button type="button" class="bouton-js" data-g="hijaz" data-k="A" aria-pressed="false">🎧 正在试：<span class="note" data-n="A">A</span> 调 Hijaz</button></div>
+      <ul class="ed-pads" aria-label="位置"></ul>
+      <p class="aj-mention">原理示意，不是应用截图：这里的位置按从低到高排列。在你的 Neotone 上，以它自己的排列为准。</p>
+    </div>
+    <p class="note-studio rv">你需要把 Neotone 账户关联到应用，并订阅 Studio（或使用为 Neotone 购买者保留的权限）。</p>
+  </div>
+</section>
+
+<section id="neo-lien" class="neo">
+  <div class="w">
+    <p class="sur rv">应用与你的 Neotone</p>
+    <p class="neo-grand rv">Neotone 连接</p>
+    <h2 class="rv">你的 Neotone 与应用实时同步。</h2>
+    <p class="lead rv">你在应用里准备好音阶，它们就会传到你的 Neotone 上。而且你随时都能看到加载了什么。</p>
+        <div class="cas-bloc">
+      <h3 class="rv">你的记忆位，终于看得见</h3>
+      <div class="cas-pb rv"><span class="cas-etiq">问题</span><p>在官方网站上，每个记忆位都是一个巨大的下拉列表。毫无可视化：无法一眼看出什么存在哪里。</p></div>
+      <div class="cas-sol rv"><span class="cas-etiq">解决方案</span><p><b>可视化 Quick Load</b>：把音阶拖放到你乐器的图上。18 个记忆位（外圈 1 到 9，内圈 11 到 19），以及多套配置：一套用于演出，一套用于上课。每个音阶的名称都显示在图上，环绕书写或缩写。</p></div>
+      <div class="cas-cote">
+        <figure class="moins rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/dh-officiel-liste.webp" alt="Neotone 官方网站：一个记忆位对应一长串下拉音阶列表。" loading="lazy" width="1200" height="1012"></button><figcaption><b>官方网站</b>每个位置一个下拉列表。</figcaption></figure>
+        <figure class="rv" data-a="d"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/quickload-noms.webp" alt="应用中的可视化 Quick Load：每个音阶的名称环绕在乐器图周围，逐位显示。" loading="lazy" width="1600" height="1000"></button><figcaption><b>可视化 Quick Load</b>所有记忆位，一目了然。</figcaption></figure>
+      </div>
+      <div class="cas-cote">
+        <figure class="rv" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/quickload-glisser-avant.webp" alt="可视化快速加载，准备拖放：左边是乐器图，每个区域标有其记忆名称；右边是音阶列表；一个提示框说明可以把这个音阶拖到某个记忆位上。" loading="lazy" width="1600" height="446"></button><figcaption><b>拖放</b>你抓起一个音阶，把它放到一个位置上。</figcaption></figure>
+        <figure class="rv" data-a="d"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/quickload-abrege.webp" alt="音阶名称以缩写形式直接显示在图上的各个位置。" loading="lazy" width="1110" height="1116"></button><figcaption><b>缩写名称</b>即使放满，图依然清晰。</figcaption></figure>
+      </div>
+      <p class="cas-note rv">要演奏某个记忆位，需要在 Neotone 本身上调出：先按圆顶，再按对应的音。大约需要 25 秒。</p>
+    </div>
+    <div class="cas-bloc">
+      <h3 class="rv">你的 Neotone 和应用，始终一致</h3>
+      <div class="cas-pb rv"><span class="cas-etiq">问题</span><p>一个音阶在应用里创建，另一个在乐器上设置：很快你就不知道哪个在哪儿了。</p></div>
+      <div class="cas-sol rv"><span class="cas-etiq">解决方案</span><p>同步是<b>双向的</b>：一边缺少的，会传到另一边。从应用把音阶加载到你的 Neotone：一键，大约一分钟。</p></div>
+      <div class="cas-cote">
+        <figure class="rv" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/synchro-vers-app.webp" alt="同步进行中，音阶从 Neotone 传到应用。" loading="lazy" width="1600" height="1000"></button><figcaption><b>从 Neotone 到应用</b>乐器上的音阶传到应用中。</figcaption></figure>
+        <figure class="rv" data-a="d"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/synchro-vers-neotone.webp" alt="同步进行中，音阶从应用传到 Neotone。" loading="lazy" width="1600" height="1000"></button><figcaption><b>从应用到 Neotone</b>应用中的音阶传到乐器上。</figcaption></figure>
+      </div>
+    </div>
+    <h3 class="cas-bloc rv" style="font:600 22px/1.25 var(--serif);color:var(--creme);text-align:center">Neotone 连接全览，逐个标签</h3>
+    <div class="neo-carrousel rv" data-carrousel aria-roledescription="轮播" aria-label="Neotone 连接，逐个选项卡">
+      <div class="nc-onglets" role="tablist"><button type="button" role="tab" aria-selected="true" data-i="0">① 状态<i></i></button><button type="button" role="tab" aria-selected="false" data-i="1">② 记忆（Quick Load）<i></i></button><button type="button" role="tab" aria-selected="false" data-i="2">③ 音阶<i></i></button><button type="button" role="tab" aria-selected="false" data-i="3">③ 音阶 · 重复项<i></i></button><button type="button" role="tab" aria-selected="false" data-i="4">④ 录音<i></i></button></div>
+      <div class="nc-cadre"><img src="/handpan-app/img/neotone-v2/zh/connexion-etat.webp" alt="“状态”选项卡：显示的手碟、最后已知的音阶、wifi、USB 和标准音。" width="1955" height="1222" style="object-position:0% 0" class=on loading="eager"><img src="/handpan-app/img/neotone-v2/zh/connexion-quickload-glisser.webp" alt="手碟示意图，每个区域标有其记忆名称：把音阶拖上去即可替换该区域的记忆。" width="1108" height="779" style="object-fit:contain;background:#1c1f2a" loading="lazy"><img src="/handpan-app/img/neotone-v2/zh/connexion-synchro.webp" alt="“音阶”选项卡：左边是应用，右边是乐器，“同步”按钮双向同步。" width="1916" height="1198" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/zh/connexion-doublons.webp" alt="两个相同的音阶并排显示，选择保留哪一个及其名称。" width="1510" height="944" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/zh/connexion-enregistrements.webp" alt="“录音”选项卡：文件夹、录音列表，试听、下载、整理。" width="1916" height="1198" style="object-position:0% 0" loading="lazy"></div>
+      <div class="nc-textes" aria-live="polite"><p data-i="0" class=on>你的 Neotone 上加载的音阶、它的标准音、连接状态：演奏前你就清楚自己的状况。</p><p data-i="1">可视化 Quick Load：抓起一个音阶，放到你手碟的某个区域上。点击，放下。为演出准备一套 Quick Load，为上课准备另一套，一个动作就能切换。</p><p data-i="2">你在应用和 Neotone 账户中的音阶，双向同步。一边缺少的，就从另一边补过来。</p><p data-i="3">同样的音、同样的八度、同样的标准音：应用会找出副本。你选择保留哪一个，其余的会合并进去。</p><p data-i="4">你的 Neotone 录下的内容：试听、下载、分文件夹整理。还能让你的 Neotone 播放 MIDI 文件。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="neo-jam" class="neo">
+  <div class="w">
+    <p class="sur rv">即兴合奏现场</p>
+    <h2 class="rv">合奏开始了，你却不知道和弦。</h2>
+    <p class="lead rv">你来到一场即兴合奏。乐手们开始演奏一首曲子，只告诉你和弦：<span class="note" data-n="B" data-s="m">Bm</span>、<span class="note" data-n="G">G</span>、<span class="note" data-n="D">D</span>、<span class="note" data-n="A">A</span>。你不知道他们在什么调上。打开快速 Jam（播放 › 即兴演奏）：点几下，你就知道该弹哪个音阶，你的 Neotone 也能跟上。</p>
+    <div class="jam-etapes">
+      <article class="tr-carte jam-etape rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/zh/jam-accords.webp" alt="快速 Jam“我不知道”：按顺序记下的和弦 Bm、G、D、A，下方是大调与小调和弦网格，以及“查找调性”按钮。" loading="lazy" width="1600" height="1012"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">1</span><p class="tr-outil">快速 Jam · 我不知道</p><b>记下和弦</b><p>按别人告诉你的顺序：在网格里点选，或直接输入。不需要乐理。</p></div></article>
+      <article class="tr-carte jam-etape rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/zh/jam-tonalite.webp" alt="结果：“这些和弦存在于 B 天然小调”“你所有的和弦都属于这个音阶”，每个和弦标出级数，以及其他可能的解读：D 大调和 A 大调。" loading="lazy" width="1600" height="556"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">2</span><p class="tr-outil">🔎 查找调性</p><b>应用找出调性</b><p>这里是 <span class="note" data-n="B">B</span> 天然小调：四个和弦都在这个音阶里。它也会列出其他可能的解读。</p></div></article>
+      <article class="tr-carte jam-etape sans-image rv" data-a="g"><div class="tr-texte"><span class="jam-num" aria-hidden="true">3</span><p class="tr-outil">⚡ 开始吧</p><b>你的 Neotone，用上对的音阶</b><p>应用把和弦排布到你的乐器上，并把这首曲子存进你的曲目。如果你的 Neotone 缺少某些音，它会为这首曲子按其调性定制一个音阶，不改动你自己的音阶。再通过 Neotone 连接把它发送到你的 Neotone。</p><a class="tr-lien" href="#neo-lien">查看 Neotone 连接</a></div></article>
+    </div>
+    <figure class="neo-capture jam-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/zh/jam-tonalites.webp" alt="快速 Jam“我知道调”：彩色的 12 个调，以及音阶类型：大调、天然小调、和声小调、小调旋律。" loading="lazy" width="1600" height="739"></button><figcaption>别人告诉你调了？直接选：12 个调，大调或三种小调。<small class="tr-mention">应用截图，与实际显示一致。</small></figcaption></figure>
+  </div>
+</section>
+
+<section id="neo-chanson" class="neo">
+  <div class="w">
+    <p class="sur rv">需求 · 弹你自己的歌</p>
+    <h2 class="rv">你有和弦和歌词，缺的是一份看得懂的乐谱。</h2>
+    <p class="cas-voix rv">“我在网上找到一首歌的和弦。可在手碟上，我不知道该在哪里弹，也不知道在哪个字上换和弦。”</p>
+    <p class="lead rv">在“弹我的歌”里，粘贴和弦和歌词。应用会把和弦图放到正确的字上，找出主歌和副歌，并打开谱架让你演奏。在 Neotone 上，和弦图遵循逻辑排列。</p>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/chanson-formulaire.webp" alt="“在我的手碟上弹我的歌”，“我的曲子”步骤：把和弦写在歌词上方粘贴进来的输入框，附有主歌和副歌的示例；旁边是“上传文件”和“快速即兴”。" loading="lazy" width="1600" height="1098"></button><figcaption>应用中的表单：你把和弦写在歌词上方粘贴进来，并标出主歌和副歌，就像示例那样。<small class="tr-mention">应用截图，按实际显示（此处为法语界面）。</small></figcaption></figure>
+    <ol class="cas-etapes">
+      <li class="rv" data-a="g"><span class="num" aria-hidden="true">1</span><b>你粘贴</b><p>和弦和歌词，来源不限。</p></li>
+      <li class="rv"><span class="num" aria-hidden="true">2</span><b>应用整理</b><p>和弦图落在正确的字上，找出主歌和副歌。</p></li>
+      <li class="rv" data-a="d"><span class="num" aria-hidden="true">3</span><b>你演奏</b><p>在谱架上：歌曲滚动，你边唱边弹。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="neo-partition" class="neo">
+  <div class="w">
+    <p class="sur rv">需求 · 留下记录，记住和弦</p>
+    <h2 class="rv">看不见的曲子，很快就会忘记。</h2>
+    <p class="lead rv">乐谱编辑器用图像写出你的曲子。五种查看方式：和弦序列、仅乐器、完整乐谱、带歌词和和弦图的歌曲，或网格。可以导出为 PDF 或 PNG，并有省墨选项。</p>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/partition-editeur.webp" alt="应用中的乐谱编辑器：一首带和弦图的曲子。" loading="lazy" width="1600" height="1000"></button><figcaption>乐谱编辑器。</figcaption></figure>
+    <div class="cas-bloc">
+      <h3 class="rv">和弦卡片</h3>
+      <p class="rv">可以打印，也可以在屏幕上使用：在手机上一张一张看，在 iPad 或电脑上铺成一桌。看和弦，弹出来，翻过卡片。</p>
+      <div class="neo-deux" style="margin-top:22px;align-items:start">
+        <figure class="cas-un rv" style="margin:0" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/cartes.webp" alt="应用中的和弦卡片，像铺在桌上一样排开。" loading="lazy" width="1600" height="1000"></button><figcaption>应用中的和弦卡片。</figcaption></figure>
+        <div class="rv" data-a="d"><p style="color:var(--creme);font-weight:700">试一试：翻开卡片</p><p style="color:var(--creme2);font-size:15px">示例：<span class="note" data-n="D">D</span> 调 Kurd 的和弦。背面是和弦的组成音。</p><ul class="cartes-jeu"><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="翻转卡片"><span class="face recto"><span class="note" data-n="D" data-s="m">Dm</span><small>↻</small></span><span class="face verso"><span class="note" data-n="D">D</span> · <span class="note" data-n="F">F</span> · <span class="note" data-n="A">A</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="翻转卡片"><span class="face recto"><span class="note" data-n="F">F</span><small>↻</small></span><span class="face verso"><span class="note" data-n="F">F</span> · <span class="note" data-n="A">A</span> · <span class="note" data-n="C">C</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="翻转卡片"><span class="face recto"><span class="note" data-n="G" data-s="m">Gm</span><small>↻</small></span><span class="face verso"><span class="note" data-n="G">G</span> · <span class="note" data-n="Bb">Bb</span> · <span class="note" data-n="D">D</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="翻转卡片"><span class="face recto"><span class="note" data-n="A" data-s="m">Am</span><small>↻</small></span><span class="face verso"><span class="note" data-n="A">A</span> · <span class="note" data-n="C">C</span> · <span class="note" data-n="E">E</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="翻转卡片"><span class="face recto"><span class="note" data-n="Bb">Bb</span><small>↻</small></span><span class="face verso"><span class="note" data-n="Bb">Bb</span> · <span class="note" data-n="D">D</span> · <span class="note" data-n="F">F</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="翻转卡片"><span class="face recto"><span class="note" data-n="C">C</span><small>↻</small></span><span class="face verso"><span class="note" data-n="C">C</span> · <span class="note" data-n="E">E</span> · <span class="note" data-n="G">G</span></span></button></li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="neo-entrainer" class="neo">
+  <div class="w">
+    <p class="sur rv">需求 · 独自进步</p>
+    <h2 class="rv">一个人练习时，没人告诉你音对不对，也没人告诉你节奏准不准。</h2>
+    <p class="lead rv">连接 Neotone 后，“练习”通过 MIDI 听你的每一次敲击。没有大概：音对了，或者应用告诉你它期待的是哪个音。</p>
+    <div class="cas-cote">
+      <figure class="rv" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/entrainer.webp" alt="练习：手碟上七个级数的连续进行，配有 3D 双手；底部是“听”“跟弹”“按节奏演奏”，速度为 85 BPM，可用 − 和 + 调整。" loading="lazy" width="1600" height="950"></button><figcaption><b>听、跟弹、按节奏演奏</b>三个步骤，速度随手可调。</figcaption></figure>
+      <figure class="rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/m-entrainer-juste-ou-faux.webp" alt="连接 Neotone 练习：应用通过 USB 听 Neotone，要弹的音在手碟上编号，弹错后显示“应弹：F#3”。" loading="lazy" width="1600" height="1000"></button><figcaption><b>对还是错，应用都知道</b>弹错了？它会告诉你应该弹哪个音。</figcaption></figure>
+    </div>
+    <ul class="cas-liste rv">
+      <li><b>听 → 跟弹 → 按节奏演奏</b>：每个练习三个步骤。</li>
+      <li>开始前有<b>预备拍</b>，还有<b>鼓手或节拍器</b>带着你。</li>
+      <li><b>速度</b>一个手势就能调，按 − 和 +。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="neo-rythmes" class="neo">
+  <div class="w">
+    <p class="sur rv">需求 · 节奏</p>
+    <h2 class="rv">你熟悉自己的音阶，但你的节奏总在原地打转。</h2>
+    <p class="lead rv">通过“节奏与复节奏”（测试版）和节奏图集，你可以直接在手碟上，用它自己的音，学习来自世界各地的节奏。</p>
+    <div class="compteurs rv"><div><b data-compte="165">165</b><span>种节奏</span></div><div><b data-compte="22">22</b><span>个世界地区</span></div></div>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/rythme-atlas.webp" alt="应用中的节奏图集：节奏按世界地区分类。" loading="lazy" width="1600" height="1000"></button><figcaption>节奏图集：一种节奏，它的地区，然后用你手碟上的音来演奏。</figcaption></figure>
+    <div class="cas-bloc">
+      <h3 class="rv">自动加速</h3>
+      <p class="rv">在“节奏与复节奏”中，<b>⏩ 自动加速</b>会在你演奏时提高速度：默认每 4 小节 +5 BPM，最高 160 BPM。这三个数值都可以调整。在节奏编辑器和练习创建器中也能找到它。</p>
+      <div class="accel rv" data-accel data-depart="80" data-plafond="100" hidden>
+        <div class="accel-bpm" aria-live="off"><b>80</b><small>BPM</small></div>
+        <div class="accel-mesures" aria-hidden="true"></div>
+        <div class="chaos-cmd"><button type="button" class="bouton-js accel-go" data-play="▶ 看看加速" data-stop="■ 停止" aria-pressed="false"><span class="lib">▶ 看看加速</span></button></div>
+        <p>示意：从 80 到 100 BPM，每 4 小节 +5。在应用中，步长、小节数和上限都可以调整。</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1025,16 +1228,20 @@ html,body{overflow-x:clip}
   <div class="w">
     <div class="neo-deux">
       <div>
-        <p class="sur rv">多台 Neotone</p>
-        <h2 class="rv">你所有的 Neotone 都在一个账户里。</h2>
-        <p class="lead rv">每台都有自己的音阶。两台乐器合在一起，能演奏任何一台单独都弹不出的和弦。</p>
+        <p class="sur rv">需求 · 两人合奏</p>
+        <h2 class="rv">两台手碟一起弹，很快就会抢同一个音。</h2>
+        <p class="lead rv">应用会告诉你两件乐器如何互补。你所有的 Neotone 都可以放在同一个账户里，各自带着自己的音阶。</p>
       </div>
-      <div class="media rv" data-a="d"><video src="/handpan-app/img/v/duo-acoustique-neotone.mp4" poster="/handpan-app/img/v/duo-acoustique-neotone.webp" muted loop playsinline preload="none" data-auto aria-label="应用中，Neotone 与一台原声手碟并排"></video></div>
+      <div class="media rv" data-a="d"><video src="/handpan-app/img/v/duo-acoustique-neotone.mp4" poster="/handpan-app/img/v/duo-acoustique-neotone.webp" muted loop playsinline preload="none" data-auto aria-label="应用中一台 Neotone 旁边是一台原声手碟"></video></div>
     </div>
     <div class="neo-cartes trois">
-      <article class="rv" data-a="g"><b>两台 Neotone</b><p>相同位置，相差半音或三度。你的二重奏记忆都会保存。</p></article>
-      <article class="rv"><b>你的原声手碟和你的 Neotone</b><p>应用会把原声手碟缺少的音阶写入 Neotone，让它成为原声手碟的“王牌”。</p></article>
-      <article class="rv" data-a="d"><b>你身边的多个手碟</b><p>应用会计算摆放位置、指法和琶音。</p></article>
+      <article class="rv" data-a="g"><b>两台 Neotone</b><p>相同的位置，相差一个半音、一个全音或一个三度：适合问答式演奏。“加载到我的两台 Neotone”会把两个音阶都发送过去。</p></article>
+      <article class="rv"><b>你的原声手碟和你的 Neotone</b><p>混合二重奏指南针从你的原声手碟出发：应用把能与之互补的音阶写入 Neotone，让它成为原声手碟的“王牌”。</p></article>
+      <article class="rv" data-a="d"><b>二重奏的和弦</b><p>“揭示二重奏和弦”会显示两件乐器单独都弹不出的和弦。</p></article>
+    </div>
+    <div class="cas-cote">
+      <figure class="rv" data-a="g"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/duo-neotone.webp" alt="应用中并排的两台 Neotone，带着互补的音阶。" loading="lazy" width="1600" height="1000"></button><figcaption><b>两台 Neotone</b>并排，音阶互补。</figcaption></figure>
+      <figure class="rv" data-a="d"><button type="button" class="zoom-img"><!-- TODO captures zh --><img src="/handpan-app/img/neotone-v2/cas/fr/reveler-duo.webp" alt="“揭示二重奏和弦”：两件乐器一起演奏的和弦。" loading="lazy" width="1600" height="1000"></button><figcaption><b>揭示二重奏和弦</b>你们一起能弹、单独弹不出的和弦。</figcaption></figure>
     </div>
   </div>
 </section>
@@ -1089,6 +1296,7 @@ html,body{overflow-x:clip}
         </ul>
         <p class="st-groupe">Neotone 连接</p>
         <ul class="neo-liste">
+          <li>🎧 用应用的声音试听图集中的音阶，无需加载</li>
           <li>已加载的音阶、它的标准音、连接状态：演奏前你就心中有数</li>
           <li>可视化 Quick Load：抓起一个音阶，放到你的手碟上</li>
           <li>你的音阶双向同步，重复项自动找出</li>

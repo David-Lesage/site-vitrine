@@ -852,10 +852,13 @@ html,body{overflow-x:clip}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quels Neotone ?", "acceptedAnswer": {"@type": "Answer", "text": "Le Neotone¹ et le Neotone Mutant. Et tout instrument MIDI."}}, {"@type": "Question", "name": "Faut-il Studio pour relier mon Neotone ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Le relier en USB ou en MIDI est gratuit, avec ton jeu en temps réel et les exercices pour apprendre tes gammes. Studio ouvre Neotone Connexion, le mode Logique et les duos."}}, {"@type": "Question", "name": "Sur quel appareil ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur ordinateur ou tablette, dans ton navigateur. Sur un téléphone, l’écran est trop petit pour bien voir ton handpan et ses accords. Sur iPhone et iPad, Apple empêche les navigateurs de recevoir un instrument branché en USB : pour relier un pan numérique, ouvre l’app dans Web MIDI Browser, gratuit sur l’App Store."}}, {"@type": "Question", "name": "J’ai aussi un handpan acoustique.", "acceptedAnswer": {"@type": "Answer", "text": "L’app les voit ensemble : c’est le duo hybride, dans Studio. Et ton acoustique a tout le gratuit de l’app."}}, {"@type": "Question", "name": "Et si j’arrête ?", "acceptedAnswer": {"@type": "Answer", "text": "Ta carte est demandée à l’inscription, mais rien n’est prélevé avant la fin du mois offert. Ensuite, tu arrêtes quand tu veux, pour le mois suivant."}}, {"@type": "Question", "name": "Je n’ai jamais fait de solfège.", "acceptedAnswer": {"@type": "Answer", "text": "Tu commences par les couleurs et les émotions. La théorie vient quand tu la demandes."}}]}</script>
 <script src="/rv.js" defer></script>
 <style>/* drapeaux de langue (repris de /handpan-app/ le 08/12/2026 ; cible de 44 px au doigt) */.drapeaux{display:flex;align-items:center;margin:-12px -7px -12px auto;flex:none}.drapeaux a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:8px;opacity:.7;transition:opacity .2s,transform .2s}.drapeaux a:hover,.drapeaux a:focus-visible{opacity:1;transform:translateY(-1px)}.drapeaux a:focus-visible{outline:2px solid var(--creme);outline-offset:-2px}.drapeaux svg{display:block;width:30px;height:20px;border-radius:4px;overflow:hidden;outline:1px solid rgba(244,235,217,.25)}.drapeaux a[aria-current]{opacity:1}.drapeaux a[aria-current] svg{outline:2px solid var(--or);outline-offset:2px}@media(max-width:860px){.site-menu .drapeaux{margin:-6px 0 -8px -7px}}@media(max-width:420px){.drapeaux svg{width:24px;height:16px}}</style>
+<script>document.documentElement.classList.add('avec-js')</script>
+<link rel="stylesheet" href="/handpan-app/neotone-assets/neotone-cas.css">
+<script src="/handpan-app/neotone-assets/neotone-cas.js" defer></script>
 </head>
 <body>
 <canvas id="ciel"></canvas>
-<header class="site-menu"><a class="site-nom" href="/">David Lesage</a><nav aria-label="Menu du site"><a href="/">Accueil</a><a href="/neotone/">Le Neotone</a><a href="/yishama/">Yishama</a><a href="/boutique/">Boutique</a><a href="/cours/">Cours</a><a href="/handpan-app/" aria-current="page">Handpan Constellation Studio</a><a href="/blog/">Blog</a><a href="/showroom/">Showroom</a><a href="/a-propos/">À propos</a><a href="/contact/">Contact</a></nav><div class="drapeaux" role="navigation" aria-label="Langue"><a href="/handpan-app/neotone/" hreflang="fr" lang="fr" data-lang-pick="fr" title="Français" aria-label="Français" aria-current="true"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg></a><a href="/en/handpan-app/neotone/" hreflang="en" lang="en" data-lang-pick="en" title="English" aria-label="English"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg></a><a href="/es/handpan-app/neotone/" hreflang="es" lang="es" data-lang-pick="es" title="Español" aria-label="Español"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#aa151b"/><rect y=".5" width="3" height="1" fill="#f1bf00"/></svg></a><a href="/de/handpan-app/neotone/" hreflang="de" lang="de" data-lang-pick="de" title="Deutsch" aria-label="Deutsch"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#000"/><rect y=".667" width="3" height=".667" fill="#dd0000"/><rect y="1.333" width="3" height=".667" fill="#ffce00"/></svg></a><a href="/hu/handpan-app/neotone/" hreflang="hu" lang="hu" data-lang-pick="hu" title="Magyar" aria-label="Magyar"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#477050"/><rect width="3" height="1.333" fill="#fff"/><rect width="3" height=".667" fill="#ce2939"/></svg></a><a href="/zh/handpan-app/neotone/" hreflang="zh" lang="zh" data-lang-pick="zh" title="中文" aria-label="中文"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#de2910"/><polygon points="5,2 5.9,4.8 8.9,4.8 6.5,6.5 7.4,9.3 5,7.6 2.6,9.3 3.5,6.5 1.1,4.8 4.1,4.8" fill="#ffde00"/><polygon points="11,1 11.4,2.2 12.7,2.2 11.7,2.9 12.1,4.1 11,3.4 9.9,4.1 10.3,2.9 9.3,2.2 10.6,2.2" fill="#ffde00"/><polygon points="13,4 13.4,5.2 14.7,5.2 13.7,5.9 14.1,7.1 13,6.4 11.9,7.1 12.3,5.9 11.3,5.2 12.6,5.2" fill="#ffde00"/><polygon points="13,8 13.4,9.2 14.7,9.2 13.7,9.9 14.1,11.1 13,10.4 11.9,11.1 12.3,9.9 11.3,9.2 12.6,9.2" fill="#ffde00"/><polygon points="11,11 11.4,12.2 12.7,12.2 11.7,12.9 12.1,14.1 11,13.4 9.9,14.1 10.3,12.9 9.3,12.2 10.6,12.2" fill="#ffde00"/></svg></a></div></header>
+<header class="site-menu"><a class="site-nom" href="/">David Lesage</a><nav aria-label="Menu du site"><a href="/">Accueil</a><a href="/neotone/">Le Neotone</a><a href="/yishama/">Yishama</a><a href="/boutique/">Boutique</a><a href="/cours/">Cours</a><a href="/handpan-app/" aria-current="page">Handpan Constellation Studio</a><a href="/blog/">Blog</a><a href="/showroom/">Showroom</a><a href="/a-propos/">À propos</a><a href="/contact/">Contact</a></nav><button type="button" class="notation-bascule" data-notation hidden aria-pressed="false" aria-label="Afficher les notes en Do Ré Mi ou en A B C"><span data-v="s">Do Ré Mi</span><span data-v="l">A B C</span></button><div class="drapeaux" role="navigation" aria-label="Langue"><a href="/handpan-app/neotone/" hreflang="fr" lang="fr" data-lang-pick="fr" title="Français" aria-label="Français" aria-current="true"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg></a><a href="/en/handpan-app/neotone/" hreflang="en" lang="en" data-lang-pick="en" title="English" aria-label="English"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg></a><a href="/es/handpan-app/neotone/" hreflang="es" lang="es" data-lang-pick="es" title="Español" aria-label="Español"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#aa151b"/><rect y=".5" width="3" height="1" fill="#f1bf00"/></svg></a><a href="/de/handpan-app/neotone/" hreflang="de" lang="de" data-lang-pick="de" title="Deutsch" aria-label="Deutsch"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#000"/><rect y=".667" width="3" height=".667" fill="#dd0000"/><rect y="1.333" width="3" height=".667" fill="#ffce00"/></svg></a><a href="/hu/handpan-app/neotone/" hreflang="hu" lang="hu" data-lang-pick="hu" title="Magyar" aria-label="Magyar"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#477050"/><rect width="3" height="1.333" fill="#fff"/><rect width="3" height=".667" fill="#ce2939"/></svg></a><a href="/zh/handpan-app/neotone/" hreflang="zh" lang="zh" data-lang-pick="zh" title="中文" aria-label="中文"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#de2910"/><polygon points="5,2 5.9,4.8 8.9,4.8 6.5,6.5 7.4,9.3 5,7.6 2.6,9.3 3.5,6.5 1.1,4.8 4.1,4.8" fill="#ffde00"/><polygon points="11,1 11.4,2.2 12.7,2.2 11.7,2.9 12.1,4.1 11,3.4 9.9,4.1 10.3,2.9 9.3,2.2 10.6,2.2" fill="#ffde00"/><polygon points="13,4 13.4,5.2 14.7,5.2 13.7,5.9 14.1,7.1 13,6.4 11.9,7.1 12.3,5.9 11.3,5.2 12.6,5.2" fill="#ffde00"/><polygon points="13,8 13.4,9.2 14.7,9.2 13.7,9.9 14.1,11.1 13,10.4 11.9,11.1 12.3,9.9 11.3,9.2 12.6,9.2" fill="#ffde00"/><polygon points="11,11 11.4,12.2 12.7,12.2 11.7,12.9 12.1,14.1 11,13.4 9.9,14.1 10.3,12.9 9.3,12.2 10.6,12.2" fill="#ffde00"/></svg></a></div></header>
 <main>
 
 <section id="hero" class="scene anim">
@@ -875,6 +878,26 @@ html,body{overflow-x:clip}
   </div>
 </section>
 
+<section id="neo-besoins" class="neo">
+  <div class="w">
+    <p class="sur rv">Chaque outil répond à un besoin</p>
+    <h2 class="rv">Lequel est le tien ?</h2>
+    <ul class="besoins rv">
+      <li><a href="#neo-part"><span>✦</span>Je perds mes repères à chaque gamme</a></li>
+      <li><a href="#neo-voix"><span>✦</span>Je chante en jouant</a></li>
+      <li><a href="#neo-atlas"><span>✦</span>Je veux découvrir des gammes</a></li>
+      <li><a href="#neo-essayer"><span>✦</span>Charger une gamme pour l’essayer, c’est long</a></li>
+      <li><a href="#neo-lien"><span>✦</span>Je ne vois pas mes mémoires</a></li>
+      <li><a href="#neo-jam"><span>✦</span>Une jam, et je ne connais pas les accords</a></li>
+      <li><a href="#neo-chanson"><span>✦</span>Je veux jouer ma chanson</a></li>
+      <li><a href="#neo-partition"><span>✦</span>Je veux retenir mes accords</a></li>
+      <li><a href="#neo-entrainer"><span>✦</span>Je travaille seul</a></li>
+      <li><a href="#neo-rythmes"><span>✦</span>Mes rythmes tournent en rond</a></li>
+      <li><a href="#neo-plusieurs"><span>✦</span>Je joue à deux</a></li>
+    </ul>
+  </div>
+</section>
+
 <section id="neo-temps-reel" class="neo">
   <div class="w">
     <p class="sur rv">Branché en USB</p>
@@ -882,7 +905,7 @@ html,body{overflow-x:clip}
     <p class="lead rv">Branche ton Neotone en USB : chaque frappe arrive dans l’app à l’instant où tu joues. Pas de micro, pas d’erreur, pas de délai.</p>
     <figure class="neo-capture tr-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/tu-frappes-la-main-3d-frappe.webp" alt="À gauche, l’illustration d’un Neotone en bois dont une zone est frappée ; à droite, l’app en direct : la même note s’allume et la main 3D la frappe." loading="lazy" width="1600" height="660"></button><figcaption>Tu frappes une note : au même instant, la main 3D de l’app frappe la même.<small class="tr-mention">La moitié « Ton Neotone » est une illustration. L’autre moitié est l’app, telle qu’elle s’affiche.</small></figcaption></figure>
     <div class="tr-duo">
-      <article class="tr-carte rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/m-entrainer-juste-ou-faux.webp" alt="M’entraîner avec un Neotone branché : « j’écoute ton Neotone (USB) », les notes à jouer numérotées sur le handpan, et « Il fallait : F#3 » après une fausse note." loading="lazy" width="1600" height="1000"></button><div class="tr-texte"><p class="tr-outil">M’entraîner</p><b>Juste ou faux, l’app le sait</b><p>Une frappe juste valide la note et passe à la suivante. Une frappe fausse : l’app te dit laquelle il fallait, et elle attend.</p></div></article>
+      <article class="tr-carte rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/mains-3d.webp" alt="Les mains 3D de l’app frappent sur le handpan la note qui vient d’être jouée sur le Neotone." loading="lazy" width="1600" height="660"></button><div class="tr-texte"><p class="tr-outil">Les mains 3D</p><b>Tes gestes, à l’écran</b><p>À chaque frappe, les mains 3D de l’app jouent la même note, au même instant. Tu vois le geste, pas seulement la note.</p></div></article>
       <article class="tr-carte portrait rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/pluie-de-notes-handpan-hero.webp" alt="Pluie de notes : les notes tombent vers le handpan jusqu’à la ligne « Maintenant », et « Parfait ! » salue une note jouée à temps." loading="lazy" width="1080" height="1520"></button><div class="tr-texte"><p class="tr-outil">Pluie de notes / Handpan Hero</p><b>Façon Guitar Hero</b><p>Les notes tombent, tu les joues au bon moment. Chaque frappe est jugée : juste, trop tôt, trop tard ou mauvaise note.</p></div></article>
     </div>
     <div class="neo-cartes tr-cartes">
@@ -892,42 +915,52 @@ html,body{overflow-x:clip}
     <p class="tr-rassure rv">Avec Chrome, Edge ou Firefox, sur ordinateur, tablette ou téléphone Android. Pas encore sur iPhone ni iPad.</p>
   </div>
 </section>
-<section id="neo-jam" class="neo">
-  <div class="w">
-    <p class="sur rv">En jam</p>
-    <h2 class="rv">Une jam démarre. Tu ne connais pas les accords.</h2>
-    <p class="lead rv">Tu arrives dans une jam. Les musiciens lancent un morceau, on te donne juste ses accords : Bm, G, D, A. Tu ne sais pas dans quelle tonalité ils jouent. Ouvre Jam Rapide (Jouer › Improviser) : en quelques clics, tu sais quelle gamme jouer, et ton Neotone peut s’y mettre.</p>
-    <div class="jam-etapes">
-      <article class="tr-carte jam-etape rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/fr/jam-accords.webp" alt="Jam Rapide, « Je ne la connais pas » : les accords Bm, G, D, A notés dans l’ordre, au-dessus de la grille des accords majeurs et mineurs, et le bouton « Trouver la tonalité »." loading="lazy" width="1600" height="1002"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">1</span><p class="tr-outil">Jam Rapide · Je ne la connais pas</p><b>Tu notes les accords</b><p>Tels qu’on te les donne, dans l’ordre : tu les touches dans la grille ou tu les tapes. Pas besoin de théorie.</p></div></article>
-      <article class="tr-carte jam-etape rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/fr/jam-tonalite.webp" alt="Le résultat : « Ces accords vivent en B mineur naturel », « Tous tes accords font partie de cette gamme », chaque accord avec son degré, et les autres lectures possibles, D majeur et A majeur." loading="lazy" width="1600" height="554"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">2</span><p class="tr-outil">🔎 Trouver la tonalité</p><b>L’app trouve la tonalité</b><p>Ici, B mineur naturel (si mineur) : les quatre accords font partie de la gamme. Elle te montre aussi les autres lectures possibles.</p></div></article>
-      <article class="tr-carte jam-etape sans-image rv" data-a="g"><div class="tr-texte"><span class="jam-num" aria-hidden="true">3</span><p class="tr-outil">⚡ C’est parti</p><b>Ton Neotone, dans la bonne gamme</b><p>L’app pose les accords sur ton instrument et range le morceau dans tes morceaux. S’il manque des notes à ton Neotone, elle propose une gamme sur mesure pour ce morceau, dans sa tonalité, sans toucher à ta gamme à toi. Tu l’envoies sur ton Neotone avec Neotone Connexion.</p><a class="tr-lien" href="#neo-lien">Voir Neotone Connexion</a></div></article>
-    </div>
-    <figure class="neo-capture jam-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/fr/jam-tonalites.webp" alt="Jam Rapide, « Je connais la tonalité » : les 12 tonalités en couleurs et les types de gamme Majeur, Mineur naturel, Mineur harmonique et Mineur mélodique." loading="lazy" width="1600" height="730"></button><figcaption>On te donne la tonalité ? Choisis-la : 12 tonalités, en majeur ou dans trois mineurs.<small class="tr-mention">Captures de l’app, telles qu’elles s’affichent.</small></figcaption></figure>
-  </div>
-</section>
 
 <section id="neo-part" class="neo">
   <div class="w">
     <div class="neo-deux">
       <div>
-        <p class="sur rv">Combien de gammes joues-tu vraiment ?</p>
-        <h2 class="rv">Quand les notes changent de place, n’es-tu pas perdu ?</h2>
-        <p class="lead rv">Moi, je l’étais. Sur un Neotone, tu changes de gamme et le chemin n’est plus là : la main cherche, la tête sature. C’est le chaos cognitif. Alors on revient aux gammes qu’on connaît, et l’instrument qui pouvait tout jouer n’en joue qu’une petite part.</p>
+        <p class="sur rv">Le défi du handpan électronique</p>
+        <h2 class="rv">À chaque gamme chargée, je perdais mes repères.</h2>
+        <p class="lead rv">Quand j’ai reçu mon Neotone, j’étais ébloui : toutes les gammes, dans toutes les tonalités. Puis j’ai chargé une deuxième gamme. Ma main est allée là où était la note d’avant… et la note n’y était plus.</p>
+        <p class="lead rv">Chaque nouvelle gamme déplace les notes. Ce que ta main avait appris ne vaut plus : tu cherches, tu hésites, la tête sature. J’ai appelé ça le <b>chaos cognitif</b>. Alors on fait comme tout le monde : on revient aux deux ou trois gammes qu’on connaît, et l’instrument qui pouvait tout jouer n’en joue qu’une petite part.</p>
         <blockquote class="rv">« Les notes sous tes doigts ne sont jamais les mêmes deux fois. »</blockquote>
       </div>
-      <figure class="neo-capture rv" data-a="d"><img src="/handpan-app/img/c28/neotone-logique-mains.webp" alt="Dans l’app, un Neotone Mutant en mode Logique : les mains jouent l’accord, les sept degrés en couleurs en dessous." loading="lazy" width="1600" height="990"><figcaption>L’accord se joue : les mains montrent le geste.</figcaption></figure>
+      <figure class="bonhomme perdu rv" data-a="d"><svg viewBox="0 0 300 260" role="img" aria-labelledby="bh-t"><title id="bh-t">Un petit personnage regarde autour de lui : les notes, en couleurs, sont éparpillées.</title>
+<line class="bh-chemin" x1="52" y1="232" x2="248" y2="232" stroke="#c8a866" stroke-width="2" stroke-dasharray="4 6"/>
+<g fill="none" stroke="#f4ebd9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150 116v58"/><path d="M150 174l-22 46M150 174l22 46"/><path d="M150 132l-34-28M150 132l34-28"/>
+</g>
+<g class="bh-tete"><circle cx="150" cy="92" r="23" fill="#0b0d17" stroke="#f4ebd9" stroke-width="5"/>
+<circle cx="142" cy="88" r="3" fill="#f4ebd9"/><circle cx="158" cy="88" r="3" fill="#f4ebd9"/>
+<path class="bh-moue" d="M140 103q5-5 10 0t10 0" fill="none" stroke="#f4ebd9" stroke-width="3" stroke-linecap="round"/>
+<path class="bh-sourire" d="M140 100q10 9 20 0" fill="none" stroke="#f4ebd9" stroke-width="3" stroke-linecap="round"/></g>
+<g class="bh-q" fill="#c8a866" font-family="Fraunces,Georgia,serif" font-weight="700"><text x="100" y="62" font-size="30">?</text><text x="186" y="48" font-size="24">?</text><text x="206" y="86" font-size="20">?</text></g>
+<g><circle class="bh-point" r="9" fill="#EF4444" transform="translate(40 40)"/><circle class="bh-point" r="9" fill="#F97316" transform="translate(250 60)"/><circle class="bh-point" r="9" fill="#EAB308" transform="translate(60 190)"/><circle class="bh-point" r="9" fill="#22C55E" transform="translate(262 182)"/><circle class="bh-point" r="9" fill="#38BDF8" transform="translate(150 24)"/><circle class="bh-point" r="9" fill="#5050FF" transform="translate(22 118)"/><circle class="bh-point" r="9" fill="#EB00FF" transform="translate(280 122)"/></g>
+</svg><figcaption>Moi, à chaque nouvelle gamme.</figcaption></figure>
+    </div>
+    <div class="chaos rv" data-chaos data-compteur="{i} / {n}" data-legende-c="Sans repère : la gamme a changé, les notes aussi. Où est passé ton accord ?" data-legende-l="Mode Logique : tu changes de gamme, tes repères restent à leur place.">
+      <div class="chaos-cadre">
+        <figure data-etat="c" data-premier><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/chaos-1.webp" alt="Dans l’app, un Neotone avec une première gamme : les notes à leurs emplacements." loading="lazy" width="1600" height="1000"></button><figcaption>Sans repère : une gamme…</figcaption></figure>
+        <figure data-etat="c"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/chaos-2.webp" alt="Le même Neotone après un changement de gamme : les notes ont changé de place." loading="lazy" width="1600" height="1000"></button><figcaption>Une autre gamme : tout a bougé.</figcaption></figure>
+        <figure data-etat="c"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/chaos-3.webp" alt="Une troisième gamme : les notes ont encore changé de place." loading="lazy" width="1600" height="1000"></button><figcaption>Et encore une autre.</figcaption></figure>
+        <figure data-etat="l" data-premier><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/logique-1.webp" alt="Le Neotone en mode Logique : les degrés en couleurs, chacun à sa place." loading="lazy" width="1600" height="1000"></button><figcaption>Mode Logique : les repères restent.</figcaption></figure>
+        <figure data-etat="l"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/logique-2.webp" alt="Le Neotone en mode Logique dans une autre tonalité : les couleurs et les emplacements sont les mêmes." loading="lazy" width="1600" height="1000"></button><figcaption>Autre tonalité, mêmes places.</figcaption></figure>
+      </div>
+      <div class="chaos-cmd js-seul"><button type="button" class="bouton-js chaos-change">⟳ Change de gamme</button><button type="button" class="interrupteur chaos-logique" role="switch" aria-checked="false"><span class="rail" aria-hidden="true"></span>Mode Logique</button></div>
+      <p class="chaos-legende js-seul" aria-live="polite"></p>
+      <p class="tr-mention" style="text-align:center">Captures de l’app, telles qu’elles s’affichent.</p>
     </div>
     <div class="neo-jauge rv" aria-label="Ce que tu joues de ton Neotone, sans repère et avec l’app">
       <div><span>Sans repère</span><i style="--p:.14"></i><small>les gammes que tu connais déjà</small></div>
       <div><span>Avec l’app</span><i style="--p:1"></i><small>tout l’instrument, lisible</small></div>
     </div>
-    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Voir mon Neotone en couleurs</a><p class="rassure">Premier mois offert. Relier ton Neotone reste gratuit.</p></div>
   </div>
 </section>
 
 <section id="neo-repere" class="neo">
   <div class="w">
-    <p class="sur rv">Ce que je te propose</p>
+    <p class="sur rv">La solution que j’ai construite</p>
     <p class="neo-grand rv">Le mode Logique</p>
     <h2 class="rv">Une logique de jeu pour les gammes majeures et mineures.</h2>
     <p class="lead rv">Tu n’as plus rien à réapprendre quand tu changes de tonalité.</p>
@@ -951,35 +984,45 @@ html,body{overflow-x:clip}
       </div>
     </div>
     <figure class="neo-capture moyen rv"><img src="/handpan-app/img/c28/neotone-logique-7-degres.webp" alt="Le mode Logique sur un Neotone Mutant : la rangée des sept degrés, chacun dans sa couleur, Équilibre, Élan, Aventure, Détente, Tension, Nostalgie, Mystère." loading="lazy" width="1600" height="990"><figcaption>Équilibre, Élan, Aventure, Détente, Tension, Nostalgie, Mystère.</figcaption></figure>
-    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Essayer le mode Logique</a><p class="rassure">Premier mois offert. Relier ton Neotone reste gratuit.</p></div>
-  </div>
-</section>
-
-<section id="neo-constellations" class="neo">
-  <div class="w">
-    <p class="sur rv">Mémoriser les accords</p>
-    <h2 class="rv">Les différents types de constellation.</h2>
-    <p class="lead rv">Chaque accord se dessine en constellation : tu vois la forme, puis le chemin, puis les mains.</p>
-    <div class="neo-traces">
+    <div class="honnete rv" id="neo-constellations">
+      <h3>Ce que le mode Logique ne fait pas</h3>
+      <p>Il couvre <b>toutes les gammes majeures et mineures, dans toutes les tonalités</b>. Il ne remplace pas toutes les gammes : les pentatoniques, la Pygmy et tes gammes personnalisées gardent leurs propres emplacements.</p>
+      <p>Pour celles-là, l’app te montre les <b>constellations de leurs accords</b> : tu vois la forme, puis le chemin, puis les mains. Tu peux les imprimer, en partition ou en cartes, et les mémoriser.</p>
+      <div class="neo-traces">
       <figure class="rv" data-a="g"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-fermee.webp" alt="L’accord V Tension (La mineur) en constellation fermée sur un Neotone" loading="lazy"><figcaption><b>Fermée</b>La forme de l’accord, d’un coup d’œil.</figcaption></figure>
       <figure class="rv"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-ouverte.webp" alt="Le même accord en constellation ouverte, Neotone" loading="lazy"><figcaption><b>Ouverte</b>Le chemin des notes, pour voir le déplacement.</figcaption></figure>
       <figure class="rv" data-a="d"><img src="/handpan-app/img/c28/09-couleurs-constellation-neotone-V-tension-mains.webp" alt="Le même accord en tracé des mains, Neotone" loading="lazy"><figcaption><b>Mains</b>Quelle main, quelle note : tu lis ton jeu.</figcaption></figure>
     </div>
+    </div>
+    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Essayer le mode Logique</a><p class="rassure">Premier mois offert. Relier ton Neotone reste gratuit.</p></div>
   </div>
 </section>
 
-<section id="neo-lien" class="neo">
+<section id="neo-voix" class="neo">
   <div class="w">
-    <p class="sur rv">L’app et ton Neotone</p>
-    <p class="neo-grand rv">Neotone Connexion</p>
-    <h2 class="rv">Ton Neotone et l’app, synchronisés en temps réel.</h2>
-    <p class="lead rv">Tu prépares tes gammes dans l’app, elles partent sur ton Neotone. Et tu vois toujours ce qui est chargé.</p>
-    <!-- ordre et noms des onglets de Neotone Connexion dans l'app (Yannick, 01/11) -->
-    <div class="neo-carrousel rv" data-carrousel aria-roledescription="carrousel" aria-label="Neotone Connexion, onglet par onglet">
-      <div class="nc-onglets" role="tablist"><button type="button" role="tab" aria-selected="true" data-i="0">① État<i></i></button><button type="button" role="tab" aria-selected="false" data-i="1">② Mémoires (Quick Load)<i></i></button><button type="button" role="tab" aria-selected="false" data-i="2">③ Gammes<i></i></button><button type="button" role="tab" aria-selected="false" data-i="3">③ Gammes · doublons<i></i></button><button type="button" role="tab" aria-selected="false" data-i="4">④ Enregistrements<i></i></button></div>
-      <div class="nc-cadre"><img src="/handpan-app/img/neotone-v2/fr/connexion-etat.webp" alt="L’onglet État : le handpan affiché, la dernière gamme connue, le wifi, l’USB et le diapason." width="1955" height="1222" style="object-position:0% 0" class=on loading="eager"><img src="/handpan-app/img/neotone-v2/connexion-quickload-glisser.webp" alt="Le dessin du handpan avec le nom de la mémoire de chaque zone : on y glisse une gamme pour remplacer la mémoire de la zone." width="1834" height="1290" style="object-fit:contain;background:#151727" loading="lazy"><img src="/handpan-app/img/neotone-v2/fr/connexion-synchro.webp" alt="L’onglet Gammes : l’app à gauche, l’instrument à droite, le bouton Synchroniser dans les deux sens." width="1916" height="1198" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/fr/connexion-doublons.webp" alt="Deux gammes identiques côte à côte, le choix de celle à garder et de son nom." width="1510" height="944" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/fr/connexion-enregistrements.webp" alt="L’onglet Enregistrements : les dossiers, la liste des prises, écouter, télécharger, ranger." width="1916" height="1198" style="object-position:0% 0" loading="lazy"></div>
-      <div class="nc-textes" aria-live="polite"><p data-i="0" class=on>La gamme chargée sur ton Neotone, son diapason, la connexion : tu sais où tu en es avant de jouer.</p><p data-i="1">Quick Load visuel : tu attrapes une gamme, tu la déposes sur une zone de ton handpan. Cliquer, déposer. Prépare un Quick Load pour le concert, un pour le cours, et passe de l’un à l’autre d’un geste.</p><p data-i="2">Tes gammes dans l’app et sur ton compte Neotone, synchronisées dans les deux sens. Ce qui manque d’un côté part de l’autre.</p><p data-i="3">Mêmes notes, mêmes octaves, même diapason : l’app retrouve les copies. Tu choisis celle à garder, les autres fusionnent dedans.</p><p data-i="4">Ce que ton Neotone a enregistré : écouter, télécharger, ranger en dossiers. Et un fichier MIDI joué par ton Neotone.</p></div>
+    <p class="sur rv">Le besoin · chanter en jouant</p>
+    <h2 class="rv">Ta voix et ton handpan se marchent dessus.</h2>
+    <p class="cas-voix rv">« Quand je chante, mon handpan couvre ma voix : on est dans les mêmes notes. »</p>
+    <p class="lead rv">Le mode Logique existe en trois dispositions. Le placement des notes ne bouge pas : seule l’octave change. Tu laisses de la place à ta voix, ou à un autre instrument.</p>
+    <div class="tess rv" data-tess>
+      <div class="tess-choix" role="group" aria-label="Les trois dispositions">
+        <button type="button" data-d="profond" aria-pressed="true" data-texte="&lt;b&gt;🌑 Profond&lt;/b&gt;, de &lt;span class=&quot;note&quot; data-n=&quot;C&quot; data-min data-o=&quot;2&quot;&gt;do2&lt;/span&gt; à &lt;span class=&quot;note&quot; data-n=&quot;G&quot; data-min data-o=&quot;4&quot;&gt;sol4&lt;/span&gt; : ton handpan descend dans le grave. Il laisse le haut libre, pour les &lt;b&gt;voix aiguës&lt;/b&gt;.">🌑 Profond</button>
+        <button type="button" data-d="brillant" aria-pressed="false" data-texte="&lt;b&gt;☀️ Brillant&lt;/b&gt;, de &lt;span class=&quot;note&quot; data-n=&quot;C&quot; data-min data-o=&quot;3&quot;&gt;do3&lt;/span&gt; à &lt;span class=&quot;note&quot; data-n=&quot;G&quot; data-min data-o=&quot;5&quot;&gt;sol5&lt;/span&gt; : ton handpan monte dans l’aigu. Il laisse le bas libre, pour les &lt;b&gt;voix graves&lt;/b&gt;.">☀️ Brillant</button>
+        <button type="button" data-d="ample" aria-pressed="false" data-texte="&lt;b&gt;🌈 Ample&lt;/b&gt;, de &lt;span class=&quot;note&quot; data-n=&quot;C&quot; data-min data-o=&quot;2&quot;&gt;do2&lt;/span&gt; à &lt;span class=&quot;note&quot; data-n=&quot;G&quot; data-min data-o=&quot;5&quot;&gt;sol5&lt;/span&gt;, avec un creux dans l’octave 4 : la place des &lt;b&gt;voix médium&lt;/b&gt;.">🌈 Ample</button>
+      </div>
+      <div class="tess-schema" aria-hidden="true">
+        <span class="lbl">Ton handpan</span><div class="tess-piste tess-pan"><i style="left:0;width:72.1%"></i></div>
+        <span class="lbl">Place libre pour ta voix</span><div class="tess-piste tess-voix"><i style="left:72.1%;width:27.9%"></i></div>
+        <div class="tess-axe"><span style="left:0%"><span class="note" data-n="C" data-o="2">C2</span></span><span style="left:27.9%"><span class="note" data-n="C" data-o="3">C3</span></span><span style="left:55.8%"><span class="note" data-n="C" data-o="4">C4</span></span><span style="left:83.7%"><span class="note" data-n="C" data-o="5">C5</span></span><span style="left:100%"><span class="note" data-n="G" data-o="5">G5</span></span></div>
+      </div>
+      <p class="tess-texte" aria-live="polite"><b>🌑 Profond</b>, de <span class="note" data-n="C" data-min data-o="2">do2</span> à <span class="note" data-n="G" data-min data-o="4">sol4</span> : ton handpan descend dans le grave. Il laisse le haut libre, pour les <b>voix aiguës</b>.</p>
     </div>
+    <div class="voix-usages">
+      <article class="rv" data-a="g"><b>Ta voix, ou un autre instrument</b><p>Chaque disposition libère une plage de fréquences. Ta voix, une flûte ou un violon s’y installent sans se battre avec ton handpan.</p></article>
+      <article class="rv" data-a="d"><b>Deux handpans sur la même gamme</b><p>Choisissez chacun une disposition différente : vous jouez la même gamme, à deux octaves différentes, et vos deux handpans se complètent.</p></article>
+    </div>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/dispositions.webp" alt="Le choix de la disposition dans l’app : Profond, Brillant et Ample." loading="lazy" width="1600" height="1000"></button><figcaption>Le choix de la disposition, dans l’app.</figcaption></figure>
+    <div class="neo-appel rv"><a class="btn" href="#inscription" data-modale="inscr" data-palier="s">Essayer le mode Logique</a><p class="rassure">Premier mois offert. Relier ton Neotone reste gratuit.</p></div>
   </div>
 </section>
 
@@ -989,22 +1032,182 @@ html,body{overflow-x:clip}
     <p class="neo-grand rv">L’Atlas sonore</p>
     <h2 class="rv">Ne retiens plus des noms de gammes. Voyage.</h2>
     <p class="lead rv">Amara, Kurd, Hijaz… Ces noms ne te disent pas ce que tu vas ressentir. Dans l’Atlas, tu pars d’une région du monde. Chaque gamme t’est racontée en une phrase, tu l’écoutes, et elle se pose sur ton handpan, dans la tonalité que tu choisis.</p>
-    <figure class="neo-capture at-vue rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/vue.webp" alt="L’Atlas sonore dans l’app, vue classique : la région Celtique, la gamme Amara en ré, sa phrase « La gamme la plus populaire. Naturelle, fluide et nostalgique comme la pluie. » et le bouton Démo musicale ; à gauche, Amara posée sur le handpan et ses accords Dm, F, Am." loading="lazy" width="1600" height="730"></button><figcaption>Celtique, Amara en ré : la gamme est déjà sur le handpan, ses accords juste en dessous.<small class="tr-mention">Atlas sonore, vue classique (Découvrir › Atlas sonore). Captures de l’app, telles qu’elles s’affichent.</small></figcaption></figure>
+    <figure class="neo-capture at-vue rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/vue.webp" alt="L’Atlas sonore dans l’app, vue classique : la gamme Kurd en ré, sa phrase d’explication et le bouton Démo musicale ; à gauche, la gamme posée sur le handpan, et ses accords." loading="lazy" width="1600" height="730"></button><figcaption>Kurd en <span class="note" data-n="D" data-min>ré</span>, la gamme la plus connue du handpan : déjà posée sur l’instrument, ses accords juste en dessous.<small class="tr-mention">Atlas sonore, vue classique (Découvrir › Atlas sonore). Captures de l’app, telles qu’elles s’affichent.</small></figcaption></figure>
     <div class="at-voyage" data-at-voyage>
       <div class="at-tete rv"><h3>Cinq escales, parmi huit régions du monde</h3><div class="at-fleches"><button type="button" class="at-fleche" data-at="-1" aria-label="Région précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="at-fleche" data-at="1" aria-label="Région suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
       <ol class="at-rail" tabindex="0" aria-label="Les régions de l’Atlas sonore">
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/celtique.webp" alt="L’Atlas sonore, région Celtique : la gamme Amara en ré, ses notes, sa phrase d’explication, sa nature, et le bouton Démo musicale." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Celtique<span>Amara en ré</span></p><b>Forêts de brume et vieilles légendes</b><p>C’est ici que vit Amara, la gamme que tout le monde cite. L’Atlas te dit simplement ce qu’elle est : naturelle, fluide, nostalgique comme la pluie.</p><p class="at-gammes">Amara · Celtic Major · Dorian · Aeolian · B‑Mourn</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/orient.webp" alt="L’Atlas sonore, région Orient : la gamme Hijaz en la, ses notes, sa phrase d’explication, sa nature, et le bouton Démo musicale." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Orient<span>Hijaz en la</span></p><b>Les vents chauds du désert</b><p>Hijaz et ses deux notes serrées d’un demi-ton : une tension qui envoûte, aux couleurs du flamenco et de l’Orient.</p><p class="at-gammes">Hijaz · Hijaz Kar · Romanian Hijaz · Maqam Rast · Maqam Nahawand</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/afrique.webp" alt="L’Atlas sonore, région Afrique : la gamme Pygmy en fa, ses notes, sa phrase d’explication, sa nature, et le bouton Démo musicale." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Afrique<span>Pygmy en fa</span></p><b>Les rythmes de la terre</b><p>Pygmy, douce et terreuse, inspirée des chants à plusieurs voix des Aka. Cinq notes, et tout de suite la transe.</p><p class="at-gammes">Pygmy · Low Pygmy · Ashakiran · Saladin · Equinox</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/japon.webp" alt="L’Atlas sonore, région Japon : la gamme Hirajoshi en mi, ses notes, sa phrase d’explication, sa nature, et le bouton Démo musicale." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Japon<span>Hirajoshi en mi</span></p><b>Jardins zen, koto et cerisiers</b><p>Hirajoshi, la gamme classique du koto : élégante, retenue, cinq notes qui laissent de la place au silence.</p><p class="at-gammes">Akebono · Kokin‑Joshi · Iwato · Hirajoshi · Sakura</p></div></li>
-        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/iles.webp" alt="L’Atlas sonore, région Îles : la gamme Sabye en sol, ses notes, sa phrase d’explication, sa nature, et le bouton Démo musicale." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Îles<span>Sabye en sol</span></p><b>Lagon bleu, horizon ouvert</b><p>Sabye, l’espoir pur : lumineuse, aérienne, résolument positive. Des intervalles réguliers, sans frottement.</p><p class="at-gammes">Sabye · Jibuk · Paradise · Voyager · Lydian</p></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/celtique.webp" alt="L’Atlas sonore, région Celtique : la gamme Amara en ré, ses notes, sa phrase d’explication, sa nature, et le bouton Démo musicale." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Celtique<span>Amara en <span class="note" data-n="D" data-min>ré</span></span></p><b>Forêts de brume et vieilles légendes</b><p>C’est ici que vit Amara, la gamme que tout le monde cite. L’Atlas te dit simplement ce qu’elle est : naturelle, fluide, nostalgique comme la pluie.</p><p class="at-gammes">Amara · Celtic Major · Dorian · Aeolian · B‑Mourn</p><button type="button" class="bouton-js at-ecoute" data-g="amara" data-k="D" data-stop="■ Arrêter" aria-pressed="false" hidden><span class="lib">▶ Écouter ses notes</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/orient.webp" alt="L’Atlas sonore, région Orient : la gamme Hijaz en la, ses notes, sa phrase d’explication, sa nature, et le bouton Démo musicale." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Orient<span>Hijaz en <span class="note" data-n="A" data-min>la</span></span></p><b>Les vents chauds du désert</b><p>Hijaz et ses deux notes serrées d’un demi-ton : une tension qui envoûte, aux couleurs du flamenco et de l’Orient.</p><p class="at-gammes">Hijaz · Hijaz Kar · Romanian Hijaz · Maqam Rast · Maqam Nahawand</p><button type="button" class="bouton-js at-ecoute" data-g="hijaz" data-k="A" data-stop="■ Arrêter" aria-pressed="false" hidden><span class="lib">▶ Écouter ses notes</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/afrique.webp" alt="L’Atlas sonore, région Afrique : la gamme Pygmy en fa, ses notes, sa phrase d’explication, sa nature, et le bouton Démo musicale." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Afrique<span>Pygmy en <span class="note" data-n="F" data-min>fa</span></span></p><b>Les rythmes de la terre</b><p>Pygmy, douce et terreuse, inspirée des chants à plusieurs voix des Aka. Cinq notes, et tout de suite la transe.</p><p class="at-gammes">Pygmy · Low Pygmy · Ashakiran · Saladin · Equinox</p><button type="button" class="bouton-js at-ecoute" data-g="pygmy" data-k="F" data-stop="■ Arrêter" aria-pressed="false" hidden><span class="lib">▶ Écouter ses notes</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/japon.webp" alt="L’Atlas sonore, région Japon : la gamme Hirajoshi en mi, ses notes, sa phrase d’explication, sa nature, et le bouton Démo musicale." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Japon<span>Hirajoshi en <span class="note" data-n="E" data-min>mi</span></span></p><b>Jardins zen, koto et cerisiers</b><p>Hirajoshi, la gamme classique du koto : élégante, retenue, cinq notes qui laissent de la place au silence.</p><p class="at-gammes">Akebono · Kokin‑Joshi · Iwato · Hirajoshi · Sakura</p><button type="button" class="bouton-js at-ecoute" data-g="hirajoshi" data-k="E" data-stop="■ Arrêter" aria-pressed="false" hidden><span class="lib">▶ Écouter ses notes</span></button></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/iles.webp" alt="L’Atlas sonore, région Îles : la gamme Sabye en sol, ses notes, sa phrase d’explication, sa nature, et le bouton Démo musicale." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Îles<span>Sabye en <span class="note" data-n="G" data-min>sol</span></span></p><b>Lagon bleu, horizon ouvert</b><p>Sabye, l’espoir pur : lumineuse, aérienne, résolument positive. Des intervalles réguliers, sans frottement.</p><p class="at-gammes">Sabye · Jibuk · Paradise · Voyager · Lydian</p><button type="button" class="bouton-js at-ecoute" data-g="sabye" data-k="G" data-stop="■ Arrêter" aria-pressed="false" hidden><span class="lib">▶ Écouter ses notes</span></button></div></li>
       </ol>
+    </div>
+    <div class="at-jeu rv" data-atlas-jeu data-titre="{g} en {k}" data-titre-min="1" data-tonalite="Tonalité" hidden>
+      <h3>À toi : une région, une gamme, une tonalité</h3>
+      <p>Touche une région pour voir ses gammes, puis une note de la fleur pour changer de tonalité. ▶ joue la gamme note à note, de la plus grave à la plus aiguë, puis retour.</p>
+      <div class="aj-grille">
+        <div class="aj-fleur" role="group" aria-label="Les douze tonalités"><div class="aj-coeur" aria-hidden="true"><b></b><small>la note du centre</small></div></div>
+        <div>
+          <p class="aj-titre">Régions</p><ul class="aj-regions" aria-label="Régions"><li><button type="button" data-r="celtic" data-k="D" data-gammes="amara,celtic_major,dorian,aeolian,b_mourn" aria-pressed="false">Celtique</button></li><li><button type="button" data-r="orient" data-k="A" data-gammes="hijaz,hijaz_kar,romanian_hijaz,maqam_rast,maqam_nahawand" aria-pressed="false">Orient</button></li><li><button type="button" data-r="africa" data-k="F" data-gammes="pygmy,low_pygmy,ashakiran,saladin,equinox" aria-pressed="false">Afrique</button></li><li><button type="button" data-r="japan" data-k="E" data-gammes="akebono,kokin_joshi,iwato,hirajoshi,sakura" aria-pressed="false">Japon</button></li><li><button type="button" data-r="islands" data-k="G" data-gammes="sabye,jibuk,paradise,voyager,lydian" aria-pressed="false">Îles</button></li><li><button type="button" data-r="space" data-k="D" data-gammes="kurd,astral,mystic,cosmos,moon" data-defaut aria-pressed="false">Espace</button></li></ul>
+          <p class="aj-titre">Gammes</p><ul class="aj-gammes" aria-label="Gammes de la région"></ul>
+          <div class="aj-sel"><b aria-live="polite"></b><ol class="aj-notes" aria-label="Les notes de la gamme"></ol>
+            <div class="aj-cmd"><button type="button" class="bouton-js plein aj-jouer" data-play="▶ Écouter la gamme" data-stop="■ Arrêter" aria-pressed="false"><span class="lib">▶ Écouter la gamme</span></button><button type="button" class="bouton-js aj-lent" aria-pressed="false">🐢 Plus lentement</button></div>
+            <p class="aj-mention">Sons : les échantillons de handpan de l’app. La gamme sur une octave, telle qu’elle est rangée dans l’Atlas.</p></div>
+        </div>
+      </div>
     </div>
     <div class="at-gestes">
       <div class="rv" data-a="g"><h3 class="at-sous">Trois gestes, et la gamme est à toi</h3><ol class="at-etapes"><li><span class="jam-num" aria-hidden="true">1</span><div><b>Comprendre</b><p>Sous le nom, une phrase dit le caractère de la gamme. Puis sa nature, majeure ou mineure, et ce qui la rend singulière.</p></div></li><li><span class="jam-num" aria-hidden="true">2</span><div><b>Écouter</b><p>« ✨ Démo musicale » joue une courte pièce, de 15 à 25 secondes, écrite dans le style de la gamme.</p></div></li><li><span class="jam-num" aria-hidden="true">3</span><div><b>Jouer dans ta tonalité</b><p>Touche la note au centre : les douze tonalités s’ouvrent en fleur. Tu choisis, et la gamme se pose aussitôt sur ton handpan, avec ses accords.</p></div></li></ol></div>
       <figure class="neo-capture at-fleur rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/fr/tonalite.webp" alt="Le choix de la tonalité dans l’Atlas sonore : les douze notes en couleurs disposées en fleur autour de la tonalité actuelle, ré." loading="lazy" width="1000" height="464"></button><figcaption>Les douze tonalités, en fleur autour de la note du centre.</figcaption></figure>
     </div>
-    <div class="at-neotone rv"><b>Et sur ton Neotone ?</b><p>Avec Neotone Connexion, dans Studio, « ⚡ Charger la gamme sur mon Neotone » l’envoie sur ton instrument : compte une à deux minutes. Envie de l’entendre avant ? « Essayer avec le son de l’app » : ton Neotone branché en USB sert de déclencheur, et l’app joue la gamme.</p><a class="tr-lien" href="#neo-lien">Voir Neotone Connexion</a></div>
+    <div class="at-neotone rv"><b>Et sur ton Neotone ?</b><p>Dans l’Atlas, en mode électronique, deux chemins. Pour l’entendre tout de suite : « 🎧 Essayer avec le son de l’app », ton Neotone garde sa gamme et l’app joue celle que tu essaies. Pour l’adopter : « ⚡ Charger la gamme sur mon Neotone », en un clic, compte environ une minute. Les deux passent par Neotone Connexion, dans Studio.</p><a class="tr-lien" href="#neo-essayer">Essayer une gamme sans la charger</a></div>
+  </div>
+</section>
+
+<section id="neo-essayer" class="neo">
+  <div class="w">
+    <p class="sur rv">Le besoin · essayer une gamme</p>
+    <h2 class="rv">Charger une gamme pour l’essayer ? Une minute d’attente, à chaque fois.</h2>
+    <p class="cas-voix rv">« Je la charge, j’attends, je joue trente secondes… elle ne me plaît pas. Et je recommence. »</p>
+    <p class="lead rv">Avec « 🎧 Essayer avec le son de l’app », tu l’entends à l’instant. Ton Neotone garde sa gamme : il sert de déclencheur, et l’app joue, avec son propre son, la gamme que tu essaies.</p>
+    <div class="gain rv"><div><span>⚡ Charger pour essayer</span><b>≈ 1 minute</b><small>par gamme. Dix gammes : une dizaine de minutes d’attente.</small></div><div class="vite"><span>🎧 Essayer avec le son de l’app</span><b>Instantané</b><small>Tu passes d’une gamme à l’autre sans attendre.</small></div></div>
+    <ol class="cas-etapes">
+      <li class="rv" data-a="g"><span class="num" aria-hidden="true">1</span><b>Branche ton Neotone</b><p>En USB. Il garde la gamme qui est chargée dessus, rien n’est envoyé.</p></li>
+      <li class="rv"><span class="num" aria-hidden="true">2</span><b>Choisis une gamme dans l’Atlas</b><p>En mode électronique, touche « 🎧 Essayer avec le son de l’app ».</p></li>
+      <li class="rv" data-a="d"><span class="num" aria-hidden="true">3</span><b>Frappe</b><p>À chaque emplacement frappé, l’app joue la note de la gamme essayée qui se trouve à cet emplacement. Un emplacement sans équivalent reste muet.</p></li>
+    </ol>
+    <div class="cas-alerte rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v5M12 18v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><p><b>Coupe le son de ton Neotone.</b> S’il a une enceinte, il joue aussi son propre son : baisse son volume ou débranche le jack, pour n’entendre que la gamme essayée.</p></div>
+    <div class="essai-demo rv" data-essai data-pad="Emplacement" hidden>
+      <b>Le principe, en huit emplacements</b>
+      <p>Les mêmes emplacements, deux gammes. Touche un emplacement, puis change de gamme.</p>
+      <div class="ed-mode" role="group" aria-label="Gamme jouée"><button type="button" class="bouton-js" data-g="kurd" data-k="D" aria-pressed="true">Chargée sur le Neotone : Kurd en <span class="note" data-n="D" data-min>ré</span></button><button type="button" class="bouton-js" data-g="hijaz" data-k="A" aria-pressed="false">🎧 Essayée : Hijaz en <span class="note" data-n="A" data-min>la</span></button></div>
+      <ul class="ed-pads" aria-label="Emplacements"></ul>
+      <p class="aj-mention">Illustration du principe, pas une capture de l’app : ici les emplacements sont rangés du grave à l’aigu. Sur ton Neotone, c’est sa propre disposition qui compte.</p>
+    </div>
+    <p class="note-studio rv">Il te faut ton compte Neotone relié à l’app, et Studio (ou l’accès réservé aux acheteurs d’un Neotone).</p>
+  </div>
+</section>
+
+<section id="neo-lien" class="neo">
+  <div class="w">
+    <p class="sur rv">L’app et ton Neotone</p>
+    <p class="neo-grand rv">Neotone Connexion</p>
+    <h2 class="rv">Ton Neotone et l’app, synchronisés en temps réel.</h2>
+    <p class="lead rv">Tu prépares tes gammes dans l’app, elles partent sur ton Neotone. Et tu vois toujours ce qui est chargé.</p>
+    <div class="cas-bloc">
+      <h3 class="rv">Tes mémoires, enfin visibles</h3>
+      <div class="cas-pb rv"><span class="cas-etiq">Le problème</span><p>Sur le site officiel, chaque emplacement de mémoire est une immense liste déroulante. Rien de visuel : impossible de voir d’un coup d’œil ce qui est rangé où.</p></div>
+      <div class="cas-sol rv"><span class="cas-etiq">La solution</span><p>Le <b>Quick Load visuel</b> : tu glisses tes gammes et tu les déposes sur le dessin de ton instrument. 18 mémoires (1 à 9 sur la couronne, 11 à 19 à l’intérieur) et plusieurs jeux : un pour le concert, un pour le cours. Le nom de chaque gamme s’affiche sur le dessin, écrit autour ou abrégé.</p></div>
+      <div class="cas-cote">
+        <figure class="moins rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/dh-officiel-liste.webp" alt="Le site officiel du Neotone : pour un emplacement de mémoire, une longue liste déroulante de gammes." loading="lazy" width="1200" height="1012"></button><figcaption><b>Le site officiel</b>Une liste déroulante par emplacement.</figcaption></figure>
+        <figure class="rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/quickload-noms.webp" alt="Le Quick Load visuel dans l’app : le nom de chaque gamme écrit autour du dessin de l’instrument, emplacement par emplacement." loading="lazy" width="1600" height="1000"></button><figcaption><b>Le Quick Load visuel</b>Toutes tes mémoires, d’un coup d’œil.</figcaption></figure>
+      </div>
+      <div class="cas-cote">
+        <figure class="rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/quickload-glisser-avant.webp" alt="Le Quick Load visuel prêt pour le glisser-déposer : à gauche le dessin de l’instrument avec le nom de la mémoire de chaque zone, à droite la liste des gammes ; une bulle indique qu’on peut glisser cette gamme sur une mémoire." loading="lazy" width="1600" height="446"></button><figcaption><b>Glisser, déposer</b>Tu attrapes une gamme et tu la déposes sur un emplacement.</figcaption></figure>
+        <figure class="rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/quickload-abrege.webp" alt="Les noms des gammes abrégés directement sur les emplacements du dessin." loading="lazy" width="1110" height="1116"></button><figcaption><b>Noms abrégés</b>Le dessin reste lisible, même plein.</figcaption></figure>
+      </div>
+      <p class="cas-note rv">Pour jouer une mémoire, tu la rappelles sur ton Neotone lui-même : le dôme, puis la note. Compte environ 25 secondes.</p>
+    </div>
+    <div class="cas-bloc">
+      <h3 class="rv">Ton Neotone et l’app, toujours d’accord</h3>
+      <div class="cas-pb rv"><span class="cas-etiq">Le problème</span><p>Une gamme créée dans l’app, une autre réglée sur l’instrument : très vite, tu ne sais plus laquelle est où.</p></div>
+      <div class="cas-sol rv"><span class="cas-etiq">La solution</span><p>La synchronisation marche <b>dans les deux sens</b> : ce qui manque d’un côté part de l’autre. Et pour charger une gamme de l’app sur ton Neotone : un clic, environ une minute.</p></div>
+      <div class="cas-cote">
+        <figure class="rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/synchro-vers-app.webp" alt="La synchronisation en cours, des gammes du Neotone vers l’app." loading="lazy" width="1600" height="1000"></button><figcaption><b>Du Neotone vers l’app</b>Tes gammes de l’instrument arrivent dans l’app.</figcaption></figure>
+        <figure class="rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/synchro-vers-neotone.webp" alt="La synchronisation en cours, des gammes de l’app vers le Neotone." loading="lazy" width="1600" height="1000"></button><figcaption><b>De l’app vers le Neotone</b>Tes gammes de l’app partent sur l’instrument.</figcaption></figure>
+      </div>
+    </div>
+    <h3 class="cas-bloc rv" style="font:600 22px/1.25 var(--serif);color:var(--creme);text-align:center">Tout Neotone Connexion, onglet par onglet</h3>
+    <!-- ordre et noms des onglets de Neotone Connexion dans l'app (Yannick, 01/11) -->
+    <div class="neo-carrousel rv" data-carrousel aria-roledescription="carrousel" aria-label="Neotone Connexion, onglet par onglet">
+      <div class="nc-onglets" role="tablist"><button type="button" role="tab" aria-selected="true" data-i="0">① État<i></i></button><button type="button" role="tab" aria-selected="false" data-i="1">② Mémoires (Quick Load)<i></i></button><button type="button" role="tab" aria-selected="false" data-i="2">③ Gammes<i></i></button><button type="button" role="tab" aria-selected="false" data-i="3">③ Gammes · doublons<i></i></button><button type="button" role="tab" aria-selected="false" data-i="4">④ Enregistrements<i></i></button></div>
+      <div class="nc-cadre"><img src="/handpan-app/img/neotone-v2/fr/connexion-etat.webp" alt="L’onglet État : le handpan affiché, la dernière gamme connue, le wifi, l’USB et le diapason." width="1955" height="1222" style="object-position:0% 0" class=on loading="eager"><img src="/handpan-app/img/neotone-v2/connexion-quickload-glisser.webp" alt="Le dessin du handpan avec le nom de la mémoire de chaque zone : on y glisse une gamme pour remplacer la mémoire de la zone." width="1834" height="1290" style="object-fit:contain;background:#151727" loading="lazy"><img src="/handpan-app/img/neotone-v2/fr/connexion-synchro.webp" alt="L’onglet Gammes : l’app à gauche, l’instrument à droite, le bouton Synchroniser dans les deux sens." width="1916" height="1198" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/fr/connexion-doublons.webp" alt="Deux gammes identiques côte à côte, le choix de celle à garder et de son nom." width="1510" height="944" style="object-position:0% 0" loading="lazy"><img src="/handpan-app/img/neotone-v2/fr/connexion-enregistrements.webp" alt="L’onglet Enregistrements : les dossiers, la liste des prises, écouter, télécharger, ranger." width="1916" height="1198" style="object-position:0% 0" loading="lazy"></div>
+      <div class="nc-textes" aria-live="polite"><p data-i="0" class=on>La gamme chargée sur ton Neotone, son diapason, la connexion : tu sais où tu en es avant de jouer.</p><p data-i="1">Quick Load visuel : tu attrapes une gamme, tu la déposes sur une zone de ton handpan. Cliquer, déposer. Prépare un Quick Load pour le concert, un pour le cours, et passe de l’un à l’autre d’un geste.</p><p data-i="2">Tes gammes dans l’app et sur ton compte Neotone, synchronisées dans les deux sens. Ce qui manque d’un côté part de l’autre.</p><p data-i="3">Mêmes notes, mêmes octaves, même diapason : l’app retrouve les copies. Tu choisis celle à garder, les autres fusionnent dedans.</p><p data-i="4">Ce que ton Neotone a enregistré : écouter, télécharger, ranger en dossiers. Et un fichier MIDI joué par ton Neotone.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="neo-jam" class="neo">
+  <div class="w">
+    <p class="sur rv">En jam</p>
+    <h2 class="rv">Une jam démarre. Tu ne connais pas les accords.</h2>
+    <p class="lead rv">Tu arrives dans une jam. Les musiciens lancent un morceau, on te donne juste ses accords : <span class="note" data-n="B" data-s="m">Bm</span>, <span class="note" data-n="G">G</span>, <span class="note" data-n="D">D</span>, <span class="note" data-n="A">A</span>. Tu ne sais pas dans quelle tonalité ils jouent. Ouvre Jam Rapide (Jouer › Improviser) : en quelques clics, tu sais quelle gamme jouer, et ton Neotone peut s’y mettre.</p>
+    <div class="jam-etapes">
+      <article class="tr-carte jam-etape rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/fr/jam-accords.webp" alt="Jam Rapide, « Je ne la connais pas » : les accords Bm, G, D, A notés dans l’ordre, au-dessus de la grille des accords majeurs et mineurs, et le bouton « Trouver la tonalité »." loading="lazy" width="1600" height="1002"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">1</span><p class="tr-outil">Jam Rapide · Je ne la connais pas</p><b>Tu notes les accords</b><p>Tels qu’on te les donne, dans l’ordre : tu les touches dans la grille ou tu les tapes. Pas besoin de théorie.</p></div></article>
+      <article class="tr-carte jam-etape rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/fr/jam-tonalite.webp" alt="Le résultat : « Ces accords vivent en B mineur naturel », « Tous tes accords font partie de cette gamme », chaque accord avec son degré, et les autres lectures possibles, D majeur et A majeur." loading="lazy" width="1600" height="554"></button><div class="tr-texte"><span class="jam-num" aria-hidden="true">2</span><p class="tr-outil">🔎 Trouver la tonalité</p><b>L’app trouve la tonalité</b><p>Ici, <span class="note" data-n="B" data-min>si</span> mineur naturel : les quatre accords font partie de la gamme. Elle te montre aussi les autres lectures possibles.</p></div></article>
+      <article class="tr-carte jam-etape sans-image rv" data-a="g"><div class="tr-texte"><span class="jam-num" aria-hidden="true">3</span><p class="tr-outil">⚡ C’est parti</p><b>Ton Neotone, dans la bonne gamme</b><p>L’app pose les accords sur ton instrument et range le morceau dans tes morceaux. S’il manque des notes à ton Neotone, elle propose une gamme sur mesure pour ce morceau, dans sa tonalité, sans toucher à ta gamme à toi. Tu l’envoies sur ton Neotone avec Neotone Connexion.</p><a class="tr-lien" href="#neo-lien">Voir Neotone Connexion</a></div></article>
+    </div>
+    <figure class="neo-capture jam-scene rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/jam/fr/jam-tonalites.webp" alt="Jam Rapide, « Je connais la tonalité » : les 12 tonalités en couleurs et les types de gamme Majeur, Mineur naturel, Mineur harmonique et Mineur mélodique." loading="lazy" width="1600" height="730"></button><figcaption>On te donne la tonalité ? Choisis-la : 12 tonalités, en majeur ou dans trois mineurs.<small class="tr-mention">Captures de l’app, telles qu’elles s’affichent.</small></figcaption></figure>
+  </div>
+</section>
+
+<section id="neo-chanson" class="neo">
+  <div class="w">
+    <p class="sur rv">Le besoin · jouer ta chanson</p>
+    <h2 class="rv">Tu as les accords et les paroles. Il te manque une partition lisible.</h2>
+    <p class="cas-voix rv">« Je trouve les accords d’une chanson sur internet. Mais sur mon handpan, je ne sais ni où les jouer, ni sur quel mot changer. »</p>
+    <p class="lead rv">Dans « Jouer MA chanson », tu colles les accords et les paroles. L’app pose les diagrammes d’accords sur les bons mots, retrouve les couplets et les refrains, et t’ouvre le pupitre pour jouer. Sur un Neotone, les diagrammes suivent la disposition Logique.</p>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/chanson-formulaire.webp" alt="« Jouer ma chanson sur mon handpan », étape Mon morceau : la case où coller les accords au-dessus des paroles, avec un exemple de couplet et de refrain ; à côté, Déposer un fichier et Jam rapide." loading="lazy" width="1600" height="1098"></button><figcaption>Le formulaire de l’app : tu colles les accords au-dessus des paroles, en annonçant couplets et refrains, comme dans l’exemple.<small class="tr-mention">Capture de l’app, telle qu’elle s’affiche.</small></figcaption></figure>
+    <ol class="cas-etapes">
+      <li class="rv" data-a="g"><span class="num" aria-hidden="true">1</span><b>Tu colles</b><p>Les accords et les paroles, d’où qu’ils viennent.</p></li>
+      <li class="rv"><span class="num" aria-hidden="true">2</span><b>L’app range</b><p>Les diagrammes sur les bons mots, les couplets et les refrains retrouvés.</p></li>
+      <li class="rv" data-a="d"><span class="num" aria-hidden="true">3</span><b>Tu joues</b><p>Au pupitre : la chanson défile, tu chantes et tu joues.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="neo-partition" class="neo">
+  <div class="w">
+    <p class="sur rv">Le besoin · garder une trace, retenir ses accords</p>
+    <h2 class="rv">Un morceau qu’on ne voit pas s’oublie vite.</h2>
+    <p class="lead rv">L’éditeur de partition écrit ton morceau en images. Cinq façons de le voir : la séquence d’accords, l’instrument seul, la partition complète, la chanson avec paroles et diagrammes, ou la grille. Tu l’exportes en PDF ou en PNG, avec une option éco-encre.</p>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/partition-editeur.webp" alt="L’éditeur de partition de l’app : un morceau écrit avec ses diagrammes d’accords." loading="lazy" width="1600" height="1000"></button><figcaption>L’éditeur de partition.</figcaption></figure>
+    <div class="cas-bloc">
+      <h3 class="rv">Les cartes d’accords</h3>
+      <p class="rv">À imprimer, ou à l’écran : carte à carte sur ton téléphone, en table sur iPad ou sur ordinateur. Tu regardes l’accord, tu le joues, tu retournes la carte.</p>
+      <div class="neo-deux" style="margin-top:22px;align-items:start">
+        <figure class="cas-un rv" style="margin:0" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/cartes.webp" alt="Les cartes d’accords de l’app, disposées en table." loading="lazy" width="1600" height="1000"></button><figcaption>Les cartes d’accords, dans l’app.</figcaption></figure>
+        <div class="rv" data-a="d"><p style="color:var(--creme);font-weight:700">Essaie : retourne les cartes</p><p style="color:var(--creme2);font-size:15px">Exemple : les accords de Kurd en <span class="note" data-n="D" data-min>ré</span>. Au dos, les notes de l’accord.</p><ul class="cartes-jeu"><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="Retourner la carte"><span class="face recto"><span class="note" data-n="D" data-s="m">Dm</span><small>↻</small></span><span class="face verso"><span class="note" data-n="D">D</span> · <span class="note" data-n="F">F</span> · <span class="note" data-n="A">A</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="Retourner la carte"><span class="face recto"><span class="note" data-n="F">F</span><small>↻</small></span><span class="face verso"><span class="note" data-n="F">F</span> · <span class="note" data-n="A">A</span> · <span class="note" data-n="C">C</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="Retourner la carte"><span class="face recto"><span class="note" data-n="G" data-s="m">Gm</span><small>↻</small></span><span class="face verso"><span class="note" data-n="G">G</span> · <span class="note" data-n="Bb">Bb</span> · <span class="note" data-n="D">D</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="Retourner la carte"><span class="face recto"><span class="note" data-n="A" data-s="m">Am</span><small>↻</small></span><span class="face verso"><span class="note" data-n="A">A</span> · <span class="note" data-n="C">C</span> · <span class="note" data-n="E">E</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="Retourner la carte"><span class="face recto"><span class="note" data-n="Bb">Bb</span><small>↻</small></span><span class="face verso"><span class="note" data-n="Bb">Bb</span> · <span class="note" data-n="D">D</span> · <span class="note" data-n="F">F</span></span></button></li><li class="carte-acc"><button type="button" aria-pressed="false" aria-label="Retourner la carte"><span class="face recto"><span class="note" data-n="C">C</span><small>↻</small></span><span class="face verso"><span class="note" data-n="C">C</span> · <span class="note" data-n="E">E</span> · <span class="note" data-n="G">G</span></span></button></li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="neo-entrainer" class="neo">
+  <div class="w">
+    <p class="sur rv">Le besoin · progresser seul</p>
+    <h2 class="rv">Seul, personne ne te dit si c’était la bonne note. Ni si tu étais en rythme.</h2>
+    <p class="lead rv">Ton Neotone branché, « M’entraîner » écoute chaque frappe en MIDI. Pas d’à-peu-près : la note est juste, ou l’app te dit laquelle elle attendait.</p>
+    <div class="cas-cote">
+      <figure class="rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/entrainer.webp" alt="M’entraîner : l’enchaînement des sept degrés sur le handpan, avec les mains 3D ; en bas, Écouter, Répéter et Jouer en rythme, le tempo à 85 BPM entre − et +." loading="lazy" width="1600" height="950"></button><figcaption><b>Écouter, répéter, jouer en rythme</b>Les trois étapes, et le tempo à portée de main.</figcaption></figure>
+      <figure class="rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/temps-reel/m-entrainer-juste-ou-faux.webp" alt="M’entraîner avec un Neotone branché : « j’écoute ton Neotone (USB) », les notes à jouer numérotées sur le handpan, et « Il fallait : F#3 » après une fausse note." loading="lazy" width="1600" height="1000"></button><figcaption><b>Juste ou faux, l’app le sait</b>Une fausse note ? Elle te dit laquelle il fallait.</figcaption></figure>
+    </div>
+    <ul class="cas-liste rv">
+      <li><b>Écouter → Répéter → Jouer en rythme</b> : trois étapes pour chaque exercice.</li>
+      <li><b>Un décompte</b> avant de commencer, <b>un batteur ou un métronome</b> pour te porter.</li>
+      <li><b>Le tempo</b> se règle d’un geste, en − et en +.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="neo-rythmes" class="neo">
+  <div class="w">
+    <p class="sur rv">Le besoin · le rythme</p>
+    <h2 class="rv">Tu connais tes gammes. Mais tes rythmes tournent en rond.</h2>
+    <p class="lead rv">Avec Rythme & Polyrythmie (en bêta) et l’Atlas rythmique, tu apprends des rythmes du monde entier, directement sur ton handpan, avec ses propres notes.</p>
+    <div class="compteurs rv"><div><b data-compte="165">165</b><span>rythmes</span></div><div><b data-compte="22">22</b><span>régions du monde</span></div></div>
+    <figure class="cas-un rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/rythme-atlas.webp" alt="L’Atlas rythmique de l’app : les rythmes rangés par région du monde." loading="lazy" width="1600" height="1000"></button><figcaption>L’Atlas rythmique : un rythme, sa région, et tu le joues avec les notes de ton handpan.</figcaption></figure>
+    <div class="cas-bloc">
+      <h3 class="rv">Accélérer automatiquement</h3>
+      <p class="rv">Dans Rythme & Polyrythmie, <b>⏩ Accélérer automatiquement</b> monte le tempo pendant que tu joues : par défaut +5 BPM toutes les 4 mesures, jusqu’à 160 BPM. Les trois valeurs se règlent. Tu le retrouves aussi dans l’éditeur de rythme et dans le créateur d’exercices.</p>
+      <div class="accel rv" data-accel data-depart="80" data-plafond="100" hidden>
+        <div class="accel-bpm" aria-live="off"><b>80</b><small>BPM</small></div>
+        <div class="accel-mesures" aria-hidden="true"></div>
+        <div class="chaos-cmd"><button type="button" class="bouton-js accel-go" data-play="▶ Voir l’accélération" data-stop="■ Arrêter" aria-pressed="false"><span class="lib">▶ Voir l’accélération</span></button></div>
+        <p>Illustration : de 80 à 100 BPM, +5 toutes les 4 mesures. Dans l’app, le pas, le nombre de mesures et le plafond se règlent.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1035,16 +1238,20 @@ html,body{overflow-x:clip}
   <div class="w">
     <div class="neo-deux">
       <div>
-        <p class="sur rv">Plusieurs Neotone</p>
-        <h2 class="rv">Tous tes Neotone dans un seul compte.</h2>
-        <p class="lead rv">Chacun avec ses gammes. Et deux instruments ensemble jouent des accords qu’aucun des deux ne joue seul.</p>
+        <p class="sur rv">Le besoin · jouer à deux</p>
+        <h2 class="rv">À deux handpans, on se marche vite sur les notes.</h2>
+        <p class="lead rv">L’app te montre comment deux instruments se complètent. Et tous tes Neotone tiennent dans un seul compte, chacun avec ses gammes.</p>
       </div>
       <div class="media rv" data-a="d"><video src="/handpan-app/img/v/duo-acoustique-neotone.mp4" poster="/handpan-app/img/v/duo-acoustique-neotone.webp" muted loop playsinline preload="none" data-auto aria-label="Un Neotone à côté d’un handpan acoustique dans l’app"></video></div>
     </div>
     <div class="neo-cartes trois">
-      <article class="rv" data-a="g"><b>Deux Neotone</b><p>Aux mêmes emplacements, au demi-ton ou à la tierce. Tes mémoires de duo enregistrées.</p></article>
-      <article class="rv"><b>Ton acoustique et ton Neotone</b><p>L’app écrit sur le Neotone la gamme qui manque à l’acoustique. Il devient son joker.</p></article>
-      <article class="rv" data-a="d"><b>Plusieurs handpans autour de toi</b><p>L’app calcule le placement, le doigté et les arpèges.</p></article>
+      <article class="rv" data-a="g"><b>Deux Neotone</b><p>Les mêmes emplacements, décalés d’un demi-ton, d’un ton ou à la tierce : pour jouer en question-réponse. « Charger sur mes deux Neotone » envoie les deux gammes.</p></article>
+      <article class="rv"><b>Ton acoustique et ton Neotone</b><p>La Boussole du duo mixte part de ton handpan acoustique : l’app écrit sur le Neotone la gamme qui le complète. Il devient son joker.</p></article>
+      <article class="rv" data-a="d"><b>Les accords du duo</b><p>« Révéler les accords du duo » te montre ceux qu’aucun des deux instruments ne joue seul.</p></article>
+    </div>
+    <div class="cas-cote">
+      <figure class="rv" data-a="g"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/duo-neotone.webp" alt="Deux Neotone dans l’app, côte à côte, avec leurs gammes complémentaires." loading="lazy" width="1600" height="1000"></button><figcaption><b>Deux Neotone</b>Côte à côte, leurs gammes complémentaires.</figcaption></figure>
+      <figure class="rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/cas/fr/reveler-duo.webp" alt="« Révéler les accords du duo » : les accords que les deux instruments jouent ensemble." loading="lazy" width="1600" height="1000"></button><figcaption><b>Révéler les accords du duo</b>Ce que vous jouez ensemble, et pas seul.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -1099,6 +1306,7 @@ html,body{overflow-x:clip}
         </ul>
         <p class="st-groupe">Neotone Connexion</p>
         <ul class="neo-liste">
+          <li>🎧 Essayer une gamme de l’Atlas avec le son de l’app, sans la charger</li>
           <li>La gamme chargée, son diapason, la connexion : tu sais où tu en es avant de jouer</li>
           <li>Le Quick Load visuel : tu attrapes une gamme, tu la déposes sur ton handpan</li>
           <li>Tes gammes synchronisées dans les deux sens, les doublons retrouvés</li>
