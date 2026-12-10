@@ -697,9 +697,6 @@ html,body{overflow-x:clip}
 .neo-ecrans figure{margin:0}.neo-ecrans img{width:100%;display:block;border-radius:14px;border:1px solid rgba(200,168,102,.22)}
 .neo-ecrans figcaption{margin-top:10px;color:var(--creme2);font-size:15px}.neo-ecrans figcaption b{display:block;color:var(--creme);font:600 20px/1.25 var(--serif);margin-bottom:4px}
 .neo-mot{display:inline-block;font:800 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--nuit);background:var(--or);padding:5px 10px;border-radius:999px;margin-bottom:8px}
-.neo-atlas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:40px auto 0;max-width:720px}
-.neo-atlas figure{margin:0}.neo-atlas img{width:100%;height:auto;aspect-ratio:4/5;display:block;border-radius:14px;border:1px solid rgba(200,168,102,.28);box-shadow:0 20px 50px rgba(0,0,0,.45)}
-.neo-atlas figcaption{margin-top:8px;color:var(--creme2);font-size:14px;text-align:center}
 .neo-capture{margin:0}
 .neo-capture img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(200,168,102,.28);box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .neo-capture figcaption{font-size:14px;color:var(--creme2);margin-top:10px;text-align:center}
@@ -747,7 +744,7 @@ html,body{overflow-x:clip}
 #neo-formules .btn{margin-top:24px}
 #neo-formules .essai{margin-top:12px;color:var(--creme2);font-size:14px}
 @media (max-width:1000px){.neo-cartes{grid-template-columns:1fr 1fr}.neo-cartes.trois{grid-template-columns:1fr}}
-@media (max-width:860px){.nc-onglets{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:4px}.nc-onglets button{flex:none}.nc-textes p{font-size:15px}.nc-cadre{aspect-ratio:1/1}.neo-atlas{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;max-width:none;padding-bottom:6px}.neo-atlas figure{flex:0 0 62%;scroll-snap-align:center}.neo-roue{max-width:200px}#hero{padding-top:90px}#hero .neo-hero-img{max-width:300px;margin-top:26px}.neo-deux,#neo-formules .cols{grid-template-columns:1fr;gap:28px}.neo-traces{grid-template-columns:1fr}.neo-jauge>div{grid-template-columns:1fr}.neo-jauge small{grid-column:1}}
+@media (max-width:860px){.nc-onglets{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:4px}.nc-onglets button{flex:none}.nc-textes p{font-size:15px}.nc-cadre{aspect-ratio:1/1}.neo-roue{max-width:200px}#hero{padding-top:90px}#hero .neo-hero-img{max-width:300px;margin-top:26px}.neo-deux,#neo-formules .cols{grid-template-columns:1fr;gap:28px}.neo-traces{grid-template-columns:1fr}.neo-jauge>div{grid-template-columns:1fr}.neo-jauge small{grid-column:1}}
 @media (max-width:600px){.neo-cartes{grid-template-columns:1fr}}
 
 /* ===== Neotone V3 (02/11/2026) ===== */
@@ -807,6 +804,41 @@ html,body{overflow-x:clip}
 #neo-jam .jam-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin:0 0 12px;border-radius:50%;border:1px solid rgba(200,168,102,.55);color:var(--or);font:700 14px/1 var(--sans)}
 #neo-jam .jam-scene{max-width:1040px;margin:18px auto 0}
 @media (max-width:860px){#neo-jam .jam-etape{grid-template-columns:1fr}}
+/* section Atlas sonore (10/12/2026) : un voyage par régions, vue classique ; captures réelles de l'app, une par langue */
+#neo-atlas .at-vue{max-width:1040px;margin:44px auto 0}
+#neo-atlas .at-voyage{max-width:1040px;margin:56px auto 0}
+#neo-atlas .at-tete{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+#neo-atlas .at-tete h3,#neo-atlas .at-sous{margin:0;font:600 22px/1.25 var(--serif);color:var(--creme)}
+#neo-atlas .at-fleches{display:flex;gap:8px;flex:none}
+#neo-atlas .at-fleche{width:44px;height:44px;display:flex;align-items:center;justify-content:center;padding:0;border-radius:50%;border:1px solid rgba(200,168,102,.45);background:rgba(10,12,24,.5);color:var(--or);cursor:pointer;transition:background .2s,opacity .2s}
+#neo-atlas .at-fleche svg{width:20px;height:20px;display:block}
+#neo-atlas .at-fleche:hover{background:rgba(200,168,102,.14)}
+#neo-atlas .at-fleche:focus-visible,#neo-atlas .at-rail:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+#neo-atlas .at-fleche[disabled]{opacity:.3;cursor:default;background:none}
+#neo-atlas .at-rail{list-style:none;margin:0;padding:4px 2px 14px;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 36px) / 3);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:rgba(200,168,102,.35) transparent;border-radius:18px}
+#neo-atlas .at-escale{scroll-snap-align:start;display:flex;flex-direction:column;border:1px solid rgba(200,168,102,.28);border-radius:18px;background:rgba(244,235,217,.03);overflow:hidden}
+#neo-atlas .at-escale .zoom-img{border-radius:0;background:#141726}
+#neo-atlas .at-escale .zoom-img img{display:block;width:100%;height:auto;aspect-ratio:841/832;object-fit:cover;object-position:50% 0}
+#neo-atlas .at-texte{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1}
+#neo-atlas .at-region{margin:0 0 8px;font:700 12.5px/1.35 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--or)}
+#neo-atlas .at-region span{margin-left:8px;padding-left:8px;border-left:1px solid rgba(200,168,102,.4);text-transform:none;letter-spacing:.02em;color:var(--creme2);font-weight:600}
+#neo-atlas .at-texte b{display:block;font:600 20px/1.25 var(--serif);color:var(--creme);margin-bottom:8px}
+#neo-atlas .at-texte p{margin:0;color:var(--creme2);font-size:15.5px}
+#neo-atlas .at-texte p.at-gammes{margin-top:auto;padding-top:14px;font-size:13px;color:var(--creme2);opacity:.75}
+#neo-atlas .at-gestes{display:grid;grid-template-columns:1fr 1.15fr;gap:36px;align-items:center;max-width:1040px;margin:60px auto 0}
+#neo-atlas .at-etapes{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:18px}
+#neo-atlas .at-etapes li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start}
+#neo-atlas .at-etapes .jam-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin:2px 0 0;border-radius:50%;border:1px solid rgba(200,168,102,.55);color:var(--or);font:700 14px/1 var(--sans)}
+#neo-atlas .at-etapes b{display:block;font:600 19px/1.3 var(--serif);color:var(--creme);margin-bottom:4px}
+#neo-atlas .at-etapes p{margin:0;color:var(--creme2);font-size:16px}
+#neo-atlas .at-fleur{margin:0}
+#neo-atlas .at-fleur .zoom-img img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(200,168,102,.28)}
+#neo-atlas .at-neotone{max-width:780px;margin:48px auto 0;padding:22px 24px;border:1px solid rgba(200,168,102,.3);border-radius:18px;background:rgba(200,168,102,.05);text-align:center}
+#neo-atlas .at-neotone b{display:block;font:600 20px/1.3 var(--serif);color:var(--creme);margin-bottom:8px}
+#neo-atlas .at-neotone p{margin:0;color:var(--creme2);font-size:16px}
+@media (prefers-reduced-motion:no-preference){#neo-atlas .at-rail{scroll-behavior:smooth}}
+@media (max-width:860px){#neo-atlas .at-rail{grid-auto-columns:minmax(260px,78%)}#neo-atlas .at-gestes{grid-template-columns:1fr;gap:26px}#neo-atlas .at-vue{margin-top:32px}#neo-atlas .at-voyage{margin-top:44px}}
+@media (max-width:480px){#neo-atlas .at-tete h3,#neo-atlas .at-sous{font-size:19px}#neo-atlas .at-rail{grid-auto-columns:84%;gap:14px}#neo-atlas .at-neotone{padding:18px 16px;text-align:left}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh","mainEntity":[{"@type":"Question","name":"支持哪些 Neotone？","acceptedAnswer":{"@type":"Answer","text":"Neotone¹ 和 Neotone Mutant，以及任何 MIDI 乐器。"}},{"@type":"Question","name":"连接我的 Neotone 需要 Studio 吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。通过 USB 或 MIDI 连接是免费的，包括实时显示你的演奏和学习音阶的练习。Studio 解锁 Neotone 连接、逻辑模式和二重奏。"}},{"@type":"Question","name":"在哪种设备上？","acceptedAnswer":{"@type":"Answer","text":"在电脑或平板上，通过浏览器。在手机上，屏幕太小，无法清楚看到你的手碟和它的和弦。在 iPhone 和 iPad 上，Apple 不允许浏览器接收通过 USB 连接的乐器：要连接数字手碟，请在 Web MIDI Browser 中打开应用（App Store 免费下载）。"}},{"@type":"Question","name":"我还有一个原声手碟。","acceptedAnswer":{"@type":"Answer","text":"应用会把它们放在一起看：这就是 Studio 中的混合双琴。你的原声手碟也能使用应用的全部免费功能。"}},{"@type":"Question","name":"如果我想停止呢？","acceptedAnswer":{"@type":"Answer","text":"注册时需要填写银行卡，但免费月结束前不会扣任何费用。之后你随时可以停止，从下个月起生效。"}},{"@type":"Question","name":"我从没学过乐理。","acceptedAnswer":{"@type":"Answer","text":"你从颜色和情绪开始。乐理在你需要时才出现。"}}]}</script>
 <script src="/rv.js" defer></script>
@@ -941,18 +973,28 @@ html,body{overflow-x:clip}
   </div>
 </section>
 
-<section id="neo-creer" class="neo">
+<section id="neo-atlas" class="neo">
   <div class="w">
     <p class="sur rv">发现音阶</p>
     <p class="neo-grand rv">声音图集</p>
-    <h2 class="rv">别再找音阶了。去旅行吧。</h2>
-    <p class="lead rv">选择世界上的一个地区，听一段音阶演示，然后用你的调来演奏。</p>
-    <p class="neo-capo rv">探索是免费的。使用 Studio 中的 Neotone 连接，你遇到的每个音阶都能传到你的 Neotone 上。</p>
-    <div class="neo-atlas">
-      <figure class="rv" data-a="g"><img src="/handpan-app/img/neotone-v2/atlas-afrique.webp" alt="声音图集的非洲区域：选择调性和音阶，Pygmy、Low Pygmy、Ashakiran、Saladin、Integral、Equinox，以及“音乐演示”按钮。" loading="lazy" width="600" height="750"><figcaption>非洲：调性、音阶、演示。</figcaption></figure>
-      <figure class="rv"><img src="/handpan-app/img/neotone-v2/atlas-iles.webp" alt="声音图集的岛屿区域：Sabye、Jibuk、Lydian、Mixolydian、Paradise、Voyager。" loading="lazy" width="600" height="750"><figcaption>岛屿：Sabye、Jibuk、Paradise……</figcaption></figure>
-      <figure class="rv" data-a="d"><img src="/handpan-app/img/neotone-v2/atlas-planetarium.webp" alt="天文馆主题的声音图集：世界各地的音阶绘成星座：宁静之源、远洋、惊险逃生、明暗、沙漠之路、迷雾之地。" loading="lazy" width="600" height="750"><figcaption>同一个图集，天文馆样式。</figcaption></figure>
+    <h2 class="rv">不必再背音阶名称。去旅行吧。</h2>
+    <p class="lead rv">Amara、Kurd、Hijaz……这些名字不会告诉你将感受到什么。在声音图集里，你从世界上的一个地区出发。每个音阶都用一句话讲给你听，你听一听，它就落在你的手碟上，用你选择的调。</p>
+    <figure class="neo-capture at-vue rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/vue.webp" alt="应用中的声音图集，经典视图：凯尔特地区、D 调的 Amara 音阶、它的一句话介绍“最受欢迎的音阶。自然、流畅，如雨般令人怀念。”以及音乐演示按钮；左侧是放在手碟上的 Amara 和它的和弦 Dm、F、Am。" loading="lazy" width="1600" height="730"></button><figcaption>凯尔特，D 调 Amara：音阶已经在手碟上，和弦就在下方。<small class="tr-mention">声音图集，经典视图。应用截图，与实际显示一致。</small></figcaption></figure>
+    <div class="at-voyage" data-at-voyage>
+      <div class="at-tete rv"><h3>五个停靠站，来自世界八个地区</h3><div class="at-fleches"><button type="button" class="at-fleche" data-at="-1" aria-label="上一个地区"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="at-fleche" data-at="1" aria-label="下一个地区"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+      <ol class="at-rail" tabindex="0" aria-label="声音图集的地区">
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/celtique.webp" alt="声音图集，凯尔特地区：D 调 Amara 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">凯尔特<span>D 调 Amara</span></p><b>雾中的森林与古老传说</b><p>这里是 Amara 的家，人人都提到的那个音阶。图集只是简单地告诉你它是什么：自然、流畅，如雨般令人怀念。</p><p class="at-gammes">Amara · Celtic Major · Dorian · Aeolian · B‑Mourn</p></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/orient.webp" alt="声音图集，东方地区：A 调 Hijaz 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">东方<span>A 调 Hijaz</span></p><b>沙漠的暖风</b><p>Hijaz 和它相隔半音的两个音：一种令人着迷的张力，带着弗拉门戈与东方的色彩。</p><p class="at-gammes">Hijaz · Hijaz Kar · Romanian Hijaz · Maqam Rast · Maqam Nahawand</p></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/afrique.webp" alt="声音图集，非洲地区：F 调 Pygmy 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">非洲<span>F 调 Pygmy</span></p><b>大地的节奏</b><p>Pygmy，柔和而质朴，灵感来自阿卡族的多声部合唱。五个音，恍惚感随即而来。</p><p class="at-gammes">Pygmy · Low Pygmy · Ashakiran · Saladin · Equinox</p></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/japon.webp" alt="声音图集，日本地区：E 调 Hirajoshi 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">日本<span>E 调 Hirajoshi</span></p><b>禅意庭园、筝与樱花</b><p>Hirajoshi，筝的经典音阶：优雅、内敛，五个音为寂静留出空间。</p><p class="at-gammes">Akebono · Kokin‑Joshi · Iwato · Hirajoshi · Sakura</p></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/iles.webp" alt="声音图集，岛屿地区：G 调 Sabye 音阶、它的音、一句话说明、它的性质，以及音乐演示按钮。" loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">岛屿<span>G 调 Sabye</span></p><b>蓝色泻湖，开阔的地平线</b><p>Sabye，纯粹的希望：明亮、轻盈，坚定地积极。音程均匀，毫无摩擦。</p><p class="at-gammes">Sabye · Jibuk · Paradise · Voyager · Lydian</p></div></li>
+      </ol>
     </div>
+    <div class="at-gestes">
+      <div class="rv" data-a="g"><h3 class="at-sous">三个动作，音阶就属于你</h3><ol class="at-etapes"><li><span class="jam-num" aria-hidden="true">1</span><div><b>理解</b><p>名字下方，一句话说出音阶的性格。接着是它的性质，大调或小调，以及它的独特之处。</p></div></li><li><span class="jam-num" aria-hidden="true">2</span><div><b>聆听</b><p>“✨ 音乐演示”会播放一段 15 到 25 秒的短曲，按这个音阶的风格写成。</p></div></li><li><span class="jam-num" aria-hidden="true">3</span><div><b>用你的调来弹</b><p>点一下中央的音：十二个调像花一样展开。你选好，音阶立刻落在你的手碟上，和弦也一起。</p></div></li></ol></div>
+      <figure class="neo-capture at-fleur rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/zh/tonalite.webp" alt="在声音图集中选择调：十二个彩色的音像花一样排列在当前的调 D 周围。" loading="lazy" width="1000" height="464"></button><figcaption>十二个调，像花一样围绕着中央的音。</figcaption></figure>
+    </div>
+    <div class="at-neotone rv"><b>那在你的 Neotone 上呢？</b><p>在 Studio 中使用 Neotone 连接，“⚡ 将音阶加载到我的 Neotone”会把它发送到你的乐器上：大约需要一到两分钟。想先听听？“用应用的声音试试”：通过 USB 连接的 Neotone 充当触发器，由应用来演奏这个音阶。</p><a class="tr-lien" href="#neo-lien">查看 Neotone 连接</a></div>
   </div>
 </section>
 
@@ -1302,6 +1344,13 @@ document.querySelectorAll('[data-carrousel]').forEach(function(c){
   if('IntersectionObserver' in window){new IntersectionObserver(function(E){E.forEach(function(e){c.classList.toggle('pause',!e.isIntersecting)})}).observe(c)}
   joue();
 });
+</script>
+<script>/* Atlas sonore (10/12/2026) : flèches du rail des régions (souris, clavier) ; au doigt, le rail défile tout seul */
+(()=>{document.querySelectorAll('[data-at-voyage]').forEach(v=>{const r=v.querySelector('.at-rail'),bs=v.querySelectorAll('[data-at]');if(!r)return;
+ const pas=()=>{const c=r.querySelector('.at-escale');return c?c.getBoundingClientRect().width+parseFloat(getComputedStyle(r).columnGap||0):r.clientWidth};
+ const maj=()=>{const m=r.scrollWidth-r.clientWidth-2;bs.forEach(b=>{b.disabled=b.dataset.at<0?r.scrollLeft<=2:r.scrollLeft>=m})};
+ bs.forEach(b=>b.addEventListener('click',()=>{r.scrollBy({left:pas()*Number(b.dataset.at)});}));
+ r.addEventListener('scroll',maj,{passive:true});addEventListener('resize',maj);maj()})})();
 </script>
 </body>
 </html>

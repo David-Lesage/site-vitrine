@@ -697,9 +697,6 @@ html,body{overflow-x:clip}
 .neo-ecrans figure{margin:0}.neo-ecrans img{width:100%;display:block;border-radius:14px;border:1px solid rgba(200,168,102,.22)}
 .neo-ecrans figcaption{margin-top:10px;color:var(--creme2);font-size:15px}.neo-ecrans figcaption b{display:block;color:var(--creme);font:600 20px/1.25 var(--serif);margin-bottom:4px}
 .neo-mot{display:inline-block;font:800 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--nuit);background:var(--or);padding:5px 10px;border-radius:999px;margin-bottom:8px}
-.neo-atlas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:40px auto 0;max-width:720px}
-.neo-atlas figure{margin:0}.neo-atlas img{width:100%;height:auto;aspect-ratio:4/5;display:block;border-radius:14px;border:1px solid rgba(200,168,102,.28);box-shadow:0 20px 50px rgba(0,0,0,.45)}
-.neo-atlas figcaption{margin-top:8px;color:var(--creme2);font-size:14px;text-align:center}
 .neo-capture{margin:0}
 .neo-capture img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(200,168,102,.28);box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .neo-capture figcaption{font-size:14px;color:var(--creme2);margin-top:10px;text-align:center}
@@ -747,7 +744,7 @@ html,body{overflow-x:clip}
 #neo-formules .btn{margin-top:24px}
 #neo-formules .essai{margin-top:12px;color:var(--creme2);font-size:14px}
 @media (max-width:1000px){.neo-cartes{grid-template-columns:1fr 1fr}.neo-cartes.trois{grid-template-columns:1fr}}
-@media (max-width:860px){.nc-onglets{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:4px}.nc-onglets button{flex:none}.nc-textes p{font-size:15px}.nc-cadre{aspect-ratio:1/1}.neo-atlas{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;max-width:none;padding-bottom:6px}.neo-atlas figure{flex:0 0 62%;scroll-snap-align:center}.neo-roue{max-width:200px}#hero{padding-top:90px}#hero .neo-hero-img{max-width:300px;margin-top:26px}.neo-deux,#neo-formules .cols{grid-template-columns:1fr;gap:28px}.neo-traces{grid-template-columns:1fr}.neo-jauge>div{grid-template-columns:1fr}.neo-jauge small{grid-column:1}}
+@media (max-width:860px){.nc-onglets{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:4px}.nc-onglets button{flex:none}.nc-textes p{font-size:15px}.nc-cadre{aspect-ratio:1/1}.neo-roue{max-width:200px}#hero{padding-top:90px}#hero .neo-hero-img{max-width:300px;margin-top:26px}.neo-deux,#neo-formules .cols{grid-template-columns:1fr;gap:28px}.neo-traces{grid-template-columns:1fr}.neo-jauge>div{grid-template-columns:1fr}.neo-jauge small{grid-column:1}}
 @media (max-width:600px){.neo-cartes{grid-template-columns:1fr}}
 
 /* ===== Neotone V3 (02/11/2026) ===== */
@@ -807,6 +804,41 @@ html,body{overflow-x:clip}
 #neo-jam .jam-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin:0 0 12px;border-radius:50%;border:1px solid rgba(200,168,102,.55);color:var(--or);font:700 14px/1 var(--sans)}
 #neo-jam .jam-scene{max-width:1040px;margin:18px auto 0}
 @media (max-width:860px){#neo-jam .jam-etape{grid-template-columns:1fr}}
+/* section Atlas sonore (10/12/2026) : un voyage par régions, vue classique ; captures réelles de l'app, une par langue */
+#neo-atlas .at-vue{max-width:1040px;margin:44px auto 0}
+#neo-atlas .at-voyage{max-width:1040px;margin:56px auto 0}
+#neo-atlas .at-tete{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+#neo-atlas .at-tete h3,#neo-atlas .at-sous{margin:0;font:600 22px/1.25 var(--serif);color:var(--creme)}
+#neo-atlas .at-fleches{display:flex;gap:8px;flex:none}
+#neo-atlas .at-fleche{width:44px;height:44px;display:flex;align-items:center;justify-content:center;padding:0;border-radius:50%;border:1px solid rgba(200,168,102,.45);background:rgba(10,12,24,.5);color:var(--or);cursor:pointer;transition:background .2s,opacity .2s}
+#neo-atlas .at-fleche svg{width:20px;height:20px;display:block}
+#neo-atlas .at-fleche:hover{background:rgba(200,168,102,.14)}
+#neo-atlas .at-fleche:focus-visible,#neo-atlas .at-rail:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+#neo-atlas .at-fleche[disabled]{opacity:.3;cursor:default;background:none}
+#neo-atlas .at-rail{list-style:none;margin:0;padding:4px 2px 14px;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 36px) / 3);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:rgba(200,168,102,.35) transparent;border-radius:18px}
+#neo-atlas .at-escale{scroll-snap-align:start;display:flex;flex-direction:column;border:1px solid rgba(200,168,102,.28);border-radius:18px;background:rgba(244,235,217,.03);overflow:hidden}
+#neo-atlas .at-escale .zoom-img{border-radius:0;background:#141726}
+#neo-atlas .at-escale .zoom-img img{display:block;width:100%;height:auto;aspect-ratio:841/832;object-fit:cover;object-position:50% 0}
+#neo-atlas .at-texte{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1}
+#neo-atlas .at-region{margin:0 0 8px;font:700 12.5px/1.35 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--or)}
+#neo-atlas .at-region span{margin-left:8px;padding-left:8px;border-left:1px solid rgba(200,168,102,.4);text-transform:none;letter-spacing:.02em;color:var(--creme2);font-weight:600}
+#neo-atlas .at-texte b{display:block;font:600 20px/1.25 var(--serif);color:var(--creme);margin-bottom:8px}
+#neo-atlas .at-texte p{margin:0;color:var(--creme2);font-size:15.5px}
+#neo-atlas .at-texte p.at-gammes{margin-top:auto;padding-top:14px;font-size:13px;color:var(--creme2);opacity:.75}
+#neo-atlas .at-gestes{display:grid;grid-template-columns:1fr 1.15fr;gap:36px;align-items:center;max-width:1040px;margin:60px auto 0}
+#neo-atlas .at-etapes{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:18px}
+#neo-atlas .at-etapes li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start}
+#neo-atlas .at-etapes .jam-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin:2px 0 0;border-radius:50%;border:1px solid rgba(200,168,102,.55);color:var(--or);font:700 14px/1 var(--sans)}
+#neo-atlas .at-etapes b{display:block;font:600 19px/1.3 var(--serif);color:var(--creme);margin-bottom:4px}
+#neo-atlas .at-etapes p{margin:0;color:var(--creme2);font-size:16px}
+#neo-atlas .at-fleur{margin:0}
+#neo-atlas .at-fleur .zoom-img img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(200,168,102,.28)}
+#neo-atlas .at-neotone{max-width:780px;margin:48px auto 0;padding:22px 24px;border:1px solid rgba(200,168,102,.3);border-radius:18px;background:rgba(200,168,102,.05);text-align:center}
+#neo-atlas .at-neotone b{display:block;font:600 20px/1.3 var(--serif);color:var(--creme);margin-bottom:8px}
+#neo-atlas .at-neotone p{margin:0;color:var(--creme2);font-size:16px}
+@media (prefers-reduced-motion:no-preference){#neo-atlas .at-rail{scroll-behavior:smooth}}
+@media (max-width:860px){#neo-atlas .at-rail{grid-auto-columns:minmax(260px,78%)}#neo-atlas .at-gestes{grid-template-columns:1fr;gap:26px}#neo-atlas .at-vue{margin-top:32px}#neo-atlas .at-voyage{margin-top:44px}}
+@media (max-width:480px){#neo-atlas .at-tete h3,#neo-atlas .at-sous{font-size:19px}#neo-atlas .at-rail{grid-auto-columns:84%;gap:14px}#neo-atlas .at-neotone{padding:18px 16px;text-align:left}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which Neotones?","acceptedAnswer":{"@type":"Answer","text":"The Neotone¹ and the Neotone Mutant. And any MIDI instrument."}},{"@type":"Question","name":"Do I need Studio to connect my Neotone?","acceptedAnswer":{"@type":"Answer","text":"No. Connecting it by USB or MIDI is free, with your playing shown in real time and the exercises for learning your scales. Studio opens up Neotone Connection, Logic mode and the duos."}},{"@type":"Question","name":"Which devices?","acceptedAnswer":{"@type":"Answer","text":"On a computer or tablet, in your browser. On a phone, the screen is too small to see your handpan and its chords properly. On iPhone and iPad, Apple stops browsers from receiving an instrument plugged in by USB: to connect a digital handpan, open the app in Web MIDI Browser, free on the App Store."}},{"@type":"Question","name":"I also have an acoustic handpan.","acceptedAnswer":{"@type":"Answer","text":"The app sees them together: that’s the hybrid duo, in Studio. And your acoustic gets everything that’s free in the app."}},{"@type":"Question","name":"What if I cancel?","acceptedAnswer":{"@type":"Answer","text":"We take your card details when you sign up, but you’re not charged before the free month ends. After that, you can cancel whenever you like, with effect from the following month."}},{"@type":"Question","name":"I’ve never studied music theory.","acceptedAnswer":{"@type":"Answer","text":"You start with the colours and the emotions. The theory comes when you ask for it."}}]}</script>
 <script src="/rv.js" defer></script>
@@ -942,18 +974,28 @@ html,body{overflow-x:clip}
   </div>
 </section>
 
-<section id="neo-creer" class="neo">
+<section id="neo-atlas" class="neo">
   <div class="w">
     <p class="sur rv">Discover scales</p>
     <p class="neo-grand rv">The Sound Atlas</p>
-    <h2 class="rv">Stop searching for scales. Travel.</h2>
-    <p class="lead rv">Pick a region of the world, listen to a scale’s demo, and play it in your key.</p>
-    <p class="neo-capo rv">Discovering them is free. With Neotone Connection, in Studio, every scale you come across goes to your Neotone.</p>
-    <div class="neo-atlas">
-      <figure class="rv" data-a="g"><img src="/handpan-app/img/neotone-v2/atlas-afrique.webp" alt="The Sound Atlas, Africa region: choice of key and scale, Pygmy, Low Pygmy, Ashakiran, Saladin, Integral, Equinox, and the Music demo button." loading="lazy" width="600" height="750"><figcaption>Africa: the key, the scale, the demo.</figcaption></figure>
-      <figure class="rv"><img src="/handpan-app/img/neotone-v2/atlas-iles.webp" alt="The Sound Atlas, Islands region: Sabye, Jibuk, Lydian, Mixolydian, Paradise, Voyager." loading="lazy" width="600" height="750"><figcaption>The islands: Sabye, Jibuk, Paradise…</figcaption></figure>
-      <figure class="rv" data-a="d"><img src="/handpan-app/img/neotone-v2/atlas-planetarium.webp" alt="The Sound Atlas in Planetarium theme: the world’s scales drawn as constellations, Serene Spring, Open Sea, Bright Escape, Chiaroscuro, Desert Roads, Mistlands." loading="lazy" width="600" height="750"><figcaption>The same atlas, as a planetarium.</figcaption></figure>
+    <h2 class="rv">Stop memorising scale names. Travel.</h2>
+    <p class="lead rv">Amara, Kurd, Hijaz… Those names don’t tell you what you’ll feel. In the Atlas, you start from a region of the world. Each scale is told to you in one sentence, you listen to it, and it lands on your handpan, in the key you choose.</p>
+    <figure class="neo-capture at-vue rv"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/en/vue.webp" alt="The Sound Atlas in the app, classic view: the Celtic region, the Amara scale in D, its line “The most popular scale. Natural, fluid, and nostalgic like rain.” and the Music Demo button; on the left, Amara laid out on the handpan with its chords Dm, F, Am." loading="lazy" width="1600" height="730"></button><figcaption>Celtic, Amara in D: the scale is already on the handpan, its chords right below.<small class="tr-mention">Sound Atlas, classic view. Screenshots of the app, as it appears.</small></figcaption></figure>
+    <div class="at-voyage" data-at-voyage>
+      <div class="at-tete rv"><h3>Five stops, among eight regions of the world</h3><div class="at-fleches"><button type="button" class="at-fleche" data-at="-1" aria-label="Previous region"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="at-fleche" data-at="1" aria-label="Next region"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+      <ol class="at-rail" tabindex="0" aria-label="The regions of the Sound Atlas">
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/en/celtique.webp" alt="The Sound Atlas, Celtic region: the Amara in D scale, its notes, its one-line explanation, its nature, and the Music Demo button." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Celtic<span>Amara in D</span></p><b>Misty forests and old legends</b><p>This is where Amara lives, the scale everyone talks about. The Atlas simply tells you what it is: natural, fluid, nostalgic like rain.</p><p class="at-gammes">Amara · Celtic Major · Dorian · Aeolian · B‑Mourn</p></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/en/orient.webp" alt="The Sound Atlas, Orient region: the Hijaz in A scale, its notes, its one-line explanation, its nature, and the Music Demo button." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Orient<span>Hijaz in A</span></p><b>Warm desert winds</b><p>Hijaz and its two notes just a semitone apart: a spellbinding tension, with the colours of flamenco and the East.</p><p class="at-gammes">Hijaz · Hijaz Kar · Romanian Hijaz · Maqam Rast · Maqam Nahawand</p></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/en/afrique.webp" alt="The Sound Atlas, Africa region: the Pygmy in F scale, its notes, its one-line explanation, its nature, and the Music Demo button." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Africa<span>Pygmy in F</span></p><b>The rhythms of the earth</b><p>Pygmy, soft and earthy, inspired by the many-voiced songs of the Aka. Five notes, and the trance begins.</p><p class="at-gammes">Pygmy · Low Pygmy · Ashakiran · Saladin · Equinox</p></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/en/japon.webp" alt="The Sound Atlas, Japan region: the Hirajoshi in E scale, its notes, its one-line explanation, its nature, and the Music Demo button." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Japan<span>Hirajoshi in E</span></p><b>Zen gardens, koto and cherry blossoms</b><p>Hirajoshi, the classic koto scale: elegant, restrained, five notes that leave room for silence.</p><p class="at-gammes">Akebono · Kokin‑Joshi · Iwato · Hirajoshi · Sakura</p></div></li>
+        <li class="at-escale"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/en/iles.webp" alt="The Sound Atlas, Islands region: the Sabye in G scale, its notes, its one-line explanation, its nature, and the Music Demo button." loading="lazy" width="841" height="832"></button><div class="at-texte"><p class="at-region">Islands<span>Sabye in G</span></p><b>Blue lagoon, open horizon</b><p>Sabye, pure hope: luminous, airy, resolutely positive. Even intervals, nothing that rubs.</p><p class="at-gammes">Sabye · Jibuk · Paradise · Voyager · Lydian</p></div></li>
+      </ol>
     </div>
+    <div class="at-gestes">
+      <div class="rv" data-a="g"><h3 class="at-sous">Three gestures, and the scale is yours</h3><ol class="at-etapes"><li><span class="jam-num" aria-hidden="true">1</span><div><b>Understand</b><p>Under the name, one sentence gives the scale’s character. Then its nature, major or minor, and what makes it unique.</p></div></li><li><span class="jam-num" aria-hidden="true">2</span><div><b>Listen</b><p>“✨ Music Demo” plays a short piece, 15 to 25 seconds long, written in the style of the scale.</p></div></li><li><span class="jam-num" aria-hidden="true">3</span><div><b>Play it in your key</b><p>Tap the note in the centre: the twelve keys open like a flower. You choose, and the scale lands on your handpan straight away, chords included.</p></div></li></ol></div>
+      <figure class="neo-capture at-fleur rv" data-a="d"><button type="button" class="zoom-img"><img src="/handpan-app/img/neotone-v2/atlas/en/tonalite.webp" alt="Choosing the key in the Sound Atlas: the twelve notes in colour, arranged like a flower around the current key, D." loading="lazy" width="1000" height="464"></button><figcaption>The twelve keys, in a flower around the centre note.</figcaption></figure>
+    </div>
+    <div class="at-neotone rv"><b>And on your Neotone?</b><p>With Neotone Connection, in Studio, “⚡ Load the scale onto my Neotone” sends it to your instrument: allow one to two minutes. Want to hear it first? “Try it with the app’s sound”: your Neotone, plugged in over USB, becomes the trigger and the app plays the scale.</p><a class="tr-lien" href="#neo-lien">See Neotone Connection</a></div>
   </div>
 </section>
 
@@ -1303,6 +1345,13 @@ document.querySelectorAll('[data-carrousel]').forEach(function(c){
   if('IntersectionObserver' in window){new IntersectionObserver(function(E){E.forEach(function(e){c.classList.toggle('pause',!e.isIntersecting)})}).observe(c)}
   joue();
 });
+</script>
+<script>/* Atlas sonore (10/12/2026) : flèches du rail des régions (souris, clavier) ; au doigt, le rail défile tout seul */
+(()=>{document.querySelectorAll('[data-at-voyage]').forEach(v=>{const r=v.querySelector('.at-rail'),bs=v.querySelectorAll('[data-at]');if(!r)return;
+ const pas=()=>{const c=r.querySelector('.at-escale');return c?c.getBoundingClientRect().width+parseFloat(getComputedStyle(r).columnGap||0):r.clientWidth};
+ const maj=()=>{const m=r.scrollWidth-r.clientWidth-2;bs.forEach(b=>{b.disabled=b.dataset.at<0?r.scrollLeft<=2:r.scrollLeft>=m})};
+ bs.forEach(b=>b.addEventListener('click',()=>{r.scrollBy({left:pas()*Number(b.dataset.at)});}));
+ r.addEventListener('scroll',maj,{passive:true});addEventListener('resize',maj);maj()})})();
 </script>
 </body>
 </html>
