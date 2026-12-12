@@ -580,6 +580,7 @@ export const de: Dict = {
       "oko": "−10 % mit meinem Code",
       "structured": "Nutze ich wirklich",
       "atlas": "Atlas-Partner",
+      "hardcase": "−8 % mit meinem Code",
       "atlasCode": "−10 % mit meinem Code",
       "coeurdeson": "−10 % mit meinem Code",
       "forbrain": "−10 % mit meinem Code"
@@ -702,6 +703,10 @@ export const de: Dict = {
       "atlas": {
         "name": "Handpan-Ständer Atlas: Pro & All",
         "description": "Die magnetischen Dreibeinständer des italienischen Herstellers Atlas. Die Handpan liegt auf einer schwebenden Scheibe mit acht geschützten Magneten, ohne Schrauben oder Gurt. Zwei Modelle: der <strong>Atlas Pro</strong> aus Aluminium, teleskopierbar, 1,8 kg, mit Transporttasche (250 €); der <strong>Atlas All</strong> aus Holz, dessen Kopf du im Sitzen zwischen die Beine klemmst und der mit Beinen und Verlängerungen auch zum Spielen im Stehen taugt (270 €). Ich bin Partner der Marke: Beide stehen im Showroom, du kannst sie vor Ort ausprobieren."
+      },
+      "hardcase": {
+        "name": "Hardcase Technologies — handpan bags and cases",
+        "description": "Bags, hard cases and accessories from Hardcase Technologies to carry and protect your handpan. I’m a partner: <strong>8% off</strong> with my code <strong>DAVIDLESAGE</strong> on a selection of products, and the page lists every product with its link."
       },
       "phoenix-opus1": {
         "name": "L’Alliance du Phoenix – Opus I",

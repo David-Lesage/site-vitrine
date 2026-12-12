@@ -580,6 +580,7 @@ export const es: Dict = {
       "oko": "−10 % con mi código",
       "structured": "Lo uso de verdad",
       "atlas": "Socio Atlas",
+      "hardcase": "8 % de descuento con mi código",
       "atlasCode": "−10 % con mi código",
       "coeurdeson": "−10 % con mi código",
       "forbrain": "−10 % con mi código"
@@ -702,6 +703,10 @@ export const es: Dict = {
       "atlas": {
         "name": "Soportes de handpan Atlas: Pro y All",
         "description": "Los trípodes magnéticos del fabricante italiano Atlas. El handpan se apoya sobre un disco flotante con ocho imanes protegidos, sin tornillos ni correas. Dos modelos: el <strong>Atlas Pro</strong>, de aluminio, telescópico, de 1,8 kg, con bolsa de transporte incluida (250 €); y el <strong>Atlas All</strong>, de madera, cuya cabeza se sujeta entre las piernas para tocar sentado, antes de recibir patas y extensiones para tocar de pie (270 €). Soy socio de la marca: los dos están en el showroom, para probarlos ahí mismo."
+      },
+      "hardcase": {
+        "name": "Hardcase Technologies — handpan bags and cases",
+        "description": "Bags, hard cases and accessories from Hardcase Technologies to carry and protect your handpan. I’m a partner: <strong>8% off</strong> with my code <strong>DAVIDLESAGE</strong> on a selection of products, and the page lists every product with its link."
       },
       "phoenix-opus1": {
         "name": "L’Alliance du Phoenix · Opus I",

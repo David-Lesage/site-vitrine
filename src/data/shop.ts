@@ -30,7 +30,7 @@ export interface Product {
   // libellé du bouton pour les produits 'link'
   linkLabel?: 'buy' | 'listen' | 'discover' | 'order' | 'interested'
   // pastille (plateforme / statut) pour les produits 'link' → dict.shop.linkTags
-  tagKey?: 'helloasso' | 'streaming' | 'hisong' | 'yishama' | 'nowgroove' | 'ondemand' | 'maisongoni' | 'tambour' | 'spotify' | 'limited' | 'app' | 'muling' | 'onesec' | 'oko' | 'structured' | 'atlas' | 'atlasCode' | 'coeurdeson' | 'forbrain'
+  tagKey?: 'helloasso' | 'streaming' | 'hisong' | 'yishama' | 'nowgroove' | 'ondemand' | 'maisongoni' | 'tambour' | 'spotify' | 'limited' | 'app' | 'muling' | 'onesec' | 'oko' | 'structured' | 'atlas' | 'atlasCode' | 'hardcase' | 'coeurdeson' | 'forbrain'
   // prix indicatif affiché tel quel (produits externes), ex. "299 €"
   priceLabel?: string
   // version traduite de `priceLabel` (ex. « dès 260 € » → « from €260 »). Sans
@@ -139,6 +139,9 @@ export const products: Product[] = [
   //    ShopCard rend le carrousel et n'utilise plus `image` — celle-ci ne sert
   //    plus qu'au JSON-LD ItemList de la page. La grille n'est donc pas touchée.
   { id: 'atlas', price: 0, image: '/images/prod-atlas-pro-1.webp', imgW: 1120, imgH: 1400, url: '/pieds-atlas', category: 'accessoires', active: true, mode: 'link', linkLabel: 'discover', tagKey: ATLAS_PROMO_ACTIVE ? 'atlasCode' : 'atlas', priceLabel: `Atlas Pro ${atlasPrices.pro} € · Atlas All ${atlasPrices.all} €`, ...(ATLAS_PROMO_ACTIVE ? { discountCode: ATLAS_DISCOUNT_CODE } : {}), images: ['/images/prod-atlas-pro-8-carre.webp', '/images/prod-atlas-all-9-carre.webp', '/images/prod-atlas-pro-1.webp', '/images/prod-atlas-all-1.webp', '/images/prod-atlas-pro-6.webp', '/images/prod-atlas-all-2.webp', '/images/prod-atlas-pro-3.webp'] },
+  // 🎒 12/12/2026 — Hardcase Technologies : page dédiée /hardcase (src/data/hardcase.ts).
+  //    Code DAVIDLESAGE (−8 %), liens d'affiliation par produit sur la page.
+  { id: 'hardcase', price: 0, image: '/images/hardcase/evatek.webp', imgW: 800, imgH: 800, url: '/hardcase', category: 'accessoires', active: true, mode: 'link', linkLabel: 'discover', tagKey: 'hardcase', discountCode: 'DAVIDLESAGE', images: ['/images/hardcase/evatek.webp', '/images/hardcase/smarty-airtek-m.webp', '/images/hardcase/rolltek.webp', '/images/hardcase/simply-color-basic.webp', '/images/hardcase/evatek-cargo.webp'] },
   // Musique — albums & écoute en streaming (Spotify / plateformes)
   { id: 'phoenix-opus1', price: 0, image: '/images/prod-phoenix-opus1.jpg', imgW: 640, imgH: 640, url: 'https://open.spotify.com/album/3sxUqtH3uKf7pceIJ0j5l5', category: 'musique', active: true, mode: 'link', linkLabel: 'listen', tagKey: 'spotify' },
   { id: 'phoenix-opus2', price: 0, image: '/images/prod-phoenix-opus2.jpg', imgW: 640, imgH: 640, url: 'https://open.spotify.com/album/19JuVzKWNd5xUMquLvLSm1', category: 'musique', active: true, mode: 'link', linkLabel: 'listen', tagKey: 'spotify' },
