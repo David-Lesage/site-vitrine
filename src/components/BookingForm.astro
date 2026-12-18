@@ -237,7 +237,7 @@ const saleIntake = saleIntakeClientConfig()
       <fieldset data-bk-showcase-terms class="rounded-xl border-2 border-rust/30 bg-rust/5 p-4">
         <legend class="px-1 text-sm font-700">{da.formRappelTitle}</legend>
         <ul class="mt-1 space-y-2 text-xs leading-relaxed text-ink-soft/90">
-          <li>{da.formRappelNeotone} <a href={neotoneHref} target="_blank" rel="noopener" class="font-700 text-rust underline underline-offset-2">lesagedavid.fr/neotone</a></li>
+          <li data-showroom-pct>{da.formRappelNeotone} <a href={neotoneHref} target="_blank" rel="noopener" class="font-700 text-rust underline underline-offset-2">lesagedavid.fr/neotone</a></li>
           <li>{da.formRappelEssai}</li>
           <li>{da.formRappelYishama}</li>
           <li class="font-600">{da.formRappelAtelier}</li>
@@ -703,7 +703,7 @@ const saleIntake = saleIntakeClientConfig()
     const country = PL.countries?.[P.countryCode] || P.countryCode
     const rows: [string, string][] = [
       [PL.basePrice, fmtEUR(P.basePrice)],
-      [`${PL.discountLabel} −${P.discountPct} %`, '− ' + fmtEUR(P.discount)],
+      [`${PL.discountLabel} −${fmtVAT(P.discountPct)}`, '− ' + fmtEUR(P.discount)],
       [PL.subtotal, fmtEUR(P.subtotalHT)],
     ]
     let finalLabel: string, finalValue: number, savings: string

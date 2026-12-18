@@ -111,7 +111,7 @@ const calcData = {
           </button>
           <button type="button" class="calc-mode rounded-xl border-2 border-copper bg-copper/10 p-4 text-left" data-mode="showroom" aria-checked="true" role="radio">
             <span class="block font-700">{c.modeShowroom}</span>
-            <span class="block text-sm text-ink-soft/80">{c.modeShowroomSub}</span>
+            <span class="block text-sm text-ink-soft/80" data-showroom-pct>{c.modeShowroomSub}</span>
           </button>
         </div>
       </fieldset>
@@ -238,6 +238,7 @@ const calcData = {
 <script>
   import { stockPillHtml, transitPillText, type PillKind, type StockPillLabels } from '@/lib/stock'
   import { formatArrivalLabel } from '@/lib/stockSource.js'
+  import { SHOWROOM_BASE_PERCENT, SHOWROOM_PROMO_EVENT, formatPercentNumber, swapShowroomPercent, type ShowroomPromoState } from '@/lib/showroomPromo'
   const dataEl = document.getElementById('calc-data')
   if (dataEl) {
     const DATA = JSON.parse(dataEl.textContent || '{}')
@@ -249,9 +250,25 @@ const calcData = {
     const fmtVAT = (v: number) => (v === Math.floor(v) ? v + ' %' : v.toString().replace('.', ',') + ' %')
     const $ = (id: string) => document.getElementById(id)
 
+    // ── 🎁 TAUX SHOWROOM PILOTÉ PAR LA CONSOLE ADMIN (18/12/2026) ───────────
+    // 7 % par défaut (= HTML du build). `ShowroomPromoSync` (Layout) lit la
+    // promo en base et émet `showroom:promo` ; on recalcule alors tout avec ce
+    // taux : remise, sous-total, TVA, total, économie, libellés et montants
+    // transmis au formulaire. Hors promo / lecture en échec : 7 %.
+    const readPromoPct = () => {
+      const s = (window as unknown as { __showroomPromo?: ShowroomPromoState }).__showroomPromo
+      return s && Number.isFinite(s.percent) && s.percent > 0 ? s.percent : SHOWROOM_BASE_PERCENT
+    }
+    let showroomPct = readPromoPct()
+    /** Chaîne i18n avec le taux showroom courant à la place du 7. */
+    const sw = (text: string) => swapShowroomPercent(String(text ?? ''), showroomPct, DATA.lang || 'fr')
+
     function compute() {
       const basePrice = DATA.models[state.model].woods[state.wood]
-      const discountRate = state.mode === 'showroom' ? 0.07 : 0.05
+      // Taux en % EXACT (7, 10, 12.5…) : la remise se calcule depuis lui, pas
+      // depuis un flottant arrondi (0.07 * 100 = 7.000000000000001).
+      const discountPct = state.mode === 'showroom' ? showroomPct : 5
+      const discountRate = discountPct / 100
       const discount = basePrice * discountRate
       const subtotalHT = basePrice - discount
       const country = DATA.countries[state.country]
@@ -275,9 +292,7 @@ const calcData = {
       const savings = country.eu && !state.b2b ? discount * (1 + vatRate / 100) : discount + savingsVat
       // Exprimé sur la même base que la remise déjà affichée (le prix HT de base) :
       // 7 % de remise + 20 % de TVA = 27 %.
-      // Math.round : 0.07 * 100 vaut 7.000000000000001 en flottant (déjà arrondi
-      // ailleurs pour l'étiquette « Remise −7 % »).
-      const discountPct = Math.round(discountRate * 100)
+      // (discountPct est défini plus haut, exact : 7, 5 ou le taux de la promo.)
       const savingsRate = discountPct + (b2bEU ? country.vat : 0)
       // ── Les DEUX variantes, pour le formulaire (21/10/2026) ───────────────
       // Le récapitulatif du formulaire doit pouvoir basculer en hors taxes si
@@ -307,7 +322,7 @@ const calcData = {
     function syncTrigger(r: ReturnType<typeof compute>) {
       const btn = $('calc-get-code')
       if (!btn) return
-      const modeLabel = state.mode === 'showroom' ? L.modeShowroomShort : L.modeOnlineShort
+      const modeLabel = state.mode === 'showroom' ? sw(L.modeShowroomShort) : L.modeOnlineShort
       btn.dataset.calcModel = state.model
       btn.dataset.calcWood = state.wood
       btn.dataset.calcMode = state.mode
@@ -315,8 +330,8 @@ const calcData = {
       // en ligne = demande de code de réduction (−5 %). La modale lit
       // `data-title` / `data-intro` à l'ouverture.
       const showroom = state.mode === 'showroom'
-      btn.textContent = showroom ? L.buyShowroomButton : L.buyOnlineButton
-      btn.dataset.title = showroom ? L.buyShowroomTitle : L.buyOnlineTitle
+      btn.textContent = showroom ? sw(L.buyShowroomButton) : L.buyOnlineButton
+      btn.dataset.title = showroom ? sw(L.buyShowroomTitle) : L.buyOnlineTitle
       btn.dataset.intro = showroom ? L.buyShowroomIntro : L.buyOnlineIntro
       btn.dataset.calcCountry = DATA.countries[state.country].name
       btn.dataset.calcRecap = [
@@ -358,7 +373,7 @@ const calcData = {
       syncTrigger(r)
       $('calc-selection')!.textContent = `${DATA.models[state.model].label} — ${DATA.woodLabels[state.wood]}`
       $('calc-base')!.textContent = fmtEUR(r.basePrice)
-      $('calc-discount-label')!.textContent = `${L.discountLabel} −${Math.round(r.discountRate * 100)} %`
+      $('calc-discount-label')!.textContent = `${L.discountLabel} −${formatPercentNumber(r.discountPct, DATA.lang || 'fr')} %`
       $('calc-discount')!.textContent = '− ' + fmtEUR(r.discount)
       $('calc-subtotal')!.textContent = fmtEUR(r.subtotalHT)
 
@@ -512,7 +527,7 @@ const calcData = {
         box.hidden = false
         box.dataset.state = 'in'
         head.innerHTML = stockPillHtml('in', PILLS.in)
-        sub.textContent = L.stockOnlineAlsoIn
+        sub.textContent = sw(L.stockOnlineAlsoIn)
         switchBtn.hidden = false
         return
       }
@@ -608,6 +623,13 @@ const calcData = {
         })
       })
     }
+    document.addEventListener(SHOWROOM_PROMO_EVENT, () => {
+      const next = readPromoPct()
+      if (next === showroomPct) return
+      showroomPct = next
+      render()
+    })
+
     bindGroup('.calc-mode', 'mode', 'mode')
     bindGroup('.calc-model', 'model', 'model')
     bindGroup('.calc-wood', 'wood', 'wood')

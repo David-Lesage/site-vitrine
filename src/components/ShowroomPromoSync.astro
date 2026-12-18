@@ -1,0 +1,150 @@
+---
+// Synchronise le rabais SHOWROOM avec la promo saisie dans la console admin
+// de l'app (table Supabase `public.app_public_config`, clé `showroom_promo`).
+// Logique, contrat et repli : voir `src/lib/showroomPromo.ts`.
+//
+// Monté une fois dans le Layout. Ne lit la base QUE si la page contient
+// quelque chose à mettre à jour ([data-showroom-pct], le bandeau
+// [data-showroom-promo] ou le calculateur #calc-data).
+//
+// Sans promo valide en cours : la page reste EXACTEMENT celle du build
+// (−7 %), bandeau caché. Avec promo :
+//  · chaque « 7 » de « 7 % » dans un conteneur [data-showroom-pct] est
+//    enveloppé dans <span data-showroom-num> et prend le taux de la promo
+//    (y compris le HTML ré-injecté ensuite par d'autres scripts : observateur) ;
+//  · le bandeau #offre-speciale est rempli (textContent, jamais innerHTML :
+//    label et perk viennent de la base) puis affiché ;
+//  · l'évènement `showroom:promo` est émis pour le calculateur ;
+//  · à `ends_at`, si la page est encore ouverte, tout revient à −7 %.
+---
+
+<script>
+  import {
+    SHOWROOM_BASE_PERCENT,
+    SHOWROOM_PCT_RE,
+    SHOWROOM_PROMO_EVENT,
+    currentShowroomPercent,
+    formatPercentNumber,
+    formatPromoLastDay,
+    isActive,
+    loadShowroomPromo,
+    promoLang,
+    type ShowroomPromo,
+    type ShowroomPromoState,
+  } from '@/lib/showroomPromo'
+
+  const lang = promoLang(document.documentElement.lang)
+  const SCOPE = '[data-showroom-pct]'
+  const NUM = 'data-showroom-num'
+  let percent = SHOWROOM_BASE_PERCENT
+
+  /** Enveloppe les « 7 » (rabais showroom) encore nus d'un conteneur. */
+  function wrapNumbers(root: Element) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT)
+    const todo: Text[] = []
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+      const tn = n as Text
+      if (tn.parentElement?.hasAttribute(NUM)) continue
+      const tag = tn.parentElement?.tagName
+      if (tag === 'SCRIPT' || tag === 'STYLE') continue
+      SHOWROOM_PCT_RE.lastIndex = 0
+      if (SHOWROOM_PCT_RE.test(tn.data)) todo.push(tn)
+    }
+    for (const tn of todo) {
+      const frag = document.createDocumentFragment()
+      let last = 0
+      const s = tn.data
+      SHOWROOM_PCT_RE.lastIndex = 0
+      for (let m = SHOWROOM_PCT_RE.exec(s); m; m = SHOWROOM_PCT_RE.exec(s)) {
+        const at = m.index + m[1].length // position du « 7 »
+        frag.append(s.slice(last, at))
+        const span = document.createElement('span')
+        span.setAttribute(NUM, '')
+        span.textContent = '7'
+        frag.append(span)
+        last = at + 1
+      }
+      frag.append(s.slice(last))
+      tn.replaceWith(frag)
+    }
+  }
+
+  function applyNumbers() {
+    const txt = formatPercentNumber(percent, lang)
+    if (percent !== SHOWROOM_BASE_PERCENT) document.querySelectorAll(SCOPE).forEach(wrapNumbers)
+    document.querySelectorAll<HTMLElement>(`[${NUM}]`).forEach((el) => {
+      if (el.textContent !== txt) el.textContent = txt
+    })
+  }
+
+  /** Bandeau : gabarits dans des data-*, valeurs de la base en textContent. */
+  function applyBanner(promo: ShowroomPromo | null) {
+    document.querySelectorAll<HTMLElement>('[data-showroom-promo]').forEach((box) => {
+      if (!promo) {
+        box.hidden = true
+        return
+      }
+      const fill = (tpl: string | undefined) =>
+        (tpl || '')
+          .replace('{label}', promo.label || box.dataset.defaultLabel || '')
+          .replace('{date}', formatPromoLastDay(promo.endsAt, lang))
+          .replace('{percent}', formatPercentNumber(promo.percent, lang))
+          .replace('{base}', formatPercentNumber(SHOWROOM_BASE_PERCENT, lang))
+          .replace('{perk}', promo.perk)
+      box.querySelectorAll<HTMLElement>('[data-promo-tpl]').forEach((el) => {
+        el.textContent = fill(el.dataset.promoTpl)
+      })
+      box.querySelectorAll<HTMLElement>('[data-promo-perk]').forEach((el) => {
+        el.hidden = !promo.perk
+        el.textContent = promo.perk ? fill(el.dataset.promoPerk) : ''
+      })
+      box.hidden = false
+    })
+  }
+
+  let observer: MutationObserver | null = null
+  function apply(promo: ShowroomPromo | null) {
+    const active = isActive(promo)
+    percent = currentShowroomPercent(promo)
+    applyNumbers()
+    applyBanner(active ? promo : null)
+    const detail: ShowroomPromoState = { percent, promo: active ? promo : null }
+    ;(window as unknown as { __showroomPromo?: ShowroomPromoState }).__showroomPromo = detail
+    document.dispatchEvent(new CustomEvent(SHOWROOM_PROMO_EVENT, { detail }))
+
+    // Du HTML ré-injecté (stock rafraîchi, etc.) reprend le bon taux.
+    if (active && !observer) {
+      let queued = false
+      observer = new MutationObserver(() => {
+        if (queued) return
+        queued = true
+        requestAnimationFrame(() => {
+          queued = false
+          applyNumbers()
+        })
+      })
+      observer.observe(document.body, { childList: true, subtree: true })
+    } else if (!active && observer) {
+      observer.disconnect()
+      observer = null
+    }
+
+    // Fin de promo pendant que la page est ouverte : retour au tarif normal.
+    if (active && promo) {
+      const ms = promo.endsAt - Date.now()
+      if (ms > 0 && ms < 2 ** 31 - 1) setTimeout(() => apply(promo), ms + 50)
+    }
+  }
+
+  if (document.querySelector('[data-showroom-pct], [data-showroom-promo], #calc-data')) {
+    loadShowroomPromo().then((promo) => {
+      // Promo pas encore commencée mais qui commence pendant la visite.
+      if (promo && promo.startsAt !== null && promo.startsAt > Date.now()) {
+        const ms = promo.startsAt - Date.now()
+        if (ms < 2 ** 31 - 1) setTimeout(() => apply(promo), ms + 50)
+      }
+      if (isActive(promo)) apply(promo)
+      else (window as unknown as { __showroomPromo?: ShowroomPromoState }).__showroomPromo = { percent: SHOWROOM_BASE_PERCENT, promo: null }
+    })
+  }
+</script>

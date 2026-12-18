@@ -209,8 +209,8 @@ const duoMeta = [
       <div>
         <p class="inline-flex items-center gap-2 rounded-full bg-rust/20 px-4 py-1.5 text-xs font-700 uppercase tracking-widest text-gold">{h.showroomBadge}</p>
         <h2 class="mt-5 font-display text-3xl font-700 leading-tight md:text-4xl">{h.showroomTitle}</h2>
-        <p class="mt-5 text-lg text-cream/80">{h.showroomText}</p>
-        <ul class="mt-6 space-y-3 text-cream/90">
+        <p class="mt-5 text-lg text-cream/80" data-showroom-pct>{h.showroomText}</p>
+        <ul class="mt-6 space-y-3 text-cream/90" data-showroom-pct>
           {h.showroomArgs.map((a) => <li class="flex gap-3"><Icon name="lucide:check" class="mt-1 h-5 w-5 shrink-0 text-gold" /> {a}</li>)}
         </ul>
 

@@ -876,7 +876,7 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
       <article class="rounded-card border-2 border-rust/50 bg-cream p-6 shadow-md md:p-8">
         <p class="inline-flex items-center rounded-full bg-rust px-3 py-1 text-[11px] font-700 uppercase tracking-widest text-cream">{da.neoSurPlaceTag}</p>
         <h3 class="mt-4 font-display text-2xl font-700">{da.neoSurPlaceTitle}</h3>
-        <ul class="mt-4 space-y-2">
+        <ul class="mt-4 space-y-2" data-showroom-pct>
           {da.neoSurPlacePoints.map((p) => (
             <li class="flex gap-2 font-600 text-ink"><Icon name="lucide:check-circle-2" class="mt-0.5 h-5 w-5 shrink-0 text-rust" />{p}</li>
           ))}
@@ -1407,7 +1407,7 @@ const alsoSlides = showroomAlsoGallery.map((p) => ({
       <p class="inline-flex items-center gap-2 rounded-full bg-rust/15 px-4 py-1.5 text-xs font-700 uppercase tracking-widest text-rust">{sh.exclBadge}</p>
       <h2 class="mt-5 font-display text-3xl font-700 md:text-4xl">{sh.exclTitle}</h2>
       <p class="mt-4 max-w-2xl text-lg text-ink-soft/90">{sh.exclText}</p>
-      <ul class="mt-6 grid gap-3 md:grid-cols-3">
+      <ul class="mt-6 grid gap-3 md:grid-cols-3" data-showroom-pct>
         {sh.exclArgs.map((a) => <li class="flex gap-3 rounded-xl bg-cream-deep/60 p-4 text-sm font-600"><Icon name="lucide:check" class="mt-0.5 h-5 w-5 shrink-0 text-copper" /> {a}</li>)}
       </ul>
 

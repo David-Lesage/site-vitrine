@@ -260,9 +260,13 @@ export const en: Dict = {
     offreCta: "Discover the app",
     bandeauBadge: "New",
     bandeauTexte: "Your Neotone can play anything. Now you can see it. Discover the app",
-    promoBadge: "Special offer · until 1 January 2027",
-    promoTitre: "−10% on your Neotone at the Paris showroom, plus 1 year of Handpan Constellation Studio included",
-    promoTexte: "Until 1 January 2027, get <strong>−10%</strong> on your Neotone (instead of −7%) when you buy it at the Paris showroom. And I give you <strong>1 year of my Handpan Constellation Studio app, Studio plan</strong>, so you can see your music on your Neotone.",
+    // 🎁 Promo banner (18/12/2026): TEMPLATES filled client-side from the promo
+    // entered in the app's admin console (see src/lib/showroomPromo.ts).
+    promoDefaultLabel: "Special offer",
+    promoBadge: "{label} · until {date}",
+    promoTitre: "−{percent}% on your Neotone at the Paris showroom",
+    promoTexte: "Instead of −{base}%, for any Neotone bought at the Paris showroom until {date} inclusive.",
+    promoPerk: "Plus: {perk}",
     promoCta: "Visit the showroom",
     promoCtaApp: "Discover the app",
     calcDisclaimer:

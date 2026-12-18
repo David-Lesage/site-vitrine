@@ -7,6 +7,7 @@ import { getLang } from '@/i18n/utils'
 import { getDict } from '@/i18n/dict'
 import { htmlLang } from '@/i18n/config'
 import AffiliationCapture from '@/components/AffiliationCapture.astro'
+import ShowroomPromoSync from '@/components/ShowroomPromoSync.astro'
 import { AFFILIATION_MODE } from '@/data/affiliation'
 
 interface Props {
@@ -85,6 +86,10 @@ const snipcartKey = import.meta.env.PUBLIC_SNIPCART_KEY || ''
       <slot />
     </main>
     <Footer lang={lang} />
+
+    {/* Promo showroom pilotée par la console admin de l'app (lecture client,
+        repli = −7 % du build). Voir src/lib/showroomPromo.ts. */}
+    <ShowroomPromoSync />
 
     {/* Lien d'affiliation (?ref=) — interrupteur dans src/data/affiliation.ts.
         En 'off' (valeur livrée), rien n'est rendu ni chargé. */}

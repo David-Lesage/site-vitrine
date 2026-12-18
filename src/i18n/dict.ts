@@ -292,9 +292,15 @@ const fr = {
     offreCta: "Découvrir l’application",
     bandeauBadge: "Nouveau",
     bandeauTexte: "Ton Neotone peut tout jouer. Maintenant, tu le vois. Découvre l’app",
-    promoBadge: "Offre spéciale · jusqu’au 1er janvier 2027",
-    promoTitre: "−10 % sur ton Neotone au showroom de Paris, et 1 an de Handpan Constellation Studio offert",
-    promoTexte: "Jusqu’au 1er janvier 2027, tu bénéficies de <strong>−10 %</strong> sur ton Neotone (au lieu de −7 %) si tu l’achètes au showroom parisien. Et je t’offre <strong>1 an de mon application Handpan Constellation Studio, forfait Studio</strong>, pour voir ta musique sur ton Neotone.",
+    // 🎁 Bandeau promo (18/12/2026) : GABARITS remplis côté client avec la promo
+    // saisie dans la console admin de l'app (voir src/lib/showroomPromo.ts).
+    // {label} = raison (« Promo Noël »), {date} = dernier jour inclus,
+    // {percent} = taux de la promo, {base} = taux normal (7), {perk} = avantage.
+    promoDefaultLabel: "Offre spéciale",
+    promoBadge: "{label} · jusqu’au {date}",
+    promoTitre: "−{percent} % sur ton Neotone au showroom de Paris",
+    promoTexte: "Au lieu de −{base} %, pour tout Neotone acheté au showroom parisien jusqu’au {date} inclus.",
+    promoPerk: "En plus : {perk}",
     promoCta: "Venir au showroom",
     promoCtaApp: "Découvrir l’application",
     calcDisclaimer:
