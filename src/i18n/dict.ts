@@ -292,6 +292,11 @@ const fr = {
     offreCta: "Découvrir l’application",
     bandeauBadge: "Nouveau",
     bandeauTexte: "Ton Neotone peut tout jouer. Maintenant, tu le vois. Découvre l’app",
+    promoBadge: "Offre spéciale · jusqu’au 1er janvier 2027",
+    promoTitre: "−10 % sur ton Neotone au showroom de Paris, et 1 an de Handpan Constellation Studio offert",
+    promoTexte: "Jusqu’au 1er janvier 2027, tu bénéficies de <strong>−10 %</strong> sur ton Neotone (au lieu de −7 %) si tu l’achètes au showroom parisien. Et je t’offre <strong>1 an de mon application Handpan Constellation Studio, forfait Studio</strong>, pour voir ta musique sur ton Neotone.",
+    promoCta: "Venir au showroom",
+    promoCtaApp: "Découvrir l’application",
     calcDisclaimer:
       'Les prix publics affichés incluent déjà l’envoi mondial. Taux de TVA standards 2026. Hors UE : aucune TVA UE appliquée, mais des frais de douane locaux peuvent s’ajouter à la livraison, à ta charge.',
     // ── Stock physique (Google Sheet de David, via src/lib/stockSource.js) ──

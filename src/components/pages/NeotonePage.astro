@@ -88,6 +88,16 @@ const modelStockLabels: ModelStockLabels = {
 // Lu UNE seule fois au build (Google Sheet via l'Apps Script) : sert au bloc
 // « Ce qui est disponible », aux cartes des modèles ET au calculateur
 // (grisage des bois absents du showroom). Source vide → tout reste neutre.
+// ── 🎁 OFFRE SPÉCIALE FIN D'ANNÉE (demande de David, 18/12/2026) ──────────
+// −10 % sur le Neotone acheté au showroom parisien + 1 an de Handpan
+// Constellation Studio (forfait Studio) offert, jusqu'au 1er janvier 2027 inclus.
+// L'encart disparaît tout seul : au build (date) ET dans le navigateur (script
+// plus bas), car le site est statique et peut rester en ligne après la date.
+// Langues sans traduction (es, de, zh…) → anglais, puis français.
+const PROMO_FIN = '2027-01-02T00:00:00+01:00' // 1er janvier inclus (heure de Paris)
+const promoActive = Date.now() < new Date(PROMO_FIN).getTime()
+const nEn = (await import('@/i18n/en')).en.neotone as unknown as Record<string, string>
+const pr = (key: string) => (lang === 'fr' ? nFr[key] : nAny[key] || nEn[key] || nFr[key]) || ''
 const stockLines = await fetchStockAtBuild()
 const stockHtml = renderStockHtml(stockLines, stockLabels)
 const modelStock = Object.fromEntries(models.map((m) => [m.id, renderModelStock(stockLines, m.id, modelStockLabels)]))
@@ -134,6 +144,21 @@ const ld = [
       <span class="font-700 underline underline-offset-4">{n.bandeauTexte} →</span>
     </span>
   </a>
+  {promoActive && (
+    <section id="offre-speciale" data-promo-fin={PROMO_FIN} class="bg-gold text-ink">
+      <div class="mx-auto flex max-w-6xl flex-col items-center gap-4 px-5 py-6 text-center md:flex-row md:text-left">
+        <div class="flex-1">
+          <span class="inline-block rounded-full bg-ink px-3 py-1 text-xs font-700 uppercase tracking-[0.12em] text-cream">{pr('promoBadge')}</span>
+          <h2 class="mt-3 font-display text-xl font-700 leading-snug md:text-2xl">{pr('promoTitre')}</h2>
+          <p class="mt-2 max-w-3xl text-ink/90" set:html={pr('promoTexte')}></p>
+        </div>
+        <div class="flex shrink-0 flex-wrap justify-center gap-3">
+          <Button href={L('/showroom')} variant="primary">{pr('promoCta')}</Button>
+          <Button href={L('/handpan-app/neotone')} variant="light">{pr('promoCtaApp')}</Button>
+        </div>
+      </div>
+    </section>
+  )}
   <Section tone="ink" class="!py-20">
     <div class="grid items-center gap-10 lg:grid-cols-2">
       <div>
@@ -315,6 +340,10 @@ const ld = [
   </Section>
 
 <script>
+  // Offre spéciale : se masque seule une fois la date passée (site statique).
+  document.querySelectorAll<HTMLElement>('[data-promo-fin]').forEach((el) => {
+    if (Date.now() >= new Date(el.dataset.promoFin ?? '').getTime()) el.remove()
+  })
   // Rafraîchit le stock en direct : il bouge entre deux déploiements, et la page
   // peut être servie depuis un cache. Mêmes générateurs de HTML qu'au build.
   // Source :  /api/stock (api/stock.js → Apps Script → Google Sheet).

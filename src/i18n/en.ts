@@ -260,6 +260,11 @@ export const en: Dict = {
     offreCta: "Discover the app",
     bandeauBadge: "New",
     bandeauTexte: "Your Neotone can play anything. Now you can see it. Discover the app",
+    promoBadge: "Special offer · until 1 January 2027",
+    promoTitre: "−10% on your Neotone at the Paris showroom, plus 1 year of Handpan Constellation Studio included",
+    promoTexte: "Until 1 January 2027, get <strong>−10%</strong> on your Neotone (instead of −7%) when you buy it at the Paris showroom. And I give you <strong>1 year of my Handpan Constellation Studio app, Studio plan</strong>, so you can see your music on your Neotone.",
+    promoCta: "Visit the showroom",
+    promoCtaApp: "Discover the app",
     calcDisclaimer:
       'The public prices shown already include worldwide shipping. Standard 2026 VAT rates. Outside the EU: no EU VAT is applied, but local customs duties may be charged on delivery, payable by you.',
     // ── Physical stock (David's Google Sheet, via src/lib/stockSource.js) ──
