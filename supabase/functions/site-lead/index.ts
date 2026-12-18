@@ -522,7 +522,8 @@ function sessionDuration(sessionType: string | null): number {
  * dictionnaires du site.
  */
 const NEOTONE_MODE_LABELS: Record<string, { fr: string; en: string }> = {
-    showroom: { fr: 'Acheter un Neotone au showroom (−7 %)', en: 'Buy a Neotone at the showroom (−7%)' },
+    // Sans pourcentage : le taux réel (7 % ou promo) figure dans le bloc de prix du mail.
+    showroom: { fr: 'Acheter un Neotone au showroom', en: 'Buy a Neotone at the showroom' },
     online: { fr: 'Achat en ligne : demande de code de réduction (−5 %)', en: 'Online purchase: discount code request (−5%)' },
 };
 
@@ -704,7 +705,12 @@ function parseNeotonePrice(raw: unknown, purchaseMode: string | null): NeotonePr
     const eu = r.eu === true;
     // Bornes métier : prix catalogue plausible, remise = celle du mode, TVA ≤ 30 %.
     if (n.basePrice < 100 || n.basePrice > 20000) return null;
-    if (n.discountPct !== (purchaseMode === 'showroom' ? 7 : 5)) return null;
+    // Showroom : 7 % normal, ou le taux d'une promo pilotée depuis la console admin
+    // (app_public_config.showroom_promo, borné 0–30 côté base ; plancher = tarif normal).
+    // Les contrôles de cohérence des montants ci-dessous valent pour n'importe quel taux.
+    if (purchaseMode === 'showroom') {
+        if (n.discountPct < 7 || n.discountPct > 30) return null;
+    } else if (n.discountPct !== 5) return null;
     if (n.vatRate > 30 || (!eu && n.vatRate !== 0)) return null;
     // Cohérence (tolérance 1,5 centime : chaque montant est arrondi par le site).
     const near = (a: number, b: number) => Math.abs(a - b) <= 0.015;
